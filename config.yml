@@ -1,0 +1,188 @@
+# =============================================================================
+# Parámetros de la investigación
+# Todo lo que define la muestra, los datos y las reglas de decisión se cambia
+# aquí y no dentro de los scripts.
+# =============================================================================
+
+semilla: 20260101        # una sola semilla por fase (ver scripts/*/00_ejecutar_*.R)
+decimales: 5             # redondeo de los cuadros que se guardan en output/
+
+# Horizonte de la muestra. El inicio lo fija la introducción del euro.
+muestra:
+  inicio: "1999-01-04"
+  fin: "2026-08-14"
+
+# Datos crudos: exportaciones originales con las que se elaboró la tesis.
+# El análisis recorta cada serie al horizonte de la muestra.
+datos:
+  tipos_cambio:        # FRED, reporte H.10 de la Reserva Federal
+    archivo: "data/raw/fred_h10_tipos_de_cambio.xlsx"
+    hoja: "Sheet1"     # DEXMXUS, DEXUSEU, DEXUSUK, DEXJPUS y DEXCHUS
+  vix:                 # FRED, VIXCLS (archivo creado el 28/08/2026)
+    archivo: "data/raw/fred_vixcls.xlsx"
+    hoja: "Daily, Close"
+  ipc:                 # SIE, cuadro CF103 (consulta del 28/08/2026)
+    archivo: "data/raw/banxico_cf103_bolsa_mexicana.xlsx"
+    hoja: "Hoja1"
+    filas_encabezado: 17
+    rango_respaldo: "Hoja1!A18:Y9000"
+    series:
+      IPC: "SF43716"   # S&P/BMV IPC, cierre
+  tiie:                # SIE, cuadro CF101 (consulta del 28/08/2026)
+    archivo: "data/raw/banxico_cf101_mercado_de_dinero.xlsx"
+    hoja: "Hoja1"
+    filas_encabezado: 17
+    rango_respaldo: "Hoja1!A18:O12000"
+    series:
+      TIIE28: "SF43783"   # TIIE a 28 días
+  bono_m:              # SIE, cuadro CF300 (consulta del 28/08/2026)
+    archivo: "data/raw/banxico_cf300_vector_precios_gubernamentales.xlsx"
+    hoja: "Hoja1"
+    filas_encabezado: 17
+    rango_respaldo: "Hoja1!A18:FY8000"
+    series:            # Bono M de referencia de 7 a 10 años
+      Plazo: "SF45430"           # días por vencer
+      Precio_Limpio: "SF45454"
+      Precio_Sucio: "SF45455"
+      Cupon: "SF45478"           # tasa cupón vigente
+  tasa_objetivo:       # SIE, cuadro CF101: tasa objetivo del Banco de México (Fase 2)
+    archivo: "data/raw/banxico_cf101_mercado_de_dinero.xlsx"
+    rango_respaldo: "Hoja1!A18:O12000"
+    serie: "SF61745"
+
+# Fase 0: caracterización estadística
+fase0:
+  ventana_movil: 250            # días hábiles de las ventanas móviles
+  dias_anuales: 252             # escala de anualización de la volatilidad
+  cortes_cny: ["2005-07-21", "2015-08-11"]   # regímenes cambiarios del yuan
+  cambio_metodologia_tiie: "2025-01-01"
+  # Reglas de registro previo para la composición del panel cambiario
+  reglas_panel:
+    aporte_externo_min: 20      # % de la varianza del cruce
+    r2_max: 0.80                # R2 del cruce contra MXN/USD
+    nulos_max: 5                # % de rendimientos nulos del componente externo
+    condicion_max: 30           # número de condición admisible del panel
+
+# Fase 1: modelos de volatilidad y riesgo de cola
+fase1:
+  series: ["MXN_USD", "MXN_EUR", "MXN_GBP", "MXN_JPY", "MXN_CNY"]
+  # El MXN/CNY se modela desde la flexibilización del yuan: antes de esa fecha
+  # su componente externo tiene varianza degenerada (35% de rendimientos nulos).
+  inicio_serie:
+    MXN_CNY: "2005-07-22"
+  corte_estimacion: "2019-12-31"   # fin de la muestra de estimación inicial
+  reestimacion_cada: 20            # observaciones por bloque de pronóstico
+  modelos_principales: ["E01", "E05", "E06", "E07", "E08", "E09", "E10", "E14", "E15"]
+  modelos_auxiliares: ["E02", "E03", "E04", "E13"]
+  cota_media_rugarch: 1            # intervalo (±, % diario) de la media en rugarch
+  tope_segundos:                   # tope por intento de ajuste en cada ventana
+    inicial: 900
+    piso: 600
+    factor: 8
+    techo: 9000
+  validacion:                      # validación del protocolo por simulación (Etapa 0)
+    replicas: 300                  # réplicas de Monte Carlo
+    mcs_B: 1000                    # réplicas bootstrap del MCS
+    as_M: 1000                     # simulaciones del contraste de Acerbi y Székely
+  # Etiquetas que forman parte de la clave de las semillas de cada etapa; con
+  # ellas se reproducen las semillas de los arranques múltiples de la tesis.
+  etiquetas_semilla:
+    etapa1: "F1-E1-v2.0.0"
+    etapa2: "F1-E2-v1.0.0"
+    etapa3: "F1-E3-v2.1.0"
+  # Etapa 4 (MS-GARCH dentro de muestra), fijado antes de estimar
+  cambio_regimen:
+    semilla: 20260907
+    arranques: {k1: 2, k2: 8, k3: 8}   # por número de estados
+    maxit_bfgs: 1500
+    maxit_nm: 3000
+    reltol: 1.0e-8
+    ndeps: 1.0e-5
+    tolerancia_loglik: 1.0e-4          # óptimo replicado entre arranques
+    tolerancia_sigma: 1.0e-3           # trayectorias de sigma equivalentes
+    duracion_minima: 10                # observaciones para hablar de un régimen
+    lambda_minima: 0.20                # segundo valor propio mínimo de la cadena
+    replicas_gph: 199                  # simulación de la memoria aparente
+    lote_gph: 20
+  # Etapa 6 (selección fuera de muestra), fijado antes de evaluar
+  seleccion:
+    semilla: 20260101
+    mcs_B: 5000                        # réplicas del bootstrap por bloques del MCS
+    bloque: 20                         # longitud de bloque y rezagos HAC
+    rezagos_dm: [0, 20]
+    cobertura_minima: 0.95             # pronósticos válidos para ser candidato
+    muestra_comun_minima: 0.98         # retención mínima de fechas comunes
+    tolerancia_empate: 1.0e-12
+    bds_B_inicial: 299                 # bootstrap paramétrico de la prueba BDS
+    bds_B_final: 999
+    bds_alpha: 0.05
+    bds_error_mc: 0.01
+    bds_calentamiento: 5000
+    bds_recorte: 50
+  semilla_cola: 20260911             # Etapa 7 (bootstrap del contraste del ES)
+
+# Fase 2: conectividad y transmisión del riesgo hacia los mercados mexicanos.
+# Las reglas que deciden un resultado se fijaron antes de estimar (protocolo de
+# la Etapa 2.0); cambiarlas cambia las cifras de los capítulos 4 y 5.
+fase2:
+  nodos_fx: ["MXN_USD", "MXN_EUR", "MXN_GBP", "MXN_JPY"]
+  inicio_s3: "2003-05-16"        # primera cotización del Bono M de 7 a 10 años
+  fin_s1: "2024-12-31"           # última TIIE de cotizaciones bancarias (S1)
+  puente_tiie: "2025-01-02"      # cambio de metodología de la TIIE: ese cambio queda en NA
+  inicio_politica: "2008-01-21"  # inicio del diagnóstico de cambios de la tasa objetivo
+  ventana_conectividad: 250      # observaciones de la ventana móvil
+  semillas:
+    bootstrap: 20260915
+    simulacion: 20260916
+    simulacion_direccional: 20260917
+  validacion_gfevd:              # procesos simulados de la Etapa 2.0
+    observaciones: 50000
+    calentamiento: 1000
+    horizonte: 10
+  # Episodios de estrés que gobiernan H2.3: los cuatro primeros son la partición
+  # ex ante de la Fase 0 (Cuadro 15) y los tres últimos los de la hoja de ruta.
+  episodios:
+    - {id: "EP01", nombre: "Crisis financiera global",        inicio: "2008-01-01", fin: "2009-12-31"}
+    - {id: "EP02", nombre: "Crisis del euro",                 inicio: "2010-01-01", fin: "2012-12-31"}
+    - {id: "EP03", nombre: "Reversión monetaria de EE. UU.",  inicio: "2013-01-01", fin: "2013-12-31"}
+    - {id: "EP04", nombre: "Petróleo y devaluación del yuan", inicio: "2014-01-01", fin: "2016-12-31"}
+    - {id: "EP05", nombre: "Marzo y abril de 2020",           inicio: "2020-03-01", fin: "2020-04-30"}
+    - {id: "EP06", nombre: "Ciclo de alzas de 2022",          inicio: "2022-01-01", fin: "2022-12-31"}
+    - {id: "EP07", nombre: "Elección de junio de 2024",       inicio: "2024-06-01", fin: "2024-06-30"}
+  h23:                           # regla operativa de H2.3 (PR03 y PR04)
+    sistema: "S1sigma"
+    estadistico: "promedio"      # promedio del TCI móvil en las ventanas que terminan en el episodio
+    minimo_episodios: 4
+  bootstrap:                     # PR05 y PR06
+    longitud_bloque: 18
+    nivel: 0.95
+    replicas: 500
+  nivel_dm_d27: 0.05             # PR07: Diebold y Mariano bilateral en D2.7
+  distribucion:                  # Etapa 2.1 (H2.8 y punto de decisión D2.2)
+    especificacion: {MXN_USD: "E14", MXN_JPY: "E14", MXN_EUR: "E15", MXN_GBP: "E15"}
+    distribuciones: {REF: "sstd", P01: "sald", P02: "sged"}
+    rango_d_E14: [0, 1]
+    rango_d_E15: [1.0e-6, 0.499]
+    rango_P: [1, 5]              # rejilla del parámetro P de la Laplace promedio sesgada
+    control_ampliado: {outer.iter: 1000, inner.iter: 2000}
+    alfa: 0.05
+    rezago_hac: 20
+    inicio_retrocontraste: "2021-01-19"
+  mercados:                      # Etapa 2.2 (D2.7, D2.3 y Enmienda E03)
+    semilla: 20260917
+    cota_media_rugarch: 1        # ± en las unidades de la serie; null reproduce el procedimiento de la tesis
+    d_lim: [1.0e-6, 0.499]
+    d_frontera: 0.498
+    forma_frontera: [2.2, 59.5]
+    sesgo_frontera: [0.02, 29.9]
+    solvers_rugarch: ["hybrid", "solnp", "nlminb"]
+    control_ampliado: {outer.iter: 1000, inner.iter: 2000, tol: 1.0e-9, delta: 1.0e-8}
+    cola: {niveles: [0.01, 0.05], ventana: 1000, paso: 20, fraccion_minima: 0.95}
+    inferencia: {alpha: 0.05, hac: 20, lb: 20, arch: 20, B_es: 5000, min_exc_es: 5, medio_pb: 0.5}
+    memoria: {anchos: [0.5, 0.6, 0.7], principal: 0.6, alpha: 0.05, frontera: 0.498}
+    bds: {B_inicial: 299, B_final: 999, radios: [0.5, 1, 1.5, 2], m: 3, recorte: 50, quemado: 5000,
+          error_MC: 0.01, alpha: 0.05, validos_min: 0.95, lote: 50}
+    quiebres: {h: 0.10, max_quiebres: 5, tol: 20, B_azar: 1000, critico_k2: 1.358}
+  riesgo_extremo:                # Etapa 2.4
+    bono_referencia: {rendimiento: 0.095, plazo_anios: 10}   # valuación con duración y convexidad (declarado, no estimado)
+    controles_rezagados_en_capa_contemporanea: true   # false reproduce la capa de la tesis (controles del mismo día)

@@ -1,0 +1,29 @@
+# Claves personales (nunca se suben)
+.Renviron
+
+# Series de trabajo intermedias: se reconstruyen en cada ejecución
+data/processed/*
+!data/processed/.gitkeep
+
+# Archivos de sesión de R y del editor
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+.vscode/
+
+# Biblioteca local de renv (sí se versionan renv.lock, renv/activate.R y .Rprofile)
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Sistema operativo y archivos temporales de Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
