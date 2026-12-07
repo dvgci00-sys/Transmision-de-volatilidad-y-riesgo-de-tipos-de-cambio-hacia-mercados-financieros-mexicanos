@@ -1,0 +1,253 @@
+archivo,claves,fila,columna,valor,tolerancia,origen
+etapa2_0_infraestructura/cuadros/cuadro04_cobertura_de_los_archivos,Serie,TIIE a 28 días,Observaciones válidas,6962,,tesis
+etapa2_0_infraestructura/cuadros/cuadro04_cobertura_de_los_archivos,Serie,TIIE a 28 días,Faltantes en día hábil,196,,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),N,5624,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),Media_pb,-0.021803,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),Desviacion_pb,7.770064,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),Asimetria,-0.362371,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),Curtosis_Pearson,19.689712,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 2 (corrección conservadora),Maximo_pb,84.999755,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 0 (sin corrección de cupón),N,5630,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 0 (sin corrección de cupón),Desviacion_pb,8.169222,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro10_cambio_del_bono_m_antes_y_despues_de_la_correccion,Construccion,Fase 0 (sin corrección de cupón),Curtosis_Pearson,26.059798,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro12_respuesta_de_la_tiie_segun_su_fechado,Serie|Periodo,Fecha de determinación (E02)|2008-01-21 a 2024-12-31,Pendiente día anterior,0.031,0.001,tesis
+etapa2_0_infraestructura/cuadros/cuadro12_respuesta_de_la_tiie_segun_su_fechado,Serie|Periodo,Fecha de determinación (E02)|2008-01-21 a 2024-12-31,Pendiente fecha efectiva,0.49,0.001,tesis
+etapa2_0_infraestructura/cuadros/cuadro12_respuesta_de_la_tiie_segun_su_fechado,Serie|Periodo,Fecha de determinación (E02)|2008-01-21 a 2024-12-31,Pendiente día siguiente,0.208,0.001,tesis
+etapa2_0_infraestructura/cuadros/cuadro14_cifras_de_la_tiie_por_fechado,Cifra,Desviación hasta 2024-12-31 (pb),Fecha del SIE,13.4637,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro14_cifras_de_la_tiie_por_fechado,Cifra,Desviación hasta 2024-12-31 (pb),Fecha de determinación (E02),13.4503,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro16_cambios_de_la_tasa_objetivo,Medida,Número de cambios,Valor,71,,tesis
+etapa2_0_infraestructura/cuadros/cuadro17_fraccion_de_varianza_en_cambios_de_politica,Serie|Desde|Hasta,"TIIE a 28 días, fecha de determinación (E02)|2008-01-21|2024-12-31",N,4105,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro17_fraccion_de_varianza_en_cambios_de_politica,Serie|Desde|Hasta,"TIIE a 28 días, fecha de determinación (E02)|2008-01-21|2024-12-31",Fraccion_de_varianza,0.6841,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro17_fraccion_de_varianza_en_cambios_de_politica,Serie|Desde|Hasta,Bono M 7 a 10 años|2008-01-21|2024-12-31,Fraccion_de_varianza,0.0458,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro18_conciliacion_del_cuadro_52_de_la_fase_0,Concepto,Faltantes no explicados,Valor,0,,tesis
+etapa2_0_infraestructura/cuadros/cuadro20_paneles_de_cambios,Objeto,S1D_A,Observaciones,5232,,tesis
+etapa2_0_infraestructura/cuadros/cuadro20_paneles_de_cambios,Objeto,S1D_A,Horizonte múltiple mexicano,143,,tesis
+etapa2_0_infraestructura/cuadros/cuadro20_paneles_de_cambios,Objeto,S3D_B,Observaciones,5622,,tesis
+etapa2_0_infraestructura/cuadros/cuadro20_paneles_de_cambios,Objeto,S3D_B,Horizonte múltiple cambiario,153,,tesis
+etapa2_0_infraestructura/cuadros/cuadro26_cuantiles_superiores_de_perdida,Nodo|Tau,Bono_M|0.95,Cuantil,11.6692,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro26_cuantiles_superiores_de_perdida,Nodo|Tau,IPC|0.99,Cuantil,3.3138,1e-04,tesis
+etapa2_0_infraestructura/cuadros/cuadro37_episodios_de_estres,ID,EP04,Ventanas que terminan dentro,726,,tesis
+etapa2_0_infraestructura/cuadros/cuadro42_validacion_de_la_gfevd,Prueba,Recuperación del proceso con innovaciones correlacionadas,Discrepancia,0.313069,1e-06,tesis
+etapa2_0_infraestructura/cuadros/cuadro42_validacion_de_la_gfevd,Prueba,Ruta completa del paquete frente al proceso direccional,Discrepancia,0.534549,1e-06,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|REF,LogLik,-5951.583,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|REF,BIC,1.73036,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|P01,LogLik,-5963.105,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|P01,BIC,1.73369,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|P02,LogLik,-5977.052,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_USD|P02,BIC,1.73772,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|REF,LogLik,-8557.207,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|REF,BIC,2.48289,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|P01,LogLik,-8562.104,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|P01,BIC,2.4843,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|P02,LogLik,-8571.871,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_JPY|P02,BIC,2.48712,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|REF,LogLik,-7271.519,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|REF,BIC,2.11029,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|P01,LogLik,-7276.55,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|P01,BIC,2.11175,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|P02,LogLik,-7286.481,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_EUR|P02,BIC,2.11461,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|REF,LogLik,-7209.84,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|REF,BIC,2.09248,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|P01,LogLik,-7216.941,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|P01,BIC,2.09453,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|P02,LogLik,-7226.831,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro10_criterio_bayesiano_en_muestra_completa,Serie|Modelo,MXN_GBP|P02,BIC,2.09739,0.000005,tesis
+etapa2_1_distribucion/cuadros/cuadro09_reproduccion_del_log_sigma_de_la_fase_1,Serie,MXN_USD,Nivel,Exacta,,tesis
+etapa2_1_distribucion/cuadros/cuadro09_reproduccion_del_log_sigma_de_la_fase_1,Serie,MXN_JPY,Nivel,Exacta,,tesis
+etapa2_1_distribucion/cuadros/cuadro09_reproduccion_del_log_sigma_de_la_fase_1,Serie,MXN_EUR,Nivel,Exacta,,tesis
+etapa2_1_distribucion/cuadros/cuadro09_reproduccion_del_log_sigma_de_la_fase_1,Serie,MXN_GBP,Nivel,Exacta,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_USD|P01,Excesos alternativa,77,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_USD|P02,Excesos alternativa,76,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_JPY|P01,Excesos alternativa,79,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_JPY|P02,Excesos alternativa,80,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_EUR|P01,Excesos alternativa,61,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_EUR|P02,Excesos alternativa,60,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_GBP|P01,Excesos alternativa,60,,tesis
+etapa2_1_distribucion/cuadros/cuadro13_salvaguarda_de_cobertura_del_paso_1,Serie|Modelo,MXN_GBP|P02,Excesos alternativa,66,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|REF,Excesos,23,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|REF,p,0.1993,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|P01,Excesos,23,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|P01,p,0.1993,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|P02,Excesos,23,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_USD|P02,p,0.1993,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|REF,Excesos,28,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|REF,p,0.0289,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|P01,Excesos,28,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|P01,p,0.0289,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|P02,Excesos,28,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_JPY|P02,p,0.0289,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|REF,Excesos,23,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|REF,p,0.1993,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|P01,Excesos,23,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|P01,p,0.1993,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|P02,Excesos,24,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_EUR|P02,p,0.1483,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|REF,Excesos,18,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|REF,p,0.3963,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|P01,Excesos,17,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|P01,p,0.3803,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|P02,Excesos,18,,tesis
+etapa2_1_distribucion/cuadros/cuadro16_cobertura_condicional_fuera_de_muestra,Serie|Modelo,MXN_GBP|P02,p,0.3963,0.00005,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P01,Diferencia_media,0.00154,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P01,Estadistico,2.49458,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P01,p_Holm,0.05044,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P02,Diferencia_media,0.00062,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P02,Estadistico,0.59517,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_USD|P02,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P01,Diferencia_media,-0.0016,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P01,Estadistico,-1.85136,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P01,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P02,Diferencia_media,-0.00226,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P02,Estadistico,-1.4041,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_JPY|P02,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P01,Diferencia_media,-0.00048,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P01,Estadistico,-0.4726,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P01,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P02,Diferencia_media,-0.00125,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P02,Estadistico,-0.70708,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_EUR|P02,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P01,Diferencia_media,-0.00123,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P01,Estadistico,-0.88997,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P01,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P02,Diferencia_media,-0.00101,0.00002,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P02,Estadistico,-0.46637,0.01,tesis
+etapa2_1_distribucion/cuadros/cuadro15_amisano_y_giacomini_ponderado_en_colas,Serie|Modelo,MXN_GBP|P02,p_Holm,1,0.001,tesis
+etapa2_1_distribucion/cuadros/cuadro19_decision_sobre_h2_8,Modelo,P01,Compuerta,FALSE,,tesis
+etapa2_1_distribucion/cuadros/cuadro19_decision_sobre_h2_8,Modelo,P02,Compuerta,FALSE,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,IPC,N,5647,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,IPC,Estimacion,4046,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,IPC,Evaluacion,1601,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,IPC,Bloques,83,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,TIIE a 28 días,N,5254,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,TIIE a 28 días,Estimacion,4046,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,TIIE a 28 días,Evaluacion,1208,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,TIIE a 28 días,Bloques,63,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,Bono M de 7 a 10 años,N,5624,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,Bono M de 7 a 10 años,Estimacion,4026,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,Bono M de 7 a 10 años,Evaluacion,1598,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro05_muestras_de_los_receptores,Mercado,Bono M de 7 a 10 años,Bloques,83,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,IPC,Principal,V05,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,IPC,Segundo,V01,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,TIIE a 28 días,Principal,V05,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,TIIE a 28 días,Segundo,V01,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,Bono M de 7 a 10 años,Principal,V05,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro17_activacion_de_d2_7,Mercado,Bono M de 7 a 10 años,Segundo,V01,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro18_indice_de_cola_de_hill,Mercado|Cola|Fraccion,IPC|Adversa|0.05,Indice,2.8666,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro18_indice_de_cola_de_hill,Mercado|Cola|Fraccion,TIIE a 28 días|Adversa|0.05,Indice,0.9572,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro18_indice_de_cola_de_hill,Mercado|Cola|Fraccion,Bono M de 7 a 10 años|Adversa|0.05,Indice,2.842,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro22_fraccion_de_varianza_en_cambios_de_politica,Serie,TIIE en fecha de determinación (E02),Fraccion,0.6841,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro22_fraccion_de_varianza_en_cambios_de_politica,Serie,Bono M,Fraccion,0.0458,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro27_modelo_canonico_por_mercado,Mercado,IPC,ID,V01,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro27_modelo_canonico_por_mercado,Mercado,TIIE a 28 días,ID,V05,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro27_modelo_canonico_por_mercado,Mercado,Bono M de 7 a 10 años,ID,V01,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,TIIE a 28 días,LogVerosimilitud,-8900.2334,0.001,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,TIIE a 28 días,nu,2.0181,0.0001,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro42_43_evaluabilidad_de_la_cola,Mercado,TIIE a 28 días,Fronteras_con_ES,125,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro42_43_evaluabilidad_de_la_cola,Mercado,IPC,Admitido,TRUE,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro42_43_evaluabilidad_de_la_cola,Mercado,TIIE a 28 días,Admitido,FALSE,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro42_43_evaluabilidad_de_la_cola,Mercado,Bono M de 7 a 10 años,Admitido,TRUE,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,IPC,Quiebres_BIC,4,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,IPC,Quiebres_LWZ,2,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,IPC,Quiebres_ICSS,7,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,TIIE a 28 días,Quiebres_BIC,3,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,TIIE a 28 días,Quiebres_LWZ,1,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,TIIE a 28 días,Quiebres_ICSS,2,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,Bono M de 7 a 10 años,Quiebres_BIC,2,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,Bono M de 7 a 10 años,Quiebres_LWZ,0,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro54_resumen_de_la_cronologia_de_quiebres,Mercado,Bono M de 7 a 10 años,Quiebres_ICSS,0,,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,IPC,QLIKE_B,1.10299,0.0001,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,IPC,p,0.73761,0.002,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,Bono M de 7 a 10 años,QLIKE_B,4.91365,0.0001,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,Bono M de 7 a 10 años,p,0.52739,0.002,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,IPC,QLIKE_A,1.0977,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro25_26_diebold_y_mariano_sobre_qlike,Mercado,Bono M de 7 a 10 años,QLIKE_A,4.9063,0.00005,tesis
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,IPC,LogVerosimilitud,-8014.57542,0.01,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,Bono M de 7 a 10 años,LogVerosimilitud,-18401.79019,0.01,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,IPC,Persistencia,0.98315,0.0001,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro31_32_rasgos_economicos_del_canonico,Mercado,Bono M de 7 a 10 años,Persistencia,0.98037,0.0001,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro20_21_bds_con_bootstrap_parametrico,Mercado|Dimension,IPC|2,Estado,NO_RECHAZA,,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro20_21_bds_con_bootstrap_parametrico,Mercado|Dimension,IPC|3,Estado,NO_RECHAZA,,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro20_21_bds_con_bootstrap_parametrico,Mercado|Dimension,Bono M de 7 a 10 años|2,Estado,RECHAZA,,corregida
+etapa2_2_mercados_mexicanos/cuadros/cuadro20_21_bds_con_bootstrap_parametrico,Mercado|Dimension,Bono M de 7 a 10 años|3,Estado,RECHAZA,,corregida
+etapa2_3_conectividad/cuadros/cuadro39_veredictos_de_la_etapa_2_3_junto_a_las_expectativas,ID,H2.1,Estado,No evaluable,,tesis
+etapa2_3_conectividad/cuadros/cuadro39_veredictos_de_la_etapa_2_3_junto_a_las_expectativas,ID,H2.2,Estado,No,,tesis
+etapa2_3_conectividad/cuadros/cuadro39_veredictos_de_la_etapa_2_3_junto_a_las_expectativas,ID,H2.3,Estado,No,,tesis
+etapa2_3_conectividad/cuadros/cuadro39_veredictos_de_la_etapa_2_3_junto_a_las_expectativas,ID,H2.7,Estado,Sí,,tesis
+etapa2_3_conectividad/cuadros/cuadro39_veredictos_de_la_etapa_2_3_junto_a_las_expectativas,ID,H2.10,Estado,No,,tesis
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|GFEVD,TCI,38.81689,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|GFEVD,NET_FX,18.74608,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|FX primero,TCI,26.63457,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|FX primero,NET_FX,16.35505,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|México primero,TCI,26.16655,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Volatilidad|México primero,NET_FX,-23.95795,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|GFEVD,TCI,44.55884,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|GFEVD,NET_FX,18.01303,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|FX primero,TCI,30.78762,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|FX primero,NET_FX,14.79465,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|México primero,TCI,30.22032,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro19_gfevd_y_dos_ordenes_extremos_de_cholesky_en_s1_a,Sistema|Metodo,Riesgo_EVT|México primero,NET_FX,-21.74926,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP01,TCI_promedio,42.77898,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP05,TCI_promedio,57.98279,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP07,TCI_promedio,59.18118,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP01,Supera,FALSE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP02,Supera,FALSE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP03,Supera,FALSE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP04,Supera,FALSE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP05,Supera,TRUE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP06,Supera,FALSE,,tesis
+etapa2_3_conectividad/cuadros/cuadro22_h2_3_tci_promedio_por_episodio_frente_al_umbral_muestral,ID,EP07,Supera,TRUE,,tesis
+etapa2_3_conectividad/cuadros/cuadro25_h2_7_semejanza_estatica_y_dinamica_sobre_los_nodos_comunes,Alin.|Riesgo,A|EVT (principal),Dif. máx. (pp),2.49383,0.005,corregida
+etapa2_3_conectividad/cuadros/cuadro25_h2_7_semejanza_estatica_y_dinamica_sobre_los_nodos_comunes,Alin.|Riesgo,A|EVT (principal),Corr. TCI,0.99709,0.0005,corregida
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|Índice total,Estimacion,44.55,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|NET del bloque cambiario,Estimacion,21.26,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.95,TCI,75.79,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.95,TCI_centrada,45.42,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.5,TCI,44.37,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.5,TCI_centrada,44.35,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.05,TCI,76.04,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S1|0.05,TCI_centrada,44.77,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.95,TCI,75.8,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.95,TCI_centrada,45.24,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.5,TCI,44.14,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.5,TCI_centrada,44.12,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.05,TCI,75.88,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro27_indice_total_y_derrame_neto_del_bloque_cambiario_por,Sistema|Tau,S3|0.05,TCI_centrada,44.55,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|TIIE,Delta,-1.18,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|TIIE,Delta,-4.0,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,GBP|TIIE,Delta,-2.77,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,JPY|TIIE,Delta,-2.99,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|IPC,Delta,0.33826,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|Bono M,Delta,4.23754,0.02,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|IPC,Delta,0.39908,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|Bono M,Delta,3.98652,0.02,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,GBP|IPC,Delta,0.31092,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,GBP|Bono M,Delta,3.07509,0.02,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,JPY|IPC,Delta,0.42996,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,JPY|Bono M,Delta,4.46057,0.02,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro47_veredicto_de_las_hipotesis_obligatorias_de_la_etapa_2_4_el,ID,H2.4,Regla_formal,No evaluable,,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro47_veredicto_de_las_hipotesis_obligatorias_de_la_etapa_2_4_el,ID,H2.5,Regla_formal,Cumple,,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro39_capas_de_robustez_obligatoria_estimaciones_puntuales_de_w01,Capa,"Base (W01, A, rezagado)",Media_abs_normalizada,1.18301,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro39_capas_de_robustez_obligatoria_estimaciones_puntuales_de_w01,Capa,Contemporáneo (sensibilidad),Media_abs_normalizada,1.12871,0.002,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro39_capas_de_robustez_obligatoria_estimaciones_puntuales_de_w01,Capa,Contemporáneo (sensibilidad),Signos_iguales,11,,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro39_capas_de_robustez_obligatoria_estimaciones_puntuales_de_w01,Capa,Contemporáneo (sensibilidad),Filas,5231,,corregida
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|Índice total,IC_percentil_inf,41.59,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|Índice total,IC_percentil_sup,47.07,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|Índice total,IC_basico_inf,42.02,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|Índice total,IC_basico_sup,47.51,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|NET del bloque cambiario,IC_percentil_inf,17.18,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|NET del bloque cambiario,IC_percentil_sup,26.3,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|NET del bloque cambiario,IC_basico_inf,16.21,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_Delta_A|NET del bloque cambiario,IC_basico_sup,25.33,0.005,tesis
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_sigma_A|Índice total,IC_percentil_inf,35.56,0.05,corregida
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_sigma_A|Índice total,IC_percentil_sup,45.93,0.05,corregida
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_sigma_A|NET del bloque cambiario,IC_percentil_inf,9.18,0.05,corregida
+articulo_2/cuadros/tabla4_inferencia_de_las_metricas_direccionales,Sistema|Metrica,S1_sigma_A|NET del bloque cambiario,IC_percentil_sup,33.74,0.05,corregida
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|TIIE,LI,-12.07,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|TIIE,LS,2.13,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|TIIE,LIb,-4.5,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,USD|TIIE,LSb,9.7,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|TIIE,LI,-11.75,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|TIIE,LS,1.16,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|TIIE,LIb,-9.17,0.005,tesis
+etapa2_4_riesgo_extremo/cuadros/cuadro08_w01_covar_al_uno_por_ciento_tau_0_99_direccion_cambiario_a,Fuente|Recep.,EUR|TIIE,LSb,3.75,0.005,tesis

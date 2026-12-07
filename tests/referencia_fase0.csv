@@ -1,0 +1,75 @@
+archivo,claves,fila,columna,valor,tolerancia
+cuadro03_cobertura_muestra,Concepto,Registros en el archivo de origen,Valor,"7,205",
+cuadro03_cobertura_muestra,Concepto,Fechas sin cotización en ninguna serie (feriados de EE. UU.),Valor,278,
+cuadro03_cobertura_muestra,Concepto,Fechas con cotización parcial (descartadas),Valor,1,
+cuadro03_cobertura_muestra,Concepto,Observaciones en niveles tras la intersección,Valor,"6,926",
+cuadro03_cobertura_muestra,Concepto,Rendimientos disponibles,Valor,"6,925",
+cuadro03_cobertura_muestra,Concepto,Fecha inicial,Valor,1999-01-04,
+cuadro03_cobertura_muestra,Concepto,Fecha final,Valor,2026-08-14,
+cuadro04_rendimientos_por_serie,Serie,MXN/USD,Media (%),0.00792,0.000011
+cuadro04_rendimientos_por_serie,Serie,MXN/USD,D.E. (%),0.69749,0.000011
+cuadro04_rendimientos_por_serie,Serie,MXN/USD,Máximo,8.11406,0.000011
+cuadro04_rendimientos_por_serie,Serie,CNY/USD,D.E. (%),0.17415,0.000011
+cuadro10_zivot_andrews,Serie,MXN/USD,Estadístico,-4.71662,0.000011
+cuadro10_zivot_andrews,Serie,MXN/USD,Fecha del quiebre,2014-11-18,
+cuadro12_johansen_bloque_b,Hipótesis nula,r <= 0,Estadístico de la traza,48.03575,0.000011
+cuadro12_johansen_bloque_b,Hipótesis nula,r <= 3,Estadístico de la traza,2.06267,0.000011
+cuadro13_descriptivos_rendimientos,Serie,MXN/USD,Curtosis exc.,9.93119,0.000011
+cuadro13_descriptivos_rendimientos,Serie,CNY/USD,Curtosis exc.,15.64594,0.000011
+cuadro13_descriptivos_rendimientos,Serie,MXN/USD,E.E. asim.,0.28959,0.000011
+cuadro13_descriptivos_rendimientos,Serie,MXN/USD,E.E. curt.,2.4137,0.000011
+cuadro13_descriptivos_rendimientos,Serie,USD/GBP,E.E. curt.,4.92028,0.000011
+cuadro21_razon_de_varianzas,Serie,MXN/USD,Razón de varianzas,1.13902,0.000011
+cuadro21_razon_de_varianzas,Serie,MXN/USD,p (bootstrap),0.33333,0.000011
+cuadro21_razon_de_varianzas,Serie,CNY/USD,p (bootstrap),0.14333,0.000011
+cuadro23_orden_arma,Serie,MXN/USD,p,0,0
+cuadro23_orden_arma,Serie,MXN/USD,q,0,0
+cuadro23_orden_arma,Serie,MXN/USD,BIC,14679.18742,0.000011
+cuadro23_orden_arma,Serie,CNY/USD,BIC,-4538.31828,0.000011
+cuadro23_orden_arma,Serie,JPY/USD,Órdenes válidos,5 de 9,
+cuadro26_efectos_arch,Serie,MXN/USD,LB(e2) Q(10),3814.08979,0.000011
+cuadro29_bai_perron,Serie|Quiebre,MXN/USD|2004-03-31,Razón,0.7185,0.000011
+cuadro29_bai_perron,Serie|Quiebre,MXN/USD|2008-08-27,IC inferior,2008-06-23,
+cuadro29_bai_perron,Serie|Quiebre,MXN/JPY|2007-07-19,D.E. posterior,1.47637,0.000011
+cuadro35_memoria_ajustada_por_regimen,Serie,MXN/USD,d sin ajustar,0.44299,0.000011
+cuadro35_memoria_ajustada_por_regimen,Serie,MXN/USD,d ajustado,0.32649,0.000011
+cuadro45_dependencia_de_cola,Par,MXN/USD - MXN/EUR,lambda_U,0.49675,0.000011
+cuadro45_dependencia_de_cola,Par,MXN/USD - MXN/EUR,IC inf. U,0.4548,0.000011
+cuadro45_dependencia_de_cola,Par,MXN/USD - MXN/CNY,lambda_L,0.84332,0.000011
+cuadro46_correlacion_constante_engle_sheppard,Rezagos,2,Estadístico,41.44186,0.000011
+cuadro46_correlacion_constante_engle_sheppard,Rezagos,10,Estadístico,107.12977,0.000011
+cuadro47_correlacion_constante_rmgarch,,1,Estadístico,367.73349,0.000011
+cuadro48_matriz_de_decision_panel,Divisa,MXN/EUR,Aporte externo (%),54.03292,0.000011
+cuadro48_matriz_de_decision_panel,Divisa,MXN/CNY,R2 vs MXN/USD,0.93811,0.000011
+cuadro48_matriz_de_decision_panel,Divisa,MXN/CNY,Nulos comp. ext. (%),12.96751,0.000011
+cuadro48_matriz_de_decision_panel,Divisa,MXN/CNY,Deterioro atribuido,7.49016,0.000011
+cuadro49_condicionamiento_panel,Panel,Panel completo (todas las candidatas),Número de condición,127.02015,0.000011
+cuadro49_condicionamiento_panel,Panel,Panel retenido tras los criterios individuales,Número de condición,16.95827,0.000011
+cuadro51_auditoria_entorno,Serie,VIXCLS,Filas fechadas,7205,0
+cuadro51_auditoria_entorno,Serie,VIXCLS,Observaciones válidas,6979,0
+cuadro51_auditoria_entorno,Serie,S&P/BMV IPC cierre,Observaciones válidas,6957,0
+cuadro51_auditoria_entorno,Serie,S&P/BMV IPC cierre,Fin,2026-08-27,
+cuadro51_auditoria_entorno,Serie,TIIE a 28 días,Filas en fin de semana,2154,0
+cuadro51_auditoria_entorno,Serie,TIIE a 28 días,Faltantes en día hábil,196,0
+cuadro51_auditoria_entorno,Serie,Bono M 7–10 años,Inicio,2003-05-16,
+cuadro52_conciliacion_calendarios,Concepto,Fechas del calendario maestro (H.10) en el horizonte,Valor,"6,926",
+cuadro52_conciliacion_calendarios,Concepto,Fechas maestras sin observación del IPC o de la TIIE (feriados de México),Valor,219,
+cuadro52_conciliacion_calendarios,Concepto,Fechas de la muestra núcleo,Valor,"6,705",
+cuadro52_conciliacion_calendarios,Concepto,Fechas de la muestra ampliada (exige Bono M),Valor,"5,630",
+cuadro52_conciliacion_calendarios,Concepto,Días hábiles mexicanos fuera del calendario maestro (feriados de EE. UU.),Valor,241,
+cuadro52_conciliacion_calendarios,Concepto,Rendimientos que abarcan más de un paso del calendario maestro (núcleo),Valor,188,
+cuadro52_conciliacion_calendarios,Concepto,Rezago mediano del VIX respecto de la fecha de observación (días naturales),Valor,2,
+cuadro52_conciliacion_calendarios,Concepto,Rezago máximo del VIX (días naturales),Valor,10,
+cuadro55_reemplazos_bono_m,Fecha del reemplazo,2004-01-08,Nuevo rendimiento (%),8.34173,0.000011
+cuadro55_reemplazos_bono_m,Fecha del reemplazo,2025-10-29,Nuevo rendimiento (%),8.82988,0.000011
+cuadro56_duracion_bono_m,Cuartil de plazo residual,Q1 (más corto),Sensibilidad implícita (años),5.58415,0.000011
+cuadro56_duracion_bono_m,Cuartil de plazo residual,Q4 (más largo),Sensibilidad implícita (años),7.15104,0.000011
+cuadro57_descriptivos_series_de_trabajo,Serie,log(VIX) predeterminado,Media,2.92697,0.000011
+cuadro57_descriptivos_series_de_trabajo,Serie,Rendimiento del IPC,Media,0.04237,0.000011
+cuadro57_descriptivos_series_de_trabajo,Serie,Cambio de tasa del Bono M,D.E.,8.16922,0.000011
+cuadro58_tiie_cambio_metodologico,Metodología,Hechos de mercado; desde 2025,N,393,0
+cuadro58_tiie_cambio_metodologico,Metodología,Hechos de mercado; desde 2025,Ceros (%),34.35115,0.000011
+cuadro63_muestras_de_estimacion,Muestra,Núcleo,Inicio,1999-01-06,
+cuadro63_muestras_de_estimacion,Muestra,Núcleo,Observaciones,6705,0
+cuadro63_muestras_de_estimacion,Muestra,Ampliada,Inicio,2003-05-19,
+cuadro63_muestras_de_estimacion,Muestra,Ampliada,Observaciones,5630,0

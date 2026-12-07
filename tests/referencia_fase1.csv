@@ -1,0 +1,240 @@
+archivo,claves,fila,columna,valor,tolerancia,origen
+etapa0_protocolo/cuadros/cuadro07_particion_fuera_de_muestra,Subconjunto,Estimación,Observaciones,5270,,tesis
+etapa0_protocolo/cuadros/cuadro07_particion_fuera_de_muestra,Subconjunto,Evaluación,Observaciones,1655,,tesis
+etapa0_protocolo/cuadros/cuadro19_calendario_de_reestimacion,Bloque,83,Pronósticos,15,,tesis
+etapa0_protocolo/cuadros/cuadro09_recuperacion_del_modelo_verdadero,Función de pérdida,QLIKE (primaria),Recupera también frente al rival casi idéntico,0.72,0.0001,tesis
+etapa0_protocolo/cuadros/cuadro11_mcs_cinco_candidatos,Modelo,Verdadero,p_MCS,0.237,0.0001,tesis
+etapa0_protocolo/cuadros/cuadro14_tamano_diebold_mariano,Rezagos de Bartlett,20,Tasa de rechazo bajo H0,0.06,0.0001,tesis
+etapa0_protocolo/cuadros/cuadro17_mcs_series_reales_filtros_fijos,Serie|Modelo,"MXN/USD|GARCH(1,1)",Perdida_media,0.25878,0.00001,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/USD|E01,Persistencia,0.98904,0.00005,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/EUR|E01,Persistencia,0.99324,0.00005,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/GBP|E01,Persistencia,0.99080,0.00005,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/JPY|E01,Persistencia,0.98703,0.00005,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/CNY|E01,Persistencia,0.99349,0.00005,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/JPY|E01,Vida media,53.1,0.5,tesis
+etapa1_linea_base/cuadros/cuadro17_persistencia,Serie|ID,MXN/CNY|E01,Vida media,106.2,0.5,tesis
+etapa1_linea_base/cuadros/cuadro14_diferencias_en_escala_total,Serie|ID,MXN/USD|E04,dBIC total,-1.508,0.01,tesis
+etapa1_linea_base/cuadros/cuadro14_diferencias_en_escala_total,Serie|ID,MXN/EUR|E04,dBIC total,-1.148,0.01,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/USD|E05,dBIC total vs E01,-36.768,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/EUR|E05,dBIC total vs E01,-2.062,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/GBP|E05,dBIC total vs E01,-4.368,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/JPY|E05,dBIC total vs E01,-30.700,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/CNY|E05,dBIC total vs E01,-11.859,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/USD|E06,dBIC total vs E01,-52.631,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/EUR|E06,dBIC total vs E01,-8.900,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/GBP|E06,dBIC total vs E01,-15.169,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/JPY|E06,dBIC total vs E01,-46.009,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/CNY|E06,dBIC total vs E01,-25.315,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/USD|E07,dBIC total vs E01,-46.109,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/EUR|E07,dBIC total vs E01,1.395,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/GBP|E07,dBIC total vs E01,-6.005,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/JPY|E07,dBIC total vs E01,-34.804,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro12_18_27_criterios_frente_a_e01,Serie|ID,MXN/CNY|E07,dBIC total vs E01,-19.102,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro39_razones_de_asimetria,Serie,MXN/USD,E06 varianza,1.298,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro39_razones_de_asimetria,Serie,MXN/EUR,E06 varianza,1.123,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro39_razones_de_asimetria,Serie,MXN/GBP,E06 varianza,1.116,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro39_razones_de_asimetria,Serie,MXN/JPY,E06 varianza,1.281,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro39_razones_de_asimetria,Serie,MXN/CNY,E06 varianza,1.265,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro33_diagnosticos_y_engle_ng,Serie|ID,MXN/JPY|E06,p conjunto,0.476,0.0006,tesis
+etapa2_asimetria/cuadros/cuadro33_diagnosticos_y_engle_ng,Serie|ID,MXN/USD|E05,p conjunto,0.077,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/USD|E08,d,0.354,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/EUR|E08,d,0.369,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/GBP|E08,d,0.338,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/JPY|E08,d,0.279,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/CNY|E08,d,0.392,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/USD|E14,d,0.274,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/EUR|E14,d,0.364,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/GBP|E14,d,0.411,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/JPY|E14,d,0.312,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/CNY|E14,d,0.315,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro18_parametro_fraccional,Serie|ID,MXN/USD|E15,d,0.499,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro13_contra_el_padre_de_memoria_corta,Serie|ID,MXN/USD|E08,Delta LogLik,16.90783,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro13_contra_el_padre_de_memoria_corta,Serie|ID,MXN/USD|E14,Delta BIC total,-41.75243,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro13_contra_el_padre_de_memoria_corta,Serie|ID,MXN/EUR|E14,Delta LogLik,-1.86580,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro13_contra_el_padre_de_memoria_corta,Serie|ID,MXN/GBP|E15,Delta LogLik,-3.59458,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro14_puente_entre_motores,Serie|Puente,MXN/EUR|APARCH,Diferencia BIC total,-2.9463,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro26_seleccion_por_serie,Serie,MXN/USD,Modelo de referencia,E08,,tesis
+etapa3_memoria_larga/cuadros/cuadro26_seleccion_por_serie,Serie,MXN/GBP,Modelo de referencia,E15,,tesis
+etapa3_memoria_larga/cuadros/cuadro26_seleccion_por_serie,Serie,MXN/JPY,Ventaja en BIC total,12.931,0.001,tesis
+etapa3_memoria_larga/cuadros/cuadro21_decaimiento_de_los_ponderadores,Serie|ID,MXN/USD|E14,Fracción del peso más allá de 100,0.132,0.0006,tesis
+etapa3_memoria_larga/cuadros/cuadro21_decaimiento_de_los_ponderadores,Serie|ID,MXN/CNY|E08,Fracción del peso más allá de 100,0.093,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/USD|E09,LogLik,-4337.988,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/EUR|E09,LogLik,-5708.732,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/GBP|E09,LogLik,-5568.371,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/JPY|E09,LogLik,-6595.672,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/CNY|E09,LogLik,-3252.762,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro21_criterios_de_informacion,Serie|ID,MXN/USD|K1,LogLik,-4363.502,0.002,tesis
+etapa4_cambio_regimen/cuadros/cuadro14_lectura_de_la_cadena,Serie|ID,MXN/JPY|E09,Lambda2,-0.270,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro15_coincidencia_con_la_cronologia,Serie|Ventana,MXN/USD|2008-01 a 2008-12,Probabilidad media en el episodio,0.453,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro15_coincidencia_con_la_cronologia,Serie|Ventana,MXN/USD|2008-01 a 2008-12,Probabilidad media en la muestra,0.449,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/USD,Duración tranquila,5.0,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/EUR,Duración tranquila,154.9,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/GBP,Duración tranquila,122.6,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/JPY,Duración tranquila,1.8,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/CNY,Duración tranquila,145.7,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/USD,Duración de estrés,4.1,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/EUR,Duración de estrés,25.0,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/GBP,Duración de estrés,26.0,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/JPY,Duración de estrés,1.4,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/CNY,Duración de estrés,54.1,0.1,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/USD,Razón de escalas,1.157,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/EUR,Razón de escalas,1.419,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/GBP,Razón de escalas,1.348,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/JPY,Razón de escalas,1.283,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/CNY,Razón de escalas,1.713,0.0006,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/USD,Ocupación de estrés (%),44.9,0.06,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/EUR,Ocupación de estrés (%),13.6,0.06,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/GBP,Ocupación de estrés (%),17.2,0.06,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/JPY,Ocupación de estrés (%),43.7,0.06,tesis
+etapa4_cambio_regimen/cuadros/cuadro30_31_anatomia_de_los_estados,Serie,MXN/CNY,Ocupación de estrés (%),27.6,0.06,tesis
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/USD,ID,E14,,tesis
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/EUR,ID,E15,,tesis
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/GBP,ID,E15,,tesis
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/JPY,ID,E14,,tesis
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/CNY,ID,E14,,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E14,QLIKE,0.21045,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E15,QLIKE,0.22609,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/EUR|E14,QLIKE,0.11037,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/EUR|E15,QLIKE,0.10037,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/GBP|E14,QLIKE,0.16436,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/GBP|E15,QLIKE,0.15814,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E14,QLIKE,0.63141,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E15,QLIKE,0.63877,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E14,QLIKE,0.19225,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E15,QLIKE,0.19975,0.0001,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E09,QLIKE,0.25631,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E10,QLIKE,0.25173,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E09,QLIKE,0.66044,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E10,QLIKE,0.66375,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E09,QLIKE,0.22395,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E10,QLIKE,0.21684,0.0005,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/USD|E14,d_min,0.283,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/USD|E14,d_max,0.317,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/JPY|E14,d_min,0.371,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/JPY|E14,d_max,0.415,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/CNY|E14,d_min,0.290,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/CNY|E14,d_max,0.342,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana,Serie|ID,MXN/EUR|E15,Fraccion_en_frontera,1,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/USD|2,Superaciones,79,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/USD|3,Superaciones,135,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/EUR|2,Superaciones,255,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/EUR|3,Superaciones,46,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/GBP|2,Superaciones,160,2,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/GBP|3,Superaciones,261,2,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/CNY|2,Superaciones,62,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/CNY|3,Superaciones,137,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/JPY|2,B,999,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/JPY|2,p_Holm,0.038,0.003,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/JPY|2,Estado,INCONCLUSO_MC,,tesis
+etapa6_seleccion/cuadros/cuadro28_29_bds_bootstrap_parametrico,Serie|Dimension,MXN/JPY|3,Estado,NO_RECHAZA,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/USD,t sesgada,18,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/USD,FHS,14,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/USD,EVT,14,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/EUR,t sesgada,19,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/EUR,FHS,10,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/EUR,EVT,8,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/GBP,t sesgada,14,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/GBP,FHS,11,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/GBP,EVT,11,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/JPY,t sesgada,23,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/JPY,FHS,13,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/JPY,EVT,16,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/CNY,t sesgada,20,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/CNY,FHS,19,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/CNY,EVT,20,,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/USD,ES medio t,2.253,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/USD,ES medio EVT,2.362,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/EUR,ES medio t,2.123,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/EUR,ES medio EVT,2.345,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/GBP,ES medio t,2.107,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/GBP,ES medio EVT,2.063,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/JPY,ES medio t,2.803,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/JPY,ES medio EVT,3.148,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/CNY,ES medio t,2.309,0.0006,tesis
+articulo_1/cuadros/tabla6_colas,Cruce,MXN/CNY,ES medio EVT,2.221,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/USD,Sigma mediana,0.564,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/USD,Sigma máxima,4.046,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/USD,ES mediano,1.977,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/USD,ES máximo,13.597,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/EUR,ES máximo,9.909,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/GBP,ES máximo,8.404,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/JPY,ES máximo,18.300,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/CNY,ES máximo,14.451,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/JPY,Sigma máxima,5.012,0.0006,tesis
+articulo_1/cuadros/tabla7_economia,Serie,MXN/CNY,Sigma mediana,0.609,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro21_excepciones_agregadas,Metodo|Cola|Nivel,PAR|Superior|0.01,Observadas,94,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro21_excepciones_agregadas,Metodo|Cola|Nivel,PAR|Inferior|0.01,Observadas,52,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro21_excepciones_agregadas,Metodo|Cola|Nivel,EVT|Superior|0.01,Observadas,69,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro21_excepciones_agregadas,Metodo|Cola|Nivel,EVT|Inferior|0.01,Observadas,88,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,EVT,Rechazos cc,4,,corregida
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,FHS,Rechazos cc,2,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,PAR,Rechazos cc,2,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,EVT,Rechazos cc Holm,0,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,EVT,ES evaluables,38,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,FHS,ES evaluables,39,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,PAR,ES evaluables,36,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,EVT,Rechazos ES,4,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,FHS,Rechazos ES,4,,corregida
+etapa7_riesgo_de_cola/cuadros/cuadro18_20_resumen_por_enfoque,Metodo,PAR,Rechazos ES,2,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/JPY|PAR|Superior|0.01,p_uc,0.026,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/JPY|PAR|Superior|0.01,p_cc,0.058,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro07_10_cola_por_bloque,Serie|Bloque,MXN/USD|14,exc_sup,26,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro07_10_cola_por_bloque,Serie|Bloque,MXN/USD|83,exc_sup,164,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro17_sensibilidad_a_la_ventana_de_cola,Ventana,500,Correlación con la principal,0.978,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro17_sensibilidad_a_la_ventana_de_cola,Ventana,1500,Correlación con la principal,0.995,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro17_sensibilidad_a_la_ventana_de_cola,Ventana,500,Razón mediana,1.007,0.0006,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro17_sensibilidad_a_la_ventana_de_cola,Ventana,1500,Razón mediana,0.990,0.0006,tesis
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E01,QLIKE,0.26507,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/EUR|E01,QLIKE,0.12590,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/GBP|E01,QLIKE,0.17890,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E01,QLIKE,0.66674,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E01,QLIKE,0.23476,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/USD|E08,QLIKE,0.24131,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/EUR|E06,QLIKE,0.11585,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/GBP|E08,QLIKE,0.16943,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/JPY|E07,QLIKE,0.64212,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro_ranking_qlike,Serie|ID,MXN/CNY|E08,QLIKE,0.21724,0.0001,corregida
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/USD,MCS90,E14,,corregida
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/EUR,MCS90,"E01, E05, E06, E07, E08, E09, E14, E15",,corregida
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/GBP,Tamano,9,,corregida
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/JPY,MCS90,"E06, E07, E14, E15",,corregida
+etapa6_seleccion/cuadros/cuadro09_canonico_y_conjunto_superior,Serie,MXN/CNY,MCS90,"E10, E14, E15",,corregida
+etapa6_seleccion/cuadros/cuadro10_11_identificacion_del_canonico,Serie,MXN/EUR,Rival,E14,,corregida
+etapa6_seleccion/cuadros/cuadro10_11_identificacion_del_canonico,Serie,MXN/GBP,Rival,E09,,corregida
+etapa6_seleccion/cuadros/cuadro10_11_identificacion_del_canonico,Serie,MXN/GBP,Dias_cuya_omision_invierte,1,,corregida
+etapa6_seleccion/cuadros/cuadro10_11_identificacion_del_canonico,Serie,MXN/EUR,p_DM_HAC20,0.32419,0.002,corregida
+etapa6_seleccion/cuadros/cuadro10_11_identificacion_del_canonico,Serie,MXN/GBP,p_DM_HAC20,0.65504,0.002,corregida
+etapa6_seleccion/cuadros/cuadro21_ganador_por_anio,Serie|Año,MXN/GBP|2021,Ganador,E15,,corregida
+etapa6_seleccion/cuadros/cuadro21_ganador_por_anio,Serie|Año,MXN/GBP|2026,Ganador,E15,,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/USD,QLIKE base,0.2651,0.0001,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/EUR,QLIKE base,0.1259,0.0001,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/GBP,QLIKE base,0.1789,0.0001,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/JPY,QLIKE base,0.6667,0.0001,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/CNY,QLIKE base,0.2348,0.0001,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/USD,QLIKE elegida,0.2105,0.0001,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/EUR,QLIKE elegida,0.1004,0.0001,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/GBP,QLIKE elegida,0.1581,0.0001,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/JPY,QLIKE elegida,0.6314,0.0001,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/CNY,QLIKE elegida,0.1922,0.0001,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/USD,MCS 90%,1,,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/EUR,MCS 90%,8,,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/GBP,MCS 90%,9,,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/JPY,MCS 90%,4,,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/CNY,MCS 90%,3,,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/USD,"Valor p (DM, HAC 20, Holm)",0.0001,0.002,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/EUR,"Valor p (DM, HAC 20, Holm)",0.2097,0.002,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/GBP,"Valor p (DM, HAC 20, Holm)",0.5199,0.002,corregida
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/JPY,"Valor p (DM, HAC 20, Holm)",0.0070,0.0005,tesis
+articulo_1/cuadros/tabla5_seleccion,Cruce,MXN/CNY,"Valor p (DM, HAC 20, Holm)",0.0095,0.002,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/USD,Ordinario,15.621,0.05,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/USD,Extremo,-53.632,0.05,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/EUR,Ordinario,-38.543,0.05,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/CNY,Ordinario,-2.552,0.05,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/CNY,Gana en,"Ordinario, Alto, Extremo",,corregida
+etapa10_consolidacion/cuadros/cuadro_ventaja_por_magnitud,Serie,MXN/GBP,Gana en,"Ordinario, Extremo",,corregida
+etapa10_consolidacion/cuadros/cuadro_seleccion_frente_a_la_linea_base,Serie,MXN/EUR,Concluyente,FALSE,,corregida
+etapa10_consolidacion/cuadros/cuadro_seleccion_frente_a_la_linea_base,Serie,MXN/CNY,Concluyente,TRUE,,tesis
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/USD|EVT|Superior|0.025,Observadas,29,,corregida
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/USD|EVT|Inferior|0.05,ES_p_Holm_nivel,0.056,0.002,corregida
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/USD|FHS|Inferior|0.05,ES_p_Holm_nivel,0.028,0.002,corregida
+etapa7_riesgo_de_cola/cuadros/cuadro22_33_retrocontrastes,Serie|Metodo|Cola|Nivel,MXN/USD|EVT|Inferior|0.01,p_cc_Holm_nivel,0.022,0.0005,tesis
