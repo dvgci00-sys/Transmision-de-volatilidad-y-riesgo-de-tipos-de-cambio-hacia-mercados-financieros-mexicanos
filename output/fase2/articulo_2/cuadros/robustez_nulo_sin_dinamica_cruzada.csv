@@ -1,0 +1,4 @@
+﻿"Sistema","TCI_observado","NET_observado","TCI_nulo_analitico","NET_nulo_analitico","TCI_nulo_mediana","TCI_nulo_P025","TCI_nulo_P975","NET_nulo_mediana","NET_nulo_P025","NET_nulo_P975","NET_nulo_P99","NET_nulo_maximo","Replicas_mayores_o_iguales","Valor_p_Monte_Carlo","Replicas","Semilla"
+"S1_sigma_A",38.8171,18.7463,33.2784,7.934,33.2558,32.0293,34.5371,8.1007,2.8825,14.3799,16.2035,19.5013,2,0.0015,2000,20261207
+"S1_sigma_B",38.2785,32.9725,30.2335,0.3287,30.4937,29.6594,31.4474,1.1568,-0.344,5.4456,6.3346,9.4881,0,0.0005,2000,20261208
+"S1_EVT_A",44.5591,18.0131,38.459,7.6414,38.3538,36.9427,39.6798,7.7949,2.5518,13.7188,14.7394,17.8207,0,0.0005,2000,20261209

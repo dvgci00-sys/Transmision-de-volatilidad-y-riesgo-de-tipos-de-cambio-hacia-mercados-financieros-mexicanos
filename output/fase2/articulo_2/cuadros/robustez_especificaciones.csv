@@ -1,0 +1,11 @@
+﻿"Sistema","Especificacion","Nodos","Rezagos","TCI","NET_bloque_cambiario","Recibido_IPC","Recibido_TIIE","Recibido_Bono_M","Mayor_receptor","Radio_espectral"
+"S1_sigma_A","Principal",7,2,38.8171,18.7463,15.9386,1.4414,14.738,"IPC",0.9809
+"S1_sigma_A","Nulo sin dinámica cruzada (analítico)",7,2,33.2784,7.934,9.4386,0.1861,7.336,"IPC",
+"S1_sigma_A","Control global: log VIX predeterminado y su rezago (VARX)",7,2,37.3069,15.3962,12.0435,1.6269,12.6008,"Bono M",0.9705
+"S1_sigma_A","VAR con estructura HAR (1, 5 y 22)",7,22,40.7977,25.7062,21.1525,0.9016,21.4077,"Bono M",0.9946
+"S1_sigma_A","VAR en primeras diferencias (orden por BIC)",7,1,33.1234,7.693,9.3085,0.155,7.2082,"IPC",0.2006
+"S1_sigma_A","Sin el MXN/USD",6,2,29.7289,11.7663,12.304,0.9734,9.7081,"IPC",0.9815
+"S1_sigma_A","Sin el MXN/EUR",6,2,29.2371,12.1866,13.3542,0.556,11.2845,"IPC",0.9809
+"S1_sigma_A","Sin el MXN/GBP",6,2,30.1815,12.7239,12.8325,1.3055,11.4798,"IPC",0.9808
+"S1_sigma_A","Sin el MXN/JPY",6,2,29.9786,13.5377,11.1891,1.4244,12.4651,"Bono M",0.9808
+"S1_sigma_A","Solo el MXN/USD como bloque cambiario",4,2,7.704,2.6676,4.639,0.282,6.0708,"Bono M",0.9807

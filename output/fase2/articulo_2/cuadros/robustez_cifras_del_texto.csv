@@ -1,0 +1,59 @@
+﻿"Prueba","Cifra","Valor"
+"Nulo","S1_sigma_A: NET del bloque observado (pp)",18.7463
+"Nulo","S1_sigma_A: NET del bloque sin dinámica cruzada, analítico (pp)",7.934
+"Nulo","S1_sigma_A: parte del NET que reproduce el nulo analítico (%)",42.323
+"Nulo","S1_sigma_A: mediana del NET bajo el nulo (pp)",8.1007
+"Nulo","S1_sigma_A: percentil 2.5 del NET bajo el nulo (pp)",2.8825
+"Nulo","S1_sigma_A: percentil 97.5 del NET bajo el nulo (pp)",14.3799
+"Nulo","S1_sigma_A: percentil 99 del NET bajo el nulo (pp)",16.2035
+"Nulo","S1_sigma_A: valor p de Monte Carlo del NET",0.0015
+"Nulo","S1_sigma_B: NET del bloque observado (pp)",32.9725
+"Nulo","S1_sigma_B: NET del bloque sin dinámica cruzada, analítico (pp)",0.3287
+"Nulo","S1_sigma_B: parte del NET que reproduce el nulo analítico (%)",0.9969
+"Nulo","S1_sigma_B: mediana del NET bajo el nulo (pp)",1.1568
+"Nulo","S1_sigma_B: percentil 2.5 del NET bajo el nulo (pp)",-0.344
+"Nulo","S1_sigma_B: percentil 97.5 del NET bajo el nulo (pp)",5.4456
+"Nulo","S1_sigma_B: percentil 99 del NET bajo el nulo (pp)",6.3346
+"Nulo","S1_sigma_B: valor p de Monte Carlo del NET",0.0005
+"Nulo","S1_EVT_A: NET del bloque observado (pp)",18.0131
+"Nulo","S1_EVT_A: NET del bloque sin dinámica cruzada, analítico (pp)",7.6414
+"Nulo","S1_EVT_A: parte del NET que reproduce el nulo analítico (%)",42.4212
+"Nulo","S1_EVT_A: mediana del NET bajo el nulo (pp)",7.7949
+"Nulo","S1_EVT_A: percentil 2.5 del NET bajo el nulo (pp)",2.5518
+"Nulo","S1_EVT_A: percentil 97.5 del NET bajo el nulo (pp)",13.7188
+"Nulo","S1_EVT_A: percentil 99 del NET bajo el nulo (pp)",14.7394
+"Nulo","S1_EVT_A: valor p de Monte Carlo del NET",0.0005
+"Especificaciones","Principal: NET del bloque (pp)",18.7463
+"Especificaciones","Nulo sin dinámica cruzada (analítico): NET del bloque (pp)",7.934
+"Especificaciones","Control global: log VIX predeterminado y su rezago (VARX): NET del bloque (pp)",15.3962
+"Especificaciones","VAR con estructura HAR (1, 5 y 22): NET del bloque (pp)",25.7062
+"Especificaciones","VAR en primeras diferencias (orden por BIC): NET del bloque (pp)",7.693
+"Especificaciones","Sin el MXN/USD: NET del bloque (pp)",11.7663
+"Especificaciones","Sin el MXN/EUR: NET del bloque (pp)",12.1866
+"Especificaciones","Sin el MXN/GBP: NET del bloque (pp)",12.7239
+"Especificaciones","Sin el MXN/JPY: NET del bloque (pp)",13.5377
+"Especificaciones","Solo el MXN/USD como bloque cambiario: NET del bloque (pp)",2.6676
+"Especificaciones","Sin cada cruce: NET mínimo (pp)",11.7663
+"Especificaciones","Sin cada cruce: NET máximo (pp)",13.5377
+"Persistencia","Radio espectral del VAR principal",0.9809
+"Persistencia","Vida media implícita del radio espectral (observaciones)",35.8687
+"Ventana móvil","S1_sigma_A, ventana de 250: ventanas con NET del bloque positivo (%)",91.5111
+"Ventana móvil","S1_sigma_A, ventana de 250: mediana del NET del bloque (pp)",24.3322
+"Ventana móvil","S1_sigma_A, ventana de 250: mediana del TCI (%)",43.3827
+"Ventana móvil","S1_sigma_A, ventana de 250: máximo del TCI (%)",85.2321
+"Ventana móvil","S1_sigma_A, ventana de 500: ventanas con NET del bloque positivo (%)",93.5348
+"Ventana móvil","S1_sigma_A, ventana de 500: mediana del NET del bloque (pp)",26.9532
+"Ventana móvil","S1_sigma_A, ventana de 500: mediana del TCI (%)",41.8975
+"Ventana móvil","S1_sigma_A, ventana de 500: máximo del TCI (%)",57.8498
+"Ventana móvil","S1_EVT_A, ventana de 250: ventanas con NET del bloque positivo (%)",90.8087
+"Ventana móvil","S1_EVT_A, ventana de 250: mediana del NET del bloque (pp)",18.7339
+"Ventana móvil","S1_EVT_A, ventana de 250: mediana del TCI (%)",45.8216
+"Ventana móvil","S1_EVT_A, ventana de 250: máximo del TCI (%)",70.2919
+"Ventana móvil","S1_EVT_A, ventana de 500: ventanas con NET del bloque positivo (%)",92.1614
+"Ventana móvil","S1_EVT_A, ventana de 500: mediana del NET del bloque (pp)",19.8206
+"Ventana móvil","S1_EVT_A, ventana de 500: mediana del TCI (%)",45.6124
+"Ventana móvil","S1_EVT_A, ventana de 500: máximo del TCI (%)",62.1674
+"Persistencia","Volatilidad: nodos en que ADF rechaza la raíz unitaria al 5%",7
+"Persistencia","Volatilidad: nodos en que KPSS rechaza la estacionariedad al 5%",7
+"Persistencia","Volatilidad: longitud de bloque de Politis y White para bloques móviles, mínima",151.02
+"Persistencia","Volatilidad: longitud de bloque de Politis y White para bloques móviles, máxima",187.0573
