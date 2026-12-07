@@ -1,0 +1,7 @@
+﻿"Verificacion","OK"
+"Residuos de la historia = (r - mu) / sigma",TRUE
+"Residuos fuera de muestra = (r - mu) / sigma",TRUE
+"log sigma = log(h) / 2 en el panel",TRUE
+"Paneles con las mismas fechas y sin huecos",TRUE
+"Rendimientos de la historia iguales a los de la Fase 0",TRUE
+"PIT histórico en (0, 1)",TRUE

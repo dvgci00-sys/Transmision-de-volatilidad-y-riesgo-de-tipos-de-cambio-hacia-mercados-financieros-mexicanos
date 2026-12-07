@@ -1,0 +1,3 @@
+﻿"Construccion","N","Media_pb","Desviacion_pb","Asimetria","Curtosis_Pearson","Minimo_pb","Maximo_pb"
+"Fase 0 (sin corrección de cupón)",5630,-0.025024,8.169222,-0.394013,26.059798,-103.079145,94.582071
+"Fase 2 (corrección conservadora)",5624,-0.021803,7.770064,-0.362371,19.689712,-103.079145,84.999755

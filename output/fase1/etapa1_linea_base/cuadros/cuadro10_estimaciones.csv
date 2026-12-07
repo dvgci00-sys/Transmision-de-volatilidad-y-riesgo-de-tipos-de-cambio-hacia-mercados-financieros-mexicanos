@@ -1,0 +1,126 @@
+﻿"Serie","ID","Parametro","Estimación","EE robusto","Hipótesis nula","p relevante"
+"MXN/USD","E01","mu",-0.00226,0.00688,"0 (bilateral)",0.74233
+"MXN/USD","E01","omega",0.00481,0.0017,"0 (bilateral)",0.0046
+"MXN/USD","E01","alpha1",0.08505,0.01632,"0 (bilateral)",0
+"MXN/USD","E01","beta1",0.90399,0.01839,"0 (bilateral)",0
+"MXN/USD","E01","skew",1.14499,0.0239,"skew = 1 (bilateral)",0
+"MXN/USD","E01","shape",8.33581,0.9488,"shape <= 4 (unilateral)",0
+"MXN/EUR","E01","mu",0.00566,0.00955,"0 (bilateral)",0.5535
+"MXN/EUR","E01","omega",0.00418,0.00129,"0 (bilateral)",0.00116
+"MXN/EUR","E01","alpha1",0.04479,0.00722,"0 (bilateral)",0
+"MXN/EUR","E01","beta1",0.94845,0.00725,"0 (bilateral)",0
+"MXN/EUR","E01","skew",1.08074,0.0209,"skew = 1 (bilateral)",0.00011
+"MXN/EUR","E01","shape",8.38875,1.00312,"shape <= 4 (unilateral)",0.00001
+"MXN/GBP","E01","mu",0.00709,0.00914,"0 (bilateral)",0.43804
+"MXN/GBP","E01","omega",0.00517,0.00172,"0 (bilateral)",0.00261
+"MXN/GBP","E01","alpha1",0.04267,0.00855,"0 (bilateral)",0
+"MXN/GBP","E01","beta1",0.94813,0.00931,"0 (bilateral)",0
+"MXN/GBP","E01","skew",1.04322,0.01924,"skew = 1 (bilateral)",0.02465
+"MXN/GBP","E01","shape",8.62345,1.10775,"shape <= 4 (unilateral)",0.00001
+"MXN/JPY","E01","mu",-0.00147,0.01118,"0 (bilateral)",0.89535
+"MXN/JPY","E01","omega",0.01112,0.00954,"0 (bilateral)",0.24352
+"MXN/JPY","E01","alpha1",0.06063,0.03054,"0 (bilateral)",0.04707
+"MXN/JPY","E01","beta1",0.9264,0.03996,"0 (bilateral)",0
+"MXN/JPY","E01","skew",1.12356,0.02169,"skew = 1 (bilateral)",0
+"MXN/JPY","E01","shape",8.40713,0.93114,"shape <= 4 (unilateral)",0
+"MXN/CNY","E01","mu",0.01249,0.00877,"0 (bilateral)",0.15419
+"MXN/CNY","E01","omega",0.00354,0.00156,"0 (bilateral)",0.02276
+"MXN/CNY","E01","alpha1",0.06724,0.01787,"0 (bilateral)",0.00017
+"MXN/CNY","E01","beta1",0.92625,0.01835,"0 (bilateral)",0
+"MXN/CNY","E01","skew",1.15385,0.02781,"skew = 1 (bilateral)",0
+"MXN/CNY","E01","shape",7.574,0.98436,"shape <= 4 (unilateral)",0.00014
+"MXN/USD","E02","mu",-0.00229,0.00693,"0 (bilateral)",0.74101
+"MXN/USD","E02","omega",0.00482,0.00203,"0 (bilateral)",0.01742
+"MXN/USD","E02","alpha1",0.08513,0.01912,"0 (bilateral)",0.00001
+"MXN/USD","E02","alpha2",0,0.0245,"0 (bilateral)",1
+"MXN/USD","E02","beta1",0.90387,0.02345,"0 (bilateral)",0
+"MXN/USD","E02","skew",1.14487,0.024,"skew = 1 (bilateral)",0
+"MXN/USD","E02","shape",8.34242,0.95983,"shape <= 4 (unilateral)",0
+"MXN/EUR","E02","mu",0.00561,0.00955,"0 (bilateral)",0.55665
+"MXN/EUR","E02","omega",0.00418,0.00125,"0 (bilateral)",0.00084
+"MXN/EUR","E02","alpha1",0.04478,0.01824,"0 (bilateral)",0.01409
+"MXN/EUR","E02","alpha2",0,0.01779,"0 (bilateral)",1
+"MXN/EUR","E02","beta1",0.94845,0.00685,"0 (bilateral)",0
+"MXN/EUR","E02","skew",1.08072,0.02085,"skew = 1 (bilateral)",0.00011
+"MXN/EUR","E02","shape",8.39262,0.96123,"shape <= 4 (unilateral)",0
+"MXN/GBP","E02","mu",0.00707,0.00915,"0 (bilateral)",0.4394
+"MXN/GBP","E02","omega",0.00519,0.0017,"0 (bilateral)",0.00224
+"MXN/GBP","E02","alpha1",0.04275,0.02198,"0 (bilateral)",0.05178
+"MXN/GBP","E02","alpha2",0,0.02169,"0 (bilateral)",1
+"MXN/GBP","E02","beta1",0.94803,0.00895,"0 (bilateral)",0
+"MXN/GBP","E02","skew",1.04319,0.01921,"skew = 1 (bilateral)",0.02457
+"MXN/GBP","E02","shape",8.62963,1.07831,"shape <= 4 (unilateral)",0.00001
+"MXN/JPY","E02","mu",-0.00144,0.0114,"0 (bilateral)",0.89915
+"MXN/JPY","E02","omega",0.01116,0.02425,"0 (bilateral)",0.64545
+"MXN/JPY","E02","alpha1",0.06074,0.01647,"0 (bilateral)",0.00023
+"MXN/JPY","E02","alpha2",0,0.07952,"0 (bilateral)",1
+"MXN/JPY","E02","beta1",0.92624,0.10752,"0 (bilateral)",0
+"MXN/JPY","E02","skew",1.12361,0.02357,"skew = 1 (bilateral)",0
+"MXN/JPY","E02","shape",8.41617,0.95716,"shape <= 4 (unilateral)",0
+"MXN/CNY","E02","mu",0.01235,0.00879,"0 (bilateral)",0.15968
+"MXN/CNY","E02","omega",0.00354,0.00209,"0 (bilateral)",0.09013
+"MXN/CNY","E02","alpha1",0.06853,0.03198,"0 (bilateral)",0.03213
+"MXN/CNY","E02","alpha2",0,0.04546,"0 (bilateral)",1
+"MXN/CNY","E02","beta1",0.92531,0.02767,"0 (bilateral)",0
+"MXN/CNY","E02","skew",1.15463,0.02783,"skew = 1 (bilateral)",0
+"MXN/CNY","E02","shape",7.61264,0.99612,"shape <= 4 (unilateral)",0.00014
+"MXN/USD","E03","mu",-0.00265,0.00688,"0 (bilateral)",0.70026
+"MXN/USD","E03","omega",0.00542,0.00178,"0 (bilateral)",0.00233
+"MXN/USD","E03","alpha1",0.09832,0.01689,"0 (bilateral)",0
+"MXN/USD","E03","beta1",0.70071,0.07738,"0 (bilateral)",0
+"MXN/USD","E03","beta2",0.18856,0.0755,"0 (bilateral)",0.0125
+"MXN/USD","E03","skew",1.14384,0.02384,"skew = 1 (bilateral)",0
+"MXN/USD","E03","shape",8.38133,0.95927,"shape <= 4 (unilateral)",0
+"MXN/EUR","E03","mu",0.00565,0.00953,"0 (bilateral)",0.55345
+"MXN/EUR","E03","omega",0.00611,0.00248,"0 (bilateral)",0.01371
+"MXN/EUR","E03","alpha1",0.06659,0.01501,"0 (bilateral)",0.00001
+"MXN/EUR","E03","beta1",0.40758,0.00854,"0 (bilateral)",0
+"MXN/EUR","E03","beta2",0.51584,0.00812,"0 (bilateral)",0
+"MXN/EUR","E03","skew",1.08085,0.02081,"skew = 1 (bilateral)",0.0001
+"MXN/EUR","E03","shape",8.49442,1.01011,"shape <= 4 (unilateral)",0
+"MXN/GBP","E03","mu",0.00721,0.00914,"0 (bilateral)",0.43038
+"MXN/GBP","E03","omega",0.00646,0.00379,"0 (bilateral)",0.0882
+"MXN/GBP","E03","alpha1",0.05377,0.02039,"0 (bilateral)",0.00835
+"MXN/GBP","E03","beta1",0.63858,0.01303,"0 (bilateral)",0
+"MXN/GBP","E03","beta2",0.29606,0.01212,"0 (bilateral)",0
+"MXN/GBP","E03","skew",1.04306,0.01917,"skew = 1 (bilateral)",0.02466
+"MXN/GBP","E03","shape",8.68162,1.11202,"shape <= 4 (unilateral)",0.00001
+"MXN/JPY","E03","mu",-0.00161,0.01117,"0 (bilateral)",0.88554
+"MXN/JPY","E03","omega",0.01215,0.01474,"0 (bilateral)",0.4096
+"MXN/JPY","E03","alpha1",0.06699,0.04729,"0 (bilateral)",0.15663
+"MXN/JPY","E03","beta1",0.7996,0.03246,"0 (bilateral)",0
+"MXN/JPY","E03","beta2",0.11921,0.03006,"0 (bilateral)",0.00007
+"MXN/JPY","E03","skew",1.12362,0.02227,"skew = 1 (bilateral)",0
+"MXN/JPY","E03","shape",8.41369,0.95317,"shape <= 4 (unilateral)",0
+"MXN/CNY","E03","mu",0.01212,0.00871,"0 (bilateral)",0.16404
+"MXN/CNY","E03","omega",0.00399,0.00161,"0 (bilateral)",0.01286
+"MXN/CNY","E03","alpha1",0.07848,0.01802,"0 (bilateral)",0.00001
+"MXN/CNY","E03","beta1",0.74606,0.00931,"0 (bilateral)",0
+"MXN/CNY","E03","beta2",0.16847,0.00878,"0 (bilateral)",0
+"MXN/CNY","E03","skew",1.15426,0.02783,"skew = 1 (bilateral)",0
+"MXN/CNY","E03","shape",7.61271,0.99767,"shape <= 4 (unilateral)",0.00015
+"MXN/USD","E04","mu",-0.00161,0.0069,"0 (bilateral)",0.81537
+"MXN/USD","E04","omega",0.00315,0.00107,"0 (bilateral)",0.00315
+"MXN/USD","E04","alpha1",0.0931,0.0166,"0 (bilateral)",0
+"MXN/USD","E04","skew",1.14753,0.02447,"skew = 1 (bilateral)",0
+"MXN/USD","E04","shape",7.77896,0.79572,"shape <= 4 (unilateral)",0
+"MXN/EUR","E04","mu",0.0064,0.00923,"0 (bilateral)",0.4882
+"MXN/EUR","E04","omega",0.00198,0.00075,"0 (bilateral)",0.00855
+"MXN/EUR","E04","alpha1",0.04857,0.00783,"0 (bilateral)",0
+"MXN/EUR","E04","skew",1.08005,0.02039,"skew = 1 (bilateral)",0.00009
+"MXN/EUR","E04","shape",7.81205,0.84651,"shape <= 4 (unilateral)",0
+"MXN/GBP","E04","mu",0.00783,0.00915,"0 (bilateral)",0.39206
+"MXN/GBP","E04","omega",0.00205,0.00077,"0 (bilateral)",0.00817
+"MXN/GBP","E04","alpha1",0.04746,0.00857,"0 (bilateral)",0
+"MXN/GBP","E04","skew",1.04322,0.02044,"skew = 1 (bilateral)",0.03442
+"MXN/GBP","E04","shape",7.93706,0.88995,"shape <= 4 (unilateral)",0
+"MXN/JPY","E04","mu",-0.00015,0.01097,"0 (bilateral)",0.98943
+"MXN/JPY","E04","omega",0.00482,0.00194,"0 (bilateral)",0.01273
+"MXN/JPY","E04","alpha1",0.06538,0.01337,"0 (bilateral)",0
+"MXN/JPY","E04","skew",1.12459,0.022,"skew = 1 (bilateral)",0
+"MXN/JPY","E04","shape",7.64458,0.79889,"shape <= 4 (unilateral)",0
+"MXN/CNY","E04","mu",0.01343,0.00892,"0 (bilateral)",0.1321
+"MXN/CNY","E04","omega",0.00246,0.0009,"0 (bilateral)",0.00627
+"MXN/CNY","E04","alpha1",0.0725,0.01258,"0 (bilateral)",0
+"MXN/CNY","E04","skew",1.15735,0.02774,"skew = 1 (bilateral)",0
+"MXN/CNY","E04","shape",7.15804,0.80808,"shape <= 4 (unilateral)",0.00005

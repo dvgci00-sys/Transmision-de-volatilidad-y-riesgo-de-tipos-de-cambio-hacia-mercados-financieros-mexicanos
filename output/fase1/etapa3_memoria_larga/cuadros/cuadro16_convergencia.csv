@@ -1,0 +1,16 @@
+﻿"Serie","ID","Clase","Optimizador","Arranque ganador","Log-verosimilitud","Segundos"
+"MXN/USD","E08","A","solnp","desde E01",-4344.9516,10.65
+"MXN/USD","E14","A","solnp (fEGarch)","interno de fEGarch",-4304.36617,6.64
+"MXN/USD","E15","B","solnp (fEGarch)","interno de fEGarch",-4308.44912,6.64
+"MXN/EUR","E08","A","solnp","desde E01",-5728.27359,8.63
+"MXN/EUR","E14","A","solnp (fEGarch)","interno de fEGarch",-5722.97814,5.62
+"MXN/EUR","E15","B","solnp (fEGarch)","interno de fEGarch",-5724.21835,4.63
+"MXN/GBP","E08","A","solnp","desde E01",-5594.24062,9.79
+"MXN/GBP","E14","A","solnp (fEGarch)","interno de fEGarch",-5586.90871,5.13
+"MXN/GBP","E15","B","solnp (fEGarch)","interno de fEGarch",-5586.02649,4
+"MXN/JPY","E08","A","solnp","desde E01",-6608.13512,8.46
+"MXN/JPY","E14","A","solnp (fEGarch)","interno de fEGarch",-6584.35739,4.54
+"MXN/JPY","E15","B","solnp (fEGarch)","interno de fEGarch",-6582.17684,3.93
+"MXN/CNY","E08","A","solnp","desde E01",-3272.82589,6.08
+"MXN/CNY","E14","A","solnp (fEGarch)","interno de fEGarch",-3249.04301,3.37
+"MXN/CNY","E15","B","solnp (fEGarch)","interno de fEGarch",-3253.15436,4.17

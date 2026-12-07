@@ -1,0 +1,6 @@
+﻿"ID","Regla","Resultado","Cumple","Estado","Expectativa"
+"H2.1","NET del bloque FX positivo; IC bootstrap A excluye cero bajo percentil y bajo básico (E04.1e)","NET_FX=18.7463; percentil [9.1830, 33.7366]; básico [3.7559, 28.3095]",,"No evaluable","Se confirma; MXN/USD es el mayor transmisor"
+"H2.2","Bono M mayor receptor desde FX y TIIE menor en S1 sigma A","IPC > Bono M de 7 a 10 años > TIIE a 28 días",FALSE,"No","Se confirma; la lectura de TIIE reconoce sus ceros"
+"H2.3","TCI promedio supera mediana + DE en al menos 4 de 7 episodios","2 de 7",FALSE,"No","Se confirma en 2008 a 2009, marzo y abril de 2020 y junio de 2024; dudosa en 2010 a 2012, 2013, 2014 a 2016 y 2022"
+"H2.7","Máxima diferencia estática < 5 pp y correlación de TCI > 0.95 sobre nodos comunes","máx=2.4939 pp; rho=0.9971",TRUE,"Sí","Se confirma; de no hacerlo, la diferencia es un resultado central"
+"H2.10","Signo se mantiene de A a B; orden invariante entre A y B (E04.2); rango Cholesky <= 10 pp","NET_FX=18.7463 en A y 32.9725 en B; orden invariante (IPC > Bono M > TIIE en B); rango Cholesky=40.3158 pp",FALSE,"No","Se confirma el signo; la magnitud disminuye en B"

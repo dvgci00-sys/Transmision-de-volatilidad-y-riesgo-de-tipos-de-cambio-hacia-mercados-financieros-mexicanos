@@ -1,0 +1,7 @@
+﻿"Sistema","Codigo","Nodos","Desde","Hasta","Filas","p_BIC"
+"Volatilidad, muestra principal","S1_sigma_A",7,2003-05-19,2024-12-31,5232,2
+"Déficit esperado, muestra principal","S1_EVT_A",6,2003-05-19,2024-12-31,5232,2
+"Volatilidad y déficit esperado, muestra extendida","S3T_sigma_A",6,2003-05-19,2026-08-14,5624,2
+"Cambios, muestra principal","S1_Delta_A",7,2003-05-19,2024-12-31,5232,1
+"Cambios, muestra extendida","S3_Delta_A",7,2003-05-19,2026-08-14,5623,1
+"Cambios, extensión sin TIIE","S3T_Delta_A",6,2003-05-19,2026-08-14,5624,1

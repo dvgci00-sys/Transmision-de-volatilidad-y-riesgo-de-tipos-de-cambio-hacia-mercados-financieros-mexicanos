@@ -1,0 +1,6 @@
+﻿"Serie","ID con menor BIC","Ventaja en BIC total","Margen de motor","Separación robusta","Modelo de referencia"
+"MXN/USD","E15",0.404,1.416,"No","E08"
+"MXN/EUR","E08",0.459,0.018,"Sí","E08"
+"MXN/GBP","E15",7.858,0.007,"Sí","E15"
+"MXN/JPY","E15",12.931,3.985,"Sí","E15"
+"MXN/CNY","E14",0.028,2.029,"No","E08"

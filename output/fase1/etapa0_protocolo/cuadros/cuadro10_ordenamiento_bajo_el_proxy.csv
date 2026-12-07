@@ -1,0 +1,3 @@
+﻿"Proxy","Ordenamiento por QLIKE","Correlación de rangos"
+"Rendimiento al cuadrado (disponible)","Verdadero < Cercano < EWMA < Constante < Malo",0.9
+"Varianza condicional verdadera (no observable)","Verdadero < Cercano < EWMA < Malo < Constante",0.9

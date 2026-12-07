@@ -1,0 +1,10 @@
+﻿"Especificacion","TCI_vol","NET_FX_vol","TCI_ES","NET_FX_ES"
+"Principal",38.82,18.75,44.56,18.01
+"Horizonte de 5 observaciones",36.6,13.1,42.1,12.53
+"Horizonte de 22 observaciones",42.38,29.06,48.54,28.87
+"Dos rezagos adicionales",39.29,20.32,45.36,21.15
+"Sin marzo y abril de 2020",38.55,17.89,44.44,17.43
+"Sin fechas de horizonte múltiple",38.96,18.26,44.73,17.57
+"Cruces ortogonalizados respecto del MXN/USD",19.84,3.38,24.07,5.08
+"Cholesky, bloque cambiario primero",26.63,16.36,30.79,14.8
+"Cholesky, mercados mexicanos primero",26.17,-23.96,30.22,-21.75

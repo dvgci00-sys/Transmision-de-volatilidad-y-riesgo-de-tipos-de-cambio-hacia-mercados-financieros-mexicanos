@@ -1,0 +1,25 @@
+﻿"Mercado","Transformacion","Exponente","Estimador","d","p_unilateral","Significativo"
+"IPC","Absoluto",0.5,"GPH",0.50066,0,TRUE
+"IPC","Absoluto",0.5,"Whittle local",0.42134,0,TRUE
+"IPC","Absoluto",0.7,"GPH",0.47921,0,TRUE
+"IPC","Absoluto",0.7,"Whittle local",0.44807,0,TRUE
+"IPC","Cuadrado",0.5,"GPH",0.39834,0,TRUE
+"IPC","Cuadrado",0.5,"Whittle local",0.35739,0,TRUE
+"IPC","Cuadrado",0.7,"GPH",0.62317,0,TRUE
+"IPC","Cuadrado",0.7,"Whittle local",0.56947,0,TRUE
+"TIIE a 28 días","Absoluto",0.5,"GPH",0.71286,0,TRUE
+"TIIE a 28 días","Absoluto",0.5,"Whittle local",0.66374,0,TRUE
+"TIIE a 28 días","Absoluto",0.7,"GPH",0.43303,0,TRUE
+"TIIE a 28 días","Absoluto",0.7,"Whittle local",0.42068,0,TRUE
+"TIIE a 28 días","Cuadrado",0.5,"GPH",0.52563,0,TRUE
+"TIIE a 28 días","Cuadrado",0.5,"Whittle local",0.4899,0,TRUE
+"TIIE a 28 días","Cuadrado",0.7,"GPH",0.26888,0,TRUE
+"TIIE a 28 días","Cuadrado",0.7,"Whittle local",0.28314,0,TRUE
+"Bono M de 7 a 10 años","Absoluto",0.5,"GPH",0.24404,0.00339,TRUE
+"Bono M de 7 a 10 años","Absoluto",0.5,"Whittle local",0.27922,0,TRUE
+"Bono M de 7 a 10 años","Absoluto",0.7,"GPH",0.38111,0,TRUE
+"Bono M de 7 a 10 años","Absoluto",0.7,"Whittle local",0.37375,0,TRUE
+"Bono M de 7 a 10 años","Cuadrado",0.5,"GPH",0.07879,0.19101,FALSE
+"Bono M de 7 a 10 años","Cuadrado",0.5,"Whittle local",0.10326,0.05058,FALSE
+"Bono M de 7 a 10 años","Cuadrado",0.7,"GPH",0.22643,0,TRUE
+"Bono M de 7 a 10 años","Cuadrado",0.7,"Whittle local",0.2363,0,TRUE

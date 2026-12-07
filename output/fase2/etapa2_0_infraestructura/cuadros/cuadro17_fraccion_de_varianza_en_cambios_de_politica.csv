@@ -1,0 +1,10 @@
+﻿"Serie","Desde","Hasta","N","Ventanas_con_cambio","Fraccion_de_dias","Fraccion_de_varianza"
+"TIIE a 28 días, fecha de determinación (E02)",2008-01-21,2024-12-31,4105,61,0.0149,0.6841
+"TIIE a 28 días, fecha del SIE",2008-01-21,2024-12-31,4105,61,0.0149,0.0575
+"Bono M 7 a 10 años",2008-01-21,2024-12-31,4089,61,0.0149,0.0458
+"TIIE a 28 días, fecha de determinación (E02)",2025-01-03,2026-08-14,392,10,0.0255,0.6695
+"TIIE a 28 días, fecha del SIE",2025-01-03,2026-08-14,392,10,0.0255,0.0014
+"Bono M 7 a 10 años",2025-01-03,2026-08-14,391,10,0.0256,0.0247
+"TIIE a 28 días, fecha de determinación (E02)",2008-01-21,2026-08-14,4497,71,0.0158,0.6858
+"TIIE a 28 días, fecha del SIE",2008-01-21,2026-08-14,4497,71,0.0158,0.0434
+"Bono M 7 a 10 años",2008-01-21,2026-08-14,4481,71,0.0158,0.0445

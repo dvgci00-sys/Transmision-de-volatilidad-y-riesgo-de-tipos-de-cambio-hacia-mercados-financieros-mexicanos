@@ -1,0 +1,11 @@
+﻿"Serie","Construccion","N","Media","DE","p_KS","p_LB20_nivel","p_LB20_cuadrado","p_LB_nivel_Holm","p_LB_cuadrado_Holm"
+"MXN/USD","Predictiva",1395,0.49919,0.28082,0.36812,0.01303,0.49837,0.1303,1
+"MXN/EUR","Predictiva",1395,0.49756,0.27874,0.24186,0.09419,0.65084,0.6593,1
+"MXN/GBP","Predictiva",1395,0.49363,0.28149,0.07128,0.0554,0.06103,0.4986,0.4986
+"MXN/JPY","Predictiva",1395,0.49494,0.28536,0.3806,0.29704,0.85478,1,1
+"MXN/CNY","Predictiva",1395,0.49351,0.2801,0.15362,0.09864,0.99607,0.6593,1
+"MXN/USD","Muestra completa (descriptiva)",1655,0.50002,0.2885,1,0.02451,0.57626,0.22058,1
+"MXN/EUR","Muestra completa (descriptiva)",1655,0.50002,0.28871,1,0.08518,0.0719,0.51108,0.50329
+"MXN/GBP","Muestra completa (descriptiva)",1655,0.49998,0.28873,1,0.0515,0.00921,0.41198,0.09212
+"MXN/JPY","Muestra completa (descriptiva)",1655,0.49983,0.28881,1,0.33157,0.66404,1,1
+"MXN/CNY","Muestra completa (descriptiva)",1655,0.49992,0.28874,1,0.16772,0.95422,0.83858,1

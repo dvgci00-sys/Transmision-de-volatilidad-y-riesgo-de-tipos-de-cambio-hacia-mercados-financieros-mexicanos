@@ -1,0 +1,7 @@
+﻿"Riesgo","Fuente_dinamica","Nodos_comunes","Diferencia_estatica_max_pp","Correlacion_TCI","Ventanas_comunes","Cumple_estatica","Cumple_dinamica","Alineacion"
+"EVT (principal)","S3T",6,2.4939,0.9971,5375,TRUE,TRUE,"A"
+"FHS (R03)","S3T",6,2.2913,0.997,5375,TRUE,TRUE,"A"
+"EVT (principal)","S3T",6,2.959,0.9968,5374,TRUE,TRUE,"B"
+"FHS (R03)","S3T",6,2.6695,0.9967,5374,TRUE,TRUE,"B"
+"EVT (principal)","S1",6,2.4939,0.9968,4983,TRUE,TRUE,"A"
+"FHS (R03)","S1",6,2.2913,0.9967,4983,TRUE,TRUE,"A"

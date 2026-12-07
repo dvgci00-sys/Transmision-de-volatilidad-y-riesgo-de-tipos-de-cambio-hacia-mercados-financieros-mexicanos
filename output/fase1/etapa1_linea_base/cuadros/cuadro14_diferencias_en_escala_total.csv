@@ -1,0 +1,16 @@
+﻿"Serie","ID","n","dBIC total","Evidencia","Favorece","dLogLik"
+"MXN/USD","E02",5270,8.357,"Fuerte","E01",0.106
+"MXN/USD","E03",5270,6.758,"Fuerte","E01",0.906
+"MXN/USD","E04",5270,-1.508,"Apenas mencionable","E04",-3.531
+"MXN/EUR","E02",5270,8.577,"Fuerte","E01",-0.004
+"MXN/EUR","E03",5270,2.447,"Positiva","E01",3.061
+"MXN/EUR","E04",5270,-1.148,"Apenas mencionable","E04",-3.711
+"MXN/GBP","E02",5270,8.458,"Fuerte","E01",0.056
+"MXN/GBP","E03",5270,6.805,"Fuerte","E01",0.883
+"MXN/GBP","E04",5270,2.699,"Positiva","E01",-5.634
+"MXN/JPY","E02",5270,8.252,"Fuerte","E01",0.159
+"MXN/JPY","E03",5270,7.551,"Fuerte","E01",0.509
+"MXN/JPY","E04",5270,4.023,"Positiva","E01",-6.296
+"MXN/CNY","E02",3622,2.926,"Positiva","E01",2.635
+"MXN/CNY","E03",3622,2.297,"Positiva","E01",2.949
+"MXN/CNY","E04",3622,-5.288,"Positiva","E04",-1.453

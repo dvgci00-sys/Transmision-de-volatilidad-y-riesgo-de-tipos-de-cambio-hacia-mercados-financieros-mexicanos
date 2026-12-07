@@ -1,0 +1,21 @@
+﻿"Serie","ID","Clase","Optimizador","Arranque ganador","Log-verosimilitud","Brecha entre arranques"
+"MXN/USD","E01","A","gosolnp","gosolnp multiarranque",-4361.85943,0
+"MXN/EUR","E01","A","gosolnp","gosolnp multiarranque",-5730.45759,0
+"MXN/GBP","E01","A","gosolnp","gosolnp multiarranque",-5594.29781,0
+"MXN/JPY","E01","A","gosolnp","gosolnp multiarranque",-6617.08578,0
+"MXN/CNY","E01","A","gosolnp","gosolnp multiarranque",-3276.98386,0
+"MXN/USD","E02","A","solnp","automático",-4361.75296,0.09718
+"MXN/EUR","E02","A","solnp","automático",-5730.4613,0.21643
+"MXN/GBP","E02","A","solnp","desde E01",-5594.24194,0
+"MXN/JPY","E02","A","solnp","automático",-6616.92676,0.09467
+"MXN/CNY","E02","A","solnp","automático",-3274.34927,0
+"MXN/USD","E03","A","solnp","automático",-4360.95366,0.79073
+"MXN/EUR","E03","A","solnp","automático",-5727.39625,3.05502
+"MXN/GBP","E03","A","solnp","automático",-5593.41526,0.82144
+"MXN/JPY","E03","A","solnp","automático",-6616.5765,0.34462
+"MXN/CNY","E03","A","solnp","automático",-3274.03498,0
+"MXN/USD","E04","A","solnp","desde E01",-4365.3901,0
+"MXN/EUR","E04","A","solnp","desde E01",-5734.16844,0
+"MXN/GBP","E04","A","solnp","desde E01",-5599.93226,0
+"MXN/JPY","E04","A","solnp","automático",-6623.38198,0
+"MXN/CNY","E04","A","solnp","desde E01",-3278.43704,0

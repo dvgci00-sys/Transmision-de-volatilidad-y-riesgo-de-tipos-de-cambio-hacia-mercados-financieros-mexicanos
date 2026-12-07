@@ -1,0 +1,5 @@
+﻿"Clausula","Resultado","En_la_regla","Cumple"
+"1. Signo de NET_FX se mantiene de A a B","NET_FX = 18.746 en A y 32.973 en B",TRUE,TRUE
+"2. Orden de FROM_FX invariante entre A y B","IPC > Bono M > TIIE en A y IPC > Bono M > TIIE en B",TRUE,TRUE
+"3. Rango de sensibilidad de Cholesky no supera 10 pp","rango = 40.316 pp",TRUE,FALSE
+"(informativa) Orden en B coincide con el esperado por H2.2","esperado Bono M > IPC > TIIE; observado IPC > Bono M > TIIE",FALSE,FALSE

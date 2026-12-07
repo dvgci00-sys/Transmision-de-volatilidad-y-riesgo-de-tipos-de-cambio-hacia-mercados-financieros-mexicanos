@@ -1,0 +1,8 @@
+﻿"Serie","Metodo","Cola","Nivel","ES_n","ES_causa"
+"MXN/EUR","PAR","Inferior",0.005,4,"solo 4 excepciones; se requieren 5"
+"MXN/EUR","EVT","Superior",0.005,4,"solo 4 excepciones; se requieren 5"
+"MXN/EUR","FHS","Superior",0.005,4,"solo 4 excepciones; se requieren 5"
+"MXN/GBP","PAR","Superior",0.005,3,"solo 3 excepciones; se requieren 5"
+"MXN/JPY","EVT","Inferior",0.005,4,"solo 4 excepciones; se requieren 5"
+"MXN/JPY","PAR","Inferior",0.005,3,"solo 3 excepciones; se requieren 5"
+"MXN/CNY","PAR","Inferior",0.005,4,"solo 4 excepciones; se requieren 5"

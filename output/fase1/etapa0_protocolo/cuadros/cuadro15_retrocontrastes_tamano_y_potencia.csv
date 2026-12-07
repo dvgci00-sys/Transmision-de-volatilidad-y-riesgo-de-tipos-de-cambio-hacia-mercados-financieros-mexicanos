@@ -1,0 +1,7 @@
+﻿"Escenario","alpha","Kupiec","Christoffersen","DQ"
+"A. Modelo correcto (tamaño)",0.01,0.047,0.027,0.07
+"A. Modelo correcto (tamaño)",0.05,0.05,0.043,0.06
+"B. Distribución equivocada",0.01,0.323,0.283,0.34
+"B. Distribución equivocada",0.05,0.103,0.103,0.037
+"C. Dinámica equivocada",0.01,0.107,0.287,0.63
+"C. Dinámica equivocada",0.05,0.083,0.417,0.743

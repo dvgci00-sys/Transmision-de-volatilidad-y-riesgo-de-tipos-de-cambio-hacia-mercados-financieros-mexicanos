@@ -1,0 +1,191 @@
+﻿"Serie","ID","Parametro","Estimacion","EE"
+"MXN/USD","E09","alpha0_1",0.00094,0.00067
+"MXN/USD","E09","alpha1_1",0.02035,0.00712
+"MXN/USD","E09","beta_1",0.97415,0.00766
+"MXN/USD","E09","nu_1",20.70363,12.31114
+"MXN/USD","E09","xi_1",1.03875,0.06311
+"MXN/USD","E09","alpha0_2",0.01119,0.0057
+"MXN/USD","E09","alpha1_2",0.23154,0.05623
+"MXN/USD","E09","beta_2",0.76762,0.05614
+"MXN/USD","E09","nu_2",7.68463,1.71872
+"MXN/USD","E09","xi_2",1.32784,0.09495
+"MXN/USD","E09","P_1_1",0.79937,0.16856
+"MXN/USD","E09","P_2_1",0.24635,0.18982
+"MXN/USD","E10","alpha0_1",0.00082,
+"MXN/USD","E10","alpha1_1",0.07077,
+"MXN/USD","E10","beta_1",0.92718,
+"MXN/USD","E10","nu_1",26.97887,
+"MXN/USD","E10","xi_1",1.4346,
+"MXN/USD","E10","alpha0_2",0.00118,
+"MXN/USD","E10","alpha1_2",0.01247,
+"MXN/USD","E10","beta_2",0.98215,
+"MXN/USD","E10","nu_2",32.90778,
+"MXN/USD","E10","xi_2",0.93797,
+"MXN/USD","E10","alpha0_3",0.02677,
+"MXN/USD","E10","alpha1_3",0.36081,
+"MXN/USD","E10","beta_3",0.63877,
+"MXN/USD","E10","nu_3",4.98595,
+"MXN/USD","E10","xi_3",1.1851,
+"MXN/USD","E10","P_1_1",0.85868,
+"MXN/USD","E10","P_1_2",0.07176,
+"MXN/USD","E10","P_2_1",0.20556,
+"MXN/USD","E10","P_2_2",0.77174,
+"MXN/USD","E10","P_3_1",0,
+"MXN/USD","E10","P_3_2",0.07419,
+"MXN/USD","Control de un estado","alpha0_1",0.00469,0.00123
+"MXN/USD","Control de un estado","alpha1_1",0.08551,0.0108
+"MXN/USD","Control de un estado","beta_1",0.90566,0.01158
+"MXN/USD","Control de un estado","nu_1",8.21634,0.83028
+"MXN/USD","Control de un estado","xi_1",1.15579,0.02283
+"MXN/EUR","E09","alpha0_1",0.00233,0.00092
+"MXN/EUR","E09","alpha1_1",0.03284,0.00595
+"MXN/EUR","E09","beta_1",0.96105,0.00612
+"MXN/EUR","E09","nu_1",11.90925,2.52524
+"MXN/EUR","E09","xi_1",1.04718,0.02659
+"MXN/EUR","E09","alpha0_2",0.29444,0.12574
+"MXN/EUR","E09","alpha1_2",0.27254,0.10945
+"MXN/EUR","E09","beta_2",0.45914,0.15455
+"MXN/EUR","E09","nu_2",5.6488,2.15335
+"MXN/EUR","E09","xi_2",1.25847,0.10482
+"MXN/EUR","E09","P_1_1",0.99354,0.00408
+"MXN/EUR","E09","P_2_1",0.04007,0.02012
+"MXN/EUR","E10","alpha0_1",0.205,
+"MXN/EUR","E10","alpha1_1",0.21728,
+"MXN/EUR","E10","beta_1",0.32761,
+"MXN/EUR","E10","nu_1",7.65874,
+"MXN/EUR","E10","xi_1",1.21783,
+"MXN/EUR","E10","alpha0_2",0.00209,
+"MXN/EUR","E10","alpha1_2",0.03159,
+"MXN/EUR","E10","beta_2",0.96352,
+"MXN/EUR","E10","nu_2",12.45273,
+"MXN/EUR","E10","xi_2",1.03345,
+"MXN/EUR","E10","alpha0_3",0.04179,
+"MXN/EUR","E10","alpha1_3",0.21883,
+"MXN/EUR","E10","beta_3",0.77409,
+"MXN/EUR","E10","nu_3",4.67329,
+"MXN/EUR","E10","xi_3",1.33316,
+"MXN/EUR","E10","P_1_1",0.88705,
+"MXN/EUR","E10","P_1_2",0.06324,
+"MXN/EUR","E10","P_2_1",0.26345,
+"MXN/EUR","E10","P_2_2",0.59238,
+"MXN/EUR","E10","P_3_1",0.01277,
+"MXN/EUR","E10","P_3_2",0,
+"MXN/EUR","Control de un estado","alpha0_1",0.00366,0.00143
+"MXN/EUR","Control de un estado","alpha1_1",0.04691,0.00637
+"MXN/EUR","Control de un estado","beta_1",0.94872,0.00688
+"MXN/EUR","Control de un estado","nu_1",8.08132,0.87384
+"MXN/EUR","Control de un estado","xi_1",1.0839,0.02037
+"MXN/GBP","E09","alpha0_1",0.00254,0.00102
+"MXN/GBP","E09","alpha1_1",0.03095,0.00558
+"MXN/GBP","E09","beta_1",0.96204,0.00613
+"MXN/GBP","E09","nu_1",15.15352,5.35286
+"MXN/GBP","E09","xi_1",1.00644,0.02563
+"MXN/GBP","E09","alpha0_2",0.25623,0.10274
+"MXN/GBP","E09","alpha1_2",0.20317,0.10797
+"MXN/GBP","E09","beta_2",0.51466,0.15013
+"MXN/GBP","E09","nu_2",4.75995,1.17464
+"MXN/GBP","E09","xi_2",1.17856,0.09018
+"MXN/GBP","E09","P_1_1",0.99184,0.00449
+"MXN/GBP","E09","P_2_1",0.03849,0.01808
+"MXN/GBP","E10","alpha0_1",0.00208,
+"MXN/GBP","E10","alpha1_1",0.03035,
+"MXN/GBP","E10","beta_1",0.9627,
+"MXN/GBP","E10","nu_1",17.38037,
+"MXN/GBP","E10","xi_1",1.00801,
+"MXN/GBP","E10","alpha0_2",0.14958,
+"MXN/GBP","E10","alpha1_2",0.03774,
+"MXN/GBP","E10","beta_2",0.6893,
+"MXN/GBP","E10","nu_2",12.03305,
+"MXN/GBP","E10","xi_2",1.21929,
+"MXN/GBP","E10","alpha0_3",0.17866,
+"MXN/GBP","E10","alpha1_3",0.36735,
+"MXN/GBP","E10","beta_3",0.63207,
+"MXN/GBP","E10","nu_3",6.61541,
+"MXN/GBP","E10","xi_3",0.97351,
+"MXN/GBP","E10","P_1_1",0.86094,
+"MXN/GBP","E10","P_1_2",0.10972,
+"MXN/GBP","E10","P_2_1",0.45883,
+"MXN/GBP","E10","P_2_2",0.50948,
+"MXN/GBP","E10","P_3_1",0,
+"MXN/GBP","E10","P_3_2",0.01262,
+"MXN/GBP","Control de un estado","alpha0_1",0.00508,0.00156
+"MXN/GBP","Control de un estado","alpha1_1",0.04341,0.00671
+"MXN/GBP","Control de un estado","beta_1",0.94802,0.00794
+"MXN/GBP","Control de un estado","nu_1",8.52954,0.90461
+"MXN/GBP","Control de un estado","xi_1",1.04354,0.01979
+"MXN/JPY","E09","alpha0_1",0.00131,0.00159
+"MXN/JPY","E09","alpha1_1",0.01897,0.00495
+"MXN/JPY","E09","beta_1",0.97365,0.00611
+"MXN/JPY","E09","nu_1",12.91868,5.48395
+"MXN/JPY","E09","xi_1",1.01263,0.04707
+"MXN/JPY","E09","alpha0_2",0.05599,0.02166
+"MXN/JPY","E09","alpha1_2",0.21982,0.05178
+"MXN/JPY","E09","beta_2",0.7766,0.05165
+"MXN/JPY","E09","nu_2",10.13011,3.56139
+"MXN/JPY","E09","xi_2",1.3029,0.06916
+"MXN/JPY","E09","P_1_1",0.44513,0.17724
+"MXN/JPY","E09","P_2_1",0.71543,0.15082
+"MXN/JPY","E10","alpha0_1",0.00223,
+"MXN/JPY","E10","alpha1_1",0.00347,
+"MXN/JPY","E10","beta_1",0.98695,
+"MXN/JPY","E10","nu_1",7.69806,
+"MXN/JPY","E10","xi_1",1.05119,
+"MXN/JPY","E10","alpha0_2",0.00116,
+"MXN/JPY","E10","alpha1_2",0.03524,
+"MXN/JPY","E10","beta_2",0.96448,
+"MXN/JPY","E10","nu_2",99.37039,
+"MXN/JPY","E10","xi_2",1.04593,
+"MXN/JPY","E10","alpha0_3",0.07139,
+"MXN/JPY","E10","alpha1_3",0.27883,
+"MXN/JPY","E10","beta_3",0.71231,
+"MXN/JPY","E10","nu_3",7.47243,
+"MXN/JPY","E10","xi_3",1.34264,
+"MXN/JPY","E10","P_1_1",0.17594,
+"MXN/JPY","E10","P_1_2",0.34763,
+"MXN/JPY","E10","P_2_1",0.52665,
+"MXN/JPY","E10","P_2_2",0.47178,
+"MXN/JPY","E10","P_3_1",0.95821,
+"MXN/JPY","E10","P_3_2",0.04141,
+"MXN/JPY","Control de un estado","alpha0_1",0.01072,0.00335
+"MXN/JPY","Control de un estado","alpha1_1",0.06268,0.00915
+"MXN/JPY","Control de un estado","beta_1",0.92656,0.01115
+"MXN/JPY","Control de un estado","nu_1",8.18993,0.87841
+"MXN/JPY","Control de un estado","xi_1",1.13169,0.02166
+"MXN/CNY","E09","alpha0_1",0.00143,0.00048
+"MXN/CNY","E09","alpha1_1",0.01829,0.00637
+"MXN/CNY","E09","beta_1",0.97173,0.00757
+"MXN/CNY","E09","nu_1",18.50558,7.95694
+"MXN/CNY","E09","xi_1",1.20041,0.04155
+"MXN/CNY","E09","alpha0_2",0.1735,0.09227
+"MXN/CNY","E09","alpha1_2",0.16218,0.05412
+"MXN/CNY","E09","beta_2",0.65623,0.11569
+"MXN/CNY","E09","nu_2",5.68376,1.08647
+"MXN/CNY","E09","xi_2",1.03027,0.05137
+"MXN/CNY","E09","P_1_1",0.99314,0.00228
+"MXN/CNY","E09","P_2_1",0.01847,0.00827
+"MXN/CNY","E10","alpha0_1",0.00124,0.00041
+"MXN/CNY","E10","alpha1_1",0.01542,0.00637
+"MXN/CNY","E10","beta_1",0.97502,0.00766
+"MXN/CNY","E10","nu_1",20.28694,9.89545
+"MXN/CNY","E10","xi_1",1.23966,0.05402
+"MXN/CNY","E10","alpha0_2",0.01508,0.00711
+"MXN/CNY","E10","alpha1_2",0.03944,0.01476
+"MXN/CNY","E10","beta_2",0.93774,0.01854
+"MXN/CNY","E10","nu_2",9.136,2.2727
+"MXN/CNY","E10","xi_2",1.01088,0.04445
+"MXN/CNY","E10","alpha0_3",0.1082,0.04163
+"MXN/CNY","E10","alpha1_3",0.55738,0.11578
+"MXN/CNY","E10","beta_3",0.43767,0.09441
+"MXN/CNY","E10","nu_3",3.9222,0.77734
+"MXN/CNY","E10","xi_3",1.33352,0.13754
+"MXN/CNY","E10","P_1_1",0.99386,0.00269
+"MXN/CNY","E10","P_1_2",0.00328,0.0023
+"MXN/CNY","E10","P_2_1",0,0.00002
+"MXN/CNY","E10","P_2_2",0.99369,0.00296
+"MXN/CNY","E10","P_3_1",0.03184,0.01463
+"MXN/CNY","E10","P_3_2",0.00405,0.0111
+"MXN/CNY","Control de un estado","alpha0_1",0.00359,0.0011
+"MXN/CNY","Control de un estado","alpha1_1",0.06241,0.00904
+"MXN/CNY","Control de un estado","beta_1",0.92904,0.00995
+"MXN/CNY","Control de un estado","nu_1",7.89427,0.89869
+"MXN/CNY","Control de un estado","xi_1",1.15683,0.02633

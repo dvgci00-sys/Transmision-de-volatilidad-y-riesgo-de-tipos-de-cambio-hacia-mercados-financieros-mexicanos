@@ -1,0 +1,6 @@
+﻿"Serie","ARCH residual","Dependencia lineal","Forma de la distribución","Señales"
+"MXN/USD",TRUE,TRUE,TRUE,3
+"MXN/EUR",TRUE,TRUE,FALSE,2
+"MXN/GBP",TRUE,FALSE,FALSE,1
+"MXN/JPY",TRUE,FALSE,FALSE,1
+"MXN/CNY",TRUE,FALSE,FALSE,1

@@ -2,7 +2,7 @@
 
 La Fase 1 compara especificaciones de varianza condicional para los cinco cruces del peso frente a las divisas de la canasta de derechos especiales de giro (MXN/USD, MXN/EUR, MXN/GBP, MXN/JPY y MXN/CNY), selecciona fuera de muestra la que mejor pronostica a un día el segundo momento de cada cruce y, sobre ella, estima y retrocontrasta el valor en riesgo (VaR) y el déficit esperado (ES) en las dos direcciones del riesgo. Las familias candidatas se eligieron a partir de las propiedades que el diagnóstico de la Fase 0 encontró en las series (asimetría de signo, persistencia cercana a uno, memoria larga aparente y cambios de varianza), no por imitar una especificación de la literatura.
 
-De esta fase salió el artículo "Asimetría, memoria larga y riesgo de cola del peso mexicano", que forma el Capítulo 3 de la tesis. Sus cuadros y su figura se regeneran en `output/fase1/articulo\_1/` (ver la correspondencia más abajo).
+De esta fase salió el artículo "Asimetría, memoria larga y riesgo de cola del peso mexicano", que forma el Capítulo 3 de la tesis. Sus cuadros y su figura se regeneran en `output/fase1/articulo_1/` (ver la correspondencia más abajo).
 
 ## Diseño
 
@@ -41,7 +41,7 @@ Todos los parámetros (fechas, semillas, réplicas, umbrales, número de arranqu
 |E14|FIAPARCH(1,d,1)|fEGarch|Memoria larga y asimetría|
 |E15|FIEGARCH(1,d,1), d en (0, 0.499)|fEGarch|Memoria larga y asimetría|
 
-El conjunto principal del MCS son E01, E05 a E10, E14 y E15; E02, E03, E04 y E13 son auxiliares. La Fase 1 comprende las Etapas 0 a 4, 6, 7 y 10. La Etapa 5 (E11 y E12, GARCH con el VIX como regresor) y la Etapa 9 (estimación multivariada) no se ejecutaron por decisión de alcance. La Etapa 8 (aprendizaje automático) no se ejecutó por una regla fijada de antemano: abrirla exigía que la prueba BDS rechazara en al menos dos de los cuatro cruces de historia larga, y no hubo ningún rechazo confirmado (cuatro cruces sin rechazo y MXN/JPY inconcluso tras 999 réplicas; `etapa10\_consolidacion/cuadros/cuadro\_compuerta\_bds\_del\_acta\_01.csv`). En lugar de la estimación multivariada, la Fase 2 recibe paneles univariados de volatilidad y riesgo de cola.
+El conjunto principal del MCS son E01, E05 a E10, E14 y E15; E02, E03, E04 y E13 son auxiliares. La Fase 1 comprende las Etapas 0 a 4, 6, 7 y 10. La Etapa 5 (E11 y E12, GARCH con el VIX como regresor) y la Etapa 9 (estimación multivariada) no se ejecutaron por decisión de alcance. La Etapa 8 (aprendizaje automático) no se ejecutó por una regla fijada de antemano: abrirla exigía que la prueba BDS rechazara en al menos dos de los cuatro cruces de historia larga, y no hubo ningún rechazo confirmado (cuatro cruces sin rechazo y MXN/JPY inconcluso tras 999 réplicas; `etapa10_consolidacion/cuadros/cuadro_compuerta_bds_del_acta_01.csv`). En lugar de la estimación multivariada, la Fase 2 recibe paneles univariados de volatilidad y riesgo de cola.
 
 En la notación de Bollerslev, GARCH(p, q) tiene p rezagos de la varianza y q del choque, de modo que E02 añade alpha2 y E03 añade beta2 (`garchOrder = c(2, 1)` y `c(1, 2)` en rugarch).
 
@@ -51,19 +51,19 @@ Los cuadros se guardan en `output/fase1/<etapa>/cuadros/` y las figuras en `outp
 
 |Script|Etapa|Contenido|Carpeta|
 |-|-|-|-|
-|`01\_etapa0\_protocolo\_evaluacion.R`|0|Partición, calendario de 83 bloques y validación por simulación del protocolo (recuperación del modelo verdadero, MCS, tamaño de Diebold y Mariano, retrocontrastes, Acerbi y Székely)|`etapa0\_protocolo`|
-|`02\_etapa1\_linea\_base\_simetrica.R`|1|E01 a E04: estimación con arranques múltiples, criterios, persistencia, diagnósticos, bondad de ajuste de la distribución|`etapa1\_linea\_base`|
-|`03\_etapa2\_asimetria.R`|2|E05 a E07 sobre la serie negada: coeficiente asimétrico, criterios frente a E01, identificación del APARCH, Engle y Ng, razones de varianza|`etapa2\_asimetria`|
-|`04\_etapa3\_memoria\_larga.R`|3|E08, E14 y E15: parámetro fraccional, diagnóstico de frontera, ponderadores ARCH(infinito), contraste con el padre de memoria corta y puente entre motores|`etapa3\_memoria\_larga`|
-|`05\_etapa4\_cambio\_de\_regimen.R`|4|E09, E10 y el control de un estado: lectura de la cadena, criterios, cronología, diagnósticos y simulación de la memoria aparente|`etapa4\_cambio\_regimen`|
-|`06\_etapa6\_pronosticos\_fuera\_de\_muestra.R`|6|Pronósticos de los 13 modelos en las cinco series y cobertura|`etapa6\_pronosticos`|
-|`07\_etapa6\_seleccion\_de\_modelos.R`|6|MCS, canónico, Diebold y Mariano, calibración, sensibilidades, descomposiciones, parámetro fraccional por ventana, anexo de cola, ajuste de muestra completa y BDS|`etapa6\_seleccion`|
-|`08\_etapa7\_riesgo\_de\_cola.R`|7|VaR y ES con tres tratamientos de la cola, retrocontrastes, transformada integral y reconstrucción histórica de 1999 a 2026|`etapa7\_riesgo\_de\_cola`|
-|`09\_etapa10\_consolidacion.R`|10|Magnitudes económicas, entrega a la Fase 2 y cuadros del artículo|`etapa10\_consolidacion`, `articulo\_1`|
+|`01_etapa0_protocolo_evaluacion.R`|0|Partición, calendario de 83 bloques y validación por simulación del protocolo (recuperación del modelo verdadero, MCS, tamaño de Diebold y Mariano, retrocontrastes, Acerbi y Székely)|`etapa0_protocolo`|
+|`02_etapa1_linea_base_simetrica.R`|1|E01 a E04: estimación con arranques múltiples, criterios, persistencia, diagnósticos, bondad de ajuste de la distribución|`etapa1_linea_base`|
+|`03_etapa2_asimetria.R`|2|E05 a E07 sobre la serie negada: coeficiente asimétrico, criterios frente a E01, identificación del APARCH, Engle y Ng, razones de varianza|`etapa2_asimetria`|
+|`04_etapa3_memoria_larga.R`|3|E08, E14 y E15: parámetro fraccional, diagnóstico de frontera, ponderadores ARCH(infinito), contraste con el padre de memoria corta y puente entre motores|`etapa3_memoria_larga`|
+|`05_etapa4_cambio_de_regimen.R`|4|E09, E10 y el control de un estado: lectura de la cadena, criterios, cronología, diagnósticos y simulación de la memoria aparente|`etapa4_cambio_regimen`|
+|`06_etapa6_pronosticos_fuera_de_muestra.R`|6|Pronósticos de los 13 modelos en las cinco series y cobertura|`etapa6_pronosticos`|
+|`07_etapa6_seleccion_de_modelos.R`|6|MCS, canónico, Diebold y Mariano, calibración, sensibilidades, descomposiciones, parámetro fraccional por ventana, anexo de cola, ajuste de muestra completa y BDS|`etapa6_seleccion`|
+|`08_etapa7_riesgo_de_cola.R`|7|VaR y ES con tres tratamientos de la cola, retrocontrastes, transformada integral y reconstrucción histórica de 1999 a 2026|`etapa7_riesgo_de_cola`|
+|`09_etapa10_consolidacion.R`|10|Magnitudes económicas, entrega a la Fase 2 y cuadros del artículo|`etapa10_consolidacion`, `articulo_1`|
 
-Las funciones están en `R/`: `fase1\_modelos.R` (catálogo y ajuste por ventana), `fase1\_pronosticos.R` (ejercicio fuera de muestra), `fase1\_evaluacion.R` (pérdidas, MCS, Diebold y Mariano, calibración y retrocontrastes del protocolo), `fase1\_dentro\_muestra.R` y `fase1\_diagnosticos.R` (Etapas 1 a 3), `fase1\_cambio\_regimen.R` (Etapa 4), `fase1\_seleccion.R` (Etapa 6) y `fase1\_colas.R` (Etapa 7).
+Las funciones están en `R/`: `fase1_modelos.R` (catálogo y ajuste por ventana), `fase1_pronosticos.R` (ejercicio fuera de muestra), `fase1_evaluacion.R` (pérdidas, MCS, Diebold y Mariano, calibración y retrocontrastes del protocolo), `fase1_dentro_muestra.R` y `fase1_diagnosticos.R` (Etapas 1 a 3), `fase1_cambio_regimen.R` (Etapa 4), `fase1_seleccion.R` (Etapa 6) y `fase1_colas.R` (Etapa 7).
 
-La Fase 1 deja en `data/processed/fase1/` lo que hereda la Fase 2: los pronósticos de los trece modelos (`pronosticos\_fuera\_de\_muestra.csv`), el paquete de la selección (`paquete\_fase2.rds`), el de la cola (`paquete\_cola.rds`), el objeto de entrega (`entrega\_fase1\_a\_fase2.rds`) y los paneles diarios de las cuatro series del sistema (log sigma, varianza, residuos y ES al 1% con EVT y FHS). Las cadenas de pronóstico (`pronosticos/`) y las réplicas del BDS (`bds/`) se guardan por bloque y por réplica, de modo que una ejecución interrumpida se reanuda donde quedó.
+La Fase 1 deja en `data/processed/fase1/` lo que hereda la Fase 2: los pronósticos de los trece modelos (`pronosticos_fuera_de_muestra.csv`), el paquete de la selección (`paquete_fase2.rds`), el de la cola (`paquete_cola.rds`), el objeto de entrega (`entrega_fase1_a_fase2.rds`) y los paneles diarios de las cuatro series del sistema (log sigma, varianza, residuos y ES al 1% con EVT y FHS). Las cadenas de pronóstico (`pronosticos/`) y las réplicas del BDS (`bds/`) se guardan por bloque y por réplica, de modo que una ejecución interrumpida se reanuda donde quedó.
 
 ## Correspondencia con el artículo
 
@@ -72,19 +72,19 @@ En el Capítulo 3 de la tesis, la Tabla N del artículo es el Cuadro 3.N y la se
 |Artículo|Tesis|Archivo|
 |-|-|-|
 |Tabla 1. Series primarias de FRED|Cuadro 3.1|README, sección de datos|
-|Tabla 2. Persistencia de la línea base y ajuste de las especificaciones asimétricas|Cuadro 3.2|`articulo\_1/cuadros/tabla2\_base\_y\_asimetria.csv`|
-|Tabla 3. Parámetro fraccional por cruce y familia|Cuadro 3.3|`articulo\_1/cuadros/tabla3\_memoria\_larga.csv`|
-|Tabla 4. Características de los estados del MS-GARCH de dos estados|Cuadro 3.4|`articulo\_1/cuadros/tabla4\_cambio\_de\_regimen.csv`|
-|Tabla 5. Selección por QLIKE y comparación con GARCH(1,1)|Cuadro 3.5|`articulo\_1/cuadros/tabla5\_seleccion.csv`|
-|Tabla 6. Excepciones del VaR y ES medio al 1% de las depreciaciones|Cuadro 3.6|`articulo\_1/cuadros/tabla6\_colas.csv`|
-|Tabla 7. Volatilidad condicional y ES al 1% en la reconstrucción histórica|Cuadro 3.7|`articulo\_1/cuadros/tabla7\_economia.csv`|
-|Figura 1. Diferencia acumulada de QLIKE por magnitud del rendimiento al cuadrado|Figura del Capítulo 3|`articulo\_1/figuras/figura1\_qlike\_por\_magnitud.png`|
+|Tabla 2. Persistencia de la línea base y ajuste de las especificaciones asimétricas|Cuadro 3.2|`articulo_1/cuadros/tabla2_base_y_asimetria.csv`|
+|Tabla 3. Parámetro fraccional por cruce y familia|Cuadro 3.3|`articulo_1/cuadros/tabla3_memoria_larga.csv`|
+|Tabla 4. Características de los estados del MS-GARCH de dos estados|Cuadro 3.4|`articulo_1/cuadros/tabla4_cambio_de_regimen.csv`|
+|Tabla 5. Selección por QLIKE y comparación con GARCH(1,1)|Cuadro 3.5|`articulo_1/cuadros/tabla5_seleccion.csv`|
+|Tabla 6. Excepciones del VaR y ES medio al 1% de las depreciaciones|Cuadro 3.6|`articulo_1/cuadros/tabla6_colas.csv`|
+|Tabla 7. Volatilidad condicional y ES al 1% en la reconstrucción histórica|Cuadro 3.7|`articulo_1/cuadros/tabla7_economia.csv`|
+|Figura 1. Diferencia acumulada de QLIKE por magnitud del rendimiento al cuadrado|Figura del Capítulo 3|`articulo_1/figuras/figura1_qlike_por_magnitud.png`|
 
-Las cifras del texto que no están en las tablas provienen de los cuadros de cada etapa (por ejemplo, las vidas medias de `etapa1\_linea\_base/cuadros/cuadro17\_persistencia.csv`, el segundo valor propio del MXN/JPY de `etapa4\_cambio\_regimen/cuadros/cuadro14\_lectura\_de\_la\_cadena.csv`, la simulación de la memoria aparente de `cuadro28\_29\_memoria\_aparente\_simulada.csv`, los rangos de d por ventana de `etapa6\_seleccion/cuadros/cuadro37\_38\_parametro\_fraccional\_por\_ventana.csv` y el BDS de `cuadro28\_29\_bds\_bootstrap\_parametrico.csv`).
+Las cifras del texto que no están en las tablas provienen de los cuadros de cada etapa (por ejemplo, las vidas medias de `etapa1_linea_base/cuadros/cuadro17_persistencia.csv`, el segundo valor propio del MXN/JPY de `etapa4_cambio_regimen/cuadros/cuadro14_lectura_de_la_cadena.csv`, la simulación de la memoria aparente de `cuadro28_29_memoria_aparente_simulada.csv`, los rangos de d por ventana de `etapa6_seleccion/cuadros/cuadro37_38_parametro_fraccional_por_ventana.csv` y el BDS de `cuadro28_29_bds_bootstrap_parametrico.csv`).
 
 ## Verificación
 
-`tests/verificar\_fase1.R` compara 239 cifras de `output/fase1/` con `tests/referencia\_fase1.csv` e imprime solo las que no coinciden (la tabla completa queda en el objeto `resultado`). De ellas, 195 provienen de la tesis o del artículo y el código las reproduce: todas las de las Etapas 0 a 4 que se registraron; en la Etapa 6, los canónicos, las pérdidas de FIAPARCH, FIEGARCH y MS-GARCH, los rangos del parámetro fraccional y la prueba BDS; en la Etapa 7, las excepciones, los retrocontrastes, la sensibilidad a la ventana de la cola y la reconstrucción histórica de las Tablas 6 y 7. Las 44 restantes cambian por las correcciones descritas en el apartado siguiente; su referencia es la de este repositorio, obtenida en la computadora del autor, que generó los cuadros de `output/fase1/`.
+`tests/verificar_fase1.R` compara 239 cifras de `output/fase1/` con `tests/referencia_fase1.csv` e imprime solo las que no coinciden (la tabla completa queda en el objeto `resultado`). De ellas, 195 provienen de la tesis o del artículo y el código las reproduce: todas las de las Etapas 0 a 4 que se registraron; en la Etapa 6, los canónicos, las pérdidas de FIAPARCH, FIEGARCH y MS-GARCH, los rangos del parámetro fraccional y la prueba BDS; en la Etapa 7, las excepciones, los retrocontrastes, la sensibilidad a la ventana de la cola y la reconstrucción histórica de las Tablas 6 y 7. Las 44 restantes cambian por las correcciones descritas en el apartado siguiente; su referencia es la de este repositorio, obtenida en la computadora del autor, que generó los cuadros de `output/fase1/`.
 
 La fase se ejecutó desde cero en dos sistemas con las mismas versiones de R (4.5.2), rugarch, fEGarch y MSGARCH: la computadora del autor (Windows 11) y un entorno de prueba (Linux). En ambos coinciden las 239 cifras. Como los optimizadores se detienen por tolerancia y la aritmética de punto flotante no es idéntica entre sistemas, las tolerancias de la referencia reflejan la precisión numérica de cada cálculo:
 
@@ -93,17 +93,17 @@ La fase se ejecutó desde cero en dos sistemas con las mismas versiones de R (4.
 * Lo que se calcula con esas pérdidas hereda la diferencia. Los valores p que comparan al canónico con la línea base o con su rival cambian en la cuarta cifra decimal, y las sumas de la descomposición por magnitud, en la segunda. Los de pares de modelos casi idénticos (GARCH(1,2) frente a GARCH(1,1), por ejemplo, con una diferencia media de pérdidas cercana a cero) o de los MS-GARCH pueden cambiar más, sin cruzar el 5%.
 * Dentro de muestra, las duraciones del MS-GARCH de dos estados varían en la primera o la segunda cifra decimal (154.83 y 154.91 días en el estado tranquilo de MXN/EUR), porque la verosimilitud es casi plana en las probabilidades de permanencia.
 
-Dentro de un mismo sistema, el resultado no depende del orden de ejecución ni de la sesión. Dos ejecuciones completas sobre los mismos pronósticos guardados producen los mismos 126 cuadros y 17 figuras (solo difieren las columnas que registran segundos de cómputo), y reestimar desde cero los primeros bloques de cadenas de los tres motores reproduce los parámetros y las varianzas pronosticadas sin ninguna diferencia. Ninguna ventana alcanzó el tope de tiempo por intento (`tope\_segundos` en `config.yml`), de modo que la velocidad de la computadora tampoco altera qué ajuste se conserva. Con versiones de rugarch, fEGarch o MSGARCH distintas de las de la tesis (1.5.6, 1.0.6 y 2.51; `cargar\_proyecto()` avisa si son otras) las diferencias pueden ser mayores.
+Dentro de un mismo sistema, el resultado no depende del orden de ejecución ni de la sesión. Dos ejecuciones completas sobre los mismos pronósticos guardados producen los mismos 126 cuadros y 17 figuras (solo difieren las columnas que registran segundos de cómputo), y reestimar desde cero los primeros bloques de cadenas de los tres motores reproduce los parámetros y las varianzas pronosticadas sin ninguna diferencia. Ninguna ventana alcanzó el tope de tiempo por intento (`tope_segundos` en `config.yml`), de modo que la velocidad de la computadora tampoco altera qué ajuste se conserva. Con versiones de rugarch, fEGarch o MSGARCH distintas de las de la tesis (1.5.6, 1.0.6 y 2.51; `cargar_proyecto()` avisa si son otras) las diferencias pueden ser mayores.
 
 ## Diferencias con la tesis
 
-El código reproduce las cifras de la tesis dentro de muestra (Etapas 0 a 4) y las de los modelos estimados con fEGarch y MSGARCH fuera de muestra; `tests/verificar\_fase1.R` las compara con los documentos de la tesis. Al depurar el motor de pronósticos de la Etapa 6 se encontraron tres problemas que este repositorio corrige. Las cifras que dependen de ellos difieren de las de la tesis; el último apartado resume cuáles y en cuánto.
+El código reproduce las cifras de la tesis dentro de muestra (Etapas 0 a 4) y las de los modelos estimados con fEGarch y MSGARCH fuera de muestra; `tests/verificar_fase1.R` las compara con los documentos de la tesis. Al depurar el motor de pronósticos de la Etapa 6 se encontraron tres problemas que este repositorio corrige. Las cifras que dependen de ellos difieren de las de la tesis; el último apartado resume cuáles y en cuánto.
 
 ### Cota de la media en rugarch
 
-El motor de la Etapa 6 centra cada ventana con la media de entrenamiento y la estima con media constante. Cuando no recibe una cota explícita, rugarch limita la media a más o menos cien veces el valor absoluto de la media muestral; sobre una serie centrada esa media es del orden de 1e-17, el intervalo admisible se reduce prácticamente a un punto y el optimizador pierde la escala del problema. El óptimo alcanzado pasa a depender del ruido de punto flotante: en la primera ventana del MXN/CNY, alterar una sola observación en 1e-13 cambia la log-verosimilitud alcanzada por el GARCH(1,1) de -3,333.22 a -3,441.51, mientras que con una cota de más o menos 1 por ciento diario se mantiene en -3,276.98 en todos los casos (`tests/diagnostico\_cota\_media.R` repite el ejercicio). Con ese procedimiento, la primera ventana del MXN/USD terminó en esta computadora 130 unidades de log-verosimilitud por debajo del máximo; en otra terminaría en otro punto.
+El motor de la Etapa 6 centra cada ventana con la media de entrenamiento y la estima con media constante. Cuando no recibe una cota explícita, rugarch limita la media a más o menos cien veces el valor absoluto de la media muestral; sobre una serie centrada esa media es del orden de 1e-17, el intervalo admisible se reduce prácticamente a un punto y el optimizador pierde la escala del problema. El óptimo alcanzado pasa a depender del ruido de punto flotante: en la primera ventana del MXN/CNY, alterar una sola observación en 1e-13 cambia la log-verosimilitud alcanzada por el GARCH(1,1) de -3,333.22 a -3,441.51, mientras que con una cota de más o menos 1 por ciento diario se mantiene en -3,276.98 en todos los casos (`tests/diagnostico_cota_media.R` repite el ejercicio). Con ese procedimiento, la primera ventana del MXN/USD terminó en esta computadora 130 unidades de log-verosimilitud por debajo del máximo; en otra terminaría en otro punto.
 
-En consecuencia, los pronósticos fuera de muestra de las especificaciones estimadas con rugarch (E01 a E08 y E13) no provenían del máximo de la verosimilitud y no pueden reproducirse en otra computadora, ni siquiera con el mismo código. El repositorio fija la cota en `cota\_media\_rugarch: 1` (`config.yml`). Con ella, la primera ventana de E01, E05, E06 y E07 alcanza exactamente el óptimo estimado dentro de muestra en las Etapas 1 y 2, que se estimaron sobre la serie sin centrar y no estaban afectadas. Tampoco lo están FIAPARCH, FIEGARCH y los MS-GARCH (otros motores), ni, en consecuencia, los modelos canónicos, la prueba BDS y el riesgo de cola de la Etapa 7. Con `cota\_media\_rugarch: null` se ejecuta el procedimiento de la tesis, solo con fines ilustrativos.
+En consecuencia, los pronósticos fuera de muestra de las especificaciones estimadas con rugarch (E01 a E08 y E13) no provenían del máximo de la verosimilitud y no pueden reproducirse en otra computadora, ni siquiera con el mismo código. El repositorio fija la cota en `cota_media_rugarch: 1` (`config.yml`). Con ella, la primera ventana de E01, E05, E06 y E07 alcanza exactamente el óptimo estimado dentro de muestra en las Etapas 1 y 2, que se estimaron sobre la serie sin centrar y no estaban afectadas. Tampoco lo están FIAPARCH, FIEGARCH y los MS-GARCH (otros motores), ni, en consecuencia, los modelos canónicos, la prueba BDS y el riesgo de cola de la Etapa 7. Con `cota_media_rugarch: null` se ejecuta el procedimiento de la tesis, solo con fines ilustrativos.
 
 ### Arranque de FIGARCH fuera de muestra
 
@@ -164,7 +164,7 @@ Los documentos de cada etapa contenían texto interpretativo, auditorías intern
 
 ## Tiempo de cómputo
 
-En la computadora del autor (Windows 11, con el número de procesos por omisión), la fase completa tardó unas tres horas: 1.1 horas las Etapas 0 a 4, 1.4 los pronósticos fuera de muestra, media hora la selección con el BDS y unos minutos el resto. En la computadora de prueba (Linux, dos núcleos, R 4.5.2) tardó alrededor de tres horas y media con `FASE1\_TRABAJADORES = 2`:
+En la computadora del autor (Windows 11, con el número de procesos por omisión), la fase completa tardó unas tres horas: 1.1 horas las Etapas 0 a 4, 1.4 los pronósticos fuera de muestra, media hora la selección con el BDS y unos minutos el resto. En la computadora de prueba (Linux, dos núcleos, R 4.5.2) tardó alrededor de tres horas y media con `FASE1_TRABAJADORES = 2`:
 
 |Paso|Cómputo|Duración con dos procesos|
 |-|-|-|

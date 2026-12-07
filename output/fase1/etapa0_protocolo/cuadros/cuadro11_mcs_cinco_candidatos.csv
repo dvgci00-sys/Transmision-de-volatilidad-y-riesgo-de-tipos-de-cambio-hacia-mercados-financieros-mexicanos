@@ -1,0 +1,6 @@
+﻿"Modelo","Perdida_media","p_MCS","En_MCS90"
+"Verdadero",0.78834,0.237,TRUE
+"Cercano",0.78964,0.237,TRUE
+"EWMA",0.79708,0.237,TRUE
+"Constante",0.89096,0,FALSE
+"Malo",0.91805,0,FALSE

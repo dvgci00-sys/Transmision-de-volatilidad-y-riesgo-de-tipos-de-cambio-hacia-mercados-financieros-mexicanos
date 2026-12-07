@@ -1,0 +1,3 @@
+﻿"Distribución predictiva del modelo","Z_cond","p_cond","Z_uncond","p_uncond","violaciones"
+"t de Student (correcta)",0.01968,0.713,0.05889,0.643,48
+"Normal (incorrecta)",-0.07823,0,-0.61734,0,75

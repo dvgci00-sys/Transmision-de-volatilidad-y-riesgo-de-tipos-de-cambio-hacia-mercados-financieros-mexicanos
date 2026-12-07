@@ -1,0 +1,6 @@
+﻿"Serie","Dif. log-verosimilitud","Máx. dif. relativa en sigma","mu negado + mu","skew por skew negado"
+"MXN/USD",0,0,0,1
+"MXN/EUR",0,0,0,0.999999
+"MXN/GBP",0,0,0,1
+"MXN/JPY",0,0,-0.000001,1
+"MXN/CNY",0,0,0,1

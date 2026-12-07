@@ -1,0 +1,4 @@
+﻿"Mercado","ID","Termino","Verificado","Valor","Respuesta_adverso","Respuesta_favorable","Amplifica_segun_parametro","Amplifica_segun_filtro"
+"IPC","V01","sin término asimétrico",TRUE,,,,,
+"TIIE a 28 días","V05","kappa",TRUE,0.60997,611.02402,1195.6813,FALSE,FALSE
+"Bono M de 7 a 10 años","V01","sin término asimétrico",TRUE,,,,,

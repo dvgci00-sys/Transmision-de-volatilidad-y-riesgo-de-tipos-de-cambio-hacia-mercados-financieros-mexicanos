@@ -1,0 +1,19 @@
+﻿"Mercado","Sistema","Metodo","Nivel","Excepciones","Z2","p","EE_MC","p_Holm_informativo"
+"IPC","Riesgo","EVT",0.01,13,-0.05989,0.39912,0.00692,1
+"IPC","Riesgo","EVT",0.05,53,0.1783,0.93201,0.00356,1
+"IPC","Riesgo","t_sesgada",0.01,13,-0.05428,0.39972,0.00693,1
+"IPC","Riesgo","t_sesgada",0.05,65,0.03238,0.59788,0.00693,1
+"IPC","Riesgo","FHS",0.01,13,-0.05439,0.35573,0.00677,1
+"IPC","Riesgo","FHS",0.05,55,0.15084,0.87722,0.00464,1
+"TIIE a 28 días","Descriptivo (E03)","EVT",0.01,17,,,,
+"TIIE a 28 días","Descriptivo (E03)","EVT",0.05,107,,,,
+"TIIE a 28 días","Descriptivo (E03)","t_sesgada",0.01,15,-6.77484,0.0004,0.00028,0.0024
+"TIIE a 28 días","Descriptivo (E03)","t_sesgada",0.05,26,-2.6908,0.001,0.00045,0.005
+"TIIE a 28 días","Descriptivo (E03)","FHS",0.01,17,-3.62831,0.0002,0.0002,0.0012
+"TIIE a 28 días","Descriptivo (E03)","FHS",0.05,107,-2.38316,0.0002,0.0002,0.0012
+"Bono M de 7 a 10 años","Riesgo","EVT",0.01,10,0.19844,0.75485,0.00608,1
+"Bono M de 7 a 10 años","Riesgo","EVT",0.05,70,0.00202,0.4815,0.00707,1
+"Bono M de 7 a 10 años","Riesgo","t_sesgada",0.01,14,-0.06926,0.37892,0.00686,1
+"Bono M de 7 a 10 años","Riesgo","t_sesgada",0.05,81,-0.17567,0.08218,0.00388,0.32873
+"Bono M de 7 a 10 años","Riesgo","FHS",0.01,11,0.15264,0.64867,0.00675,1
+"Bono M de 7 a 10 años","Riesgo","FHS",0.05,61,0.09515,0.74465,0.00617,1

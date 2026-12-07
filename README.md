@@ -93,7 +93,7 @@ Los datos se incluyen con fines académicos y sin fines de lucro, para facilitar
 
 ## Tesis y artículos
 
-El documento de la tesis está en el repositorio institucional de la Universidad Autónoma Chapingo: [https://repositorio.chapingo.edu.mx/items/380b0708-86bf-4329-a8f6-768740a86490].
+El documento de la tesis está en el repositorio institucional de la Universidad Autónoma Chapingo: <https://repositorio.chapingo.edu.mx/items/380b0708-86bf-4329-a8f6-768740a86490>.
 
 De la Fase 0 y la Fase 1 se derivó el artículo "Asimetría, memoria larga y riesgo de cola del peso mexicano", que forma el Capítulo 3 de la tesis. Sus cuadros y su figura se regeneran en `output/fase1/articulo_1/`; la correspondencia está en `docs/fase1.md`, que también documenta en qué cifras el código de este repositorio difiere de la tesis y por qué.
 
@@ -101,7 +101,7 @@ De la Fase 2 se derivaron "Conectividad de volatilidad y riesgo entre tipos de c
 
 ## Cómo citar
 
-Dario Vasquez Gonzalez (2026). *Volatilidad y transmisión del riesgo en el mercado de divisas hacia indicadores financieros mexicanos* [Tesis de maestría, Universidad Autónoma Chapingo]. [https://repositorio.chapingo.edu.mx/items/380b0708-86bf-4329-a8f6-768740a86490]
+Dario Vasquez Gonzalez (2026). *Volatilidad y transmisión del riesgo en el mercado de divisas hacia indicadores financieros mexicanos* [Tesis de maestría, Universidad Autónoma Chapingo]. <https://repositorio.chapingo.edu.mx/items/380b0708-86bf-4329-a8f6-768740a86490>
 
 ## Licencia
 

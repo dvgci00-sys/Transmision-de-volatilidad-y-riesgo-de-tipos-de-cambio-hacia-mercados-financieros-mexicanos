@@ -1,0 +1,7 @@
+﻿"Orden","Sistema","Robustez","TCI_mediana","TCI_maximo","Ventanas"
+4,"S1_sigma_A","Ventana de 500",41.89751,57.84977,4733
+4,"S1_EVT_A","Ventana de 500",45.61245,62.16737,4733
+4,"S3_Delta_A","Ventana de 500",45.91169,58.19236,5124
+4,"S3T_Delta_A","Ventana de 500",52.19058,64.6822,5125
+4,"S3T_sigma_A","Ventana de 500",46.4529,63.72992,5125
+4,"S3T_EVT_A","Ventana de 500",46.45378,62.43816,5125

@@ -1,0 +1,8 @@
+﻿"Nodo","Unidad","Signo","Correlacion_con_original","q099","q095","mediana","q005","Orden_correcto"
+"MXN/USD","% diario",1,1,2.08769,1.20291,-0.02688,-1.03247,TRUE
+"MXN/EUR","% diario",1,1,2.21391,1.2114,-0.01711,-1.13801,TRUE
+"MXN/GBP","% diario",1,1,2.14096,1.24677,-0.00293,-1.16742,TRUE
+"MXN/JPY","% diario",1,1,2.90849,1.59578,-0.04271,-1.42794,TRUE
+"IPC","% diario",-1,-1,3.33883,1.80719,-0.05856,-1.76613,TRUE
+"TIIE a 28 días","puntos base",1,1,20,3,0,-3.25,TRUE
+"Bono M de 7 a 10 años","puntos base",1,1,20.99999,11.6734,-0.00172,-11.60411,TRUE

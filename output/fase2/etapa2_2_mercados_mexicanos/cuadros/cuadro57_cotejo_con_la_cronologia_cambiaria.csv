@@ -1,0 +1,16 @@
+﻿"Mercado","Referencia","Quiebres_receptor","Coincidencias","Media_azar","P95_azar","p_azar","Evento_comun"
+"IPC","MXN/USD",4,1,0.125,1,0.11988,TRUE
+"IPC","MXN/EUR",4,1,0.122,1,0.11888,TRUE
+"IPC","MXN/GBP",4,1,0.11,1,0.1039,TRUE
+"IPC","MXN/JPY",4,1,0.136,1,0.12987,TRUE
+"IPC","Cuatro cruces",4,2,0.343,1,0.03896,TRUE
+"TIIE a 28 días","MXN/USD",3,0,0.102,1,1,FALSE
+"TIIE a 28 días","MXN/EUR",3,0,0.089,1,1,FALSE
+"TIIE a 28 días","MXN/GBP",3,0,0.091,1,1,FALSE
+"TIIE a 28 días","MXN/JPY",3,0,0.099,1,1,FALSE
+"TIIE a 28 días","Cuatro cruces",3,0,0.262,1,1,FALSE
+"Bono M de 7 a 10 años","MXN/USD",2,0,0.079,1,1,FALSE
+"Bono M de 7 a 10 años","MXN/EUR",2,0,0.069,1,1,FALSE
+"Bono M de 7 a 10 años","MXN/GBP",2,0,0.061,1,1,FALSE
+"Bono M de 7 a 10 años","MXN/JPY",2,0,0.065,1,1,FALSE
+"Bono M de 7 a 10 años","Cuatro cruces",2,0,0.189,1,1,FALSE

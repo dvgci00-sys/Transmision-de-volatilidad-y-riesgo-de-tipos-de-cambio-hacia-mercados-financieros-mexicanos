@@ -1,0 +1,9 @@
+﻿"Serie","Modelo","Diferencia media","p unilateral","p Holm registrado","p Holm por alternativa","Veredicto registrado","Favorable por alternativa","Cambia"
+"MXN_USD","P01",0.00154,0.00631,0.05044,0.02522,"No favorable",TRUE,TRUE
+"MXN_USD","P02",0.00062,0.27584,1,1,"No favorable",FALSE,FALSE
+"MXN_JPY","P01",-0.00161,0.96841,1,1,"No favorable",FALSE,FALSE
+"MXN_JPY","P02",-0.00226,0.92011,1,1,"No favorable",FALSE,FALSE
+"MXN_EUR","P01",-0.00048,0.67985,1,1,"No favorable",FALSE,FALSE
+"MXN_EUR","P02",-0.00124,0.75785,1,1,"No favorable",FALSE,FALSE
+"MXN_GBP","P01",-0.00124,0.81339,1,1,"No favorable",FALSE,FALSE
+"MXN_GBP","P02",-0.00102,0.68137,1,1,"No favorable",FALSE,FALSE

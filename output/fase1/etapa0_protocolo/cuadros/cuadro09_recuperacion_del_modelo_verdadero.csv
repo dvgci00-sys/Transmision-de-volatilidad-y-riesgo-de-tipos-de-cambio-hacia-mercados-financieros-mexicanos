@@ -1,0 +1,4 @@
+﻿"Función de pérdida","Recupera frente a los mal especificados","Recupera también frente al rival casi idéntico"
+"QLIKE (primaria)",1,0.72
+"MSE (secundaria)",0.947,0.323
+"MAE (no robusta)",0.007,0

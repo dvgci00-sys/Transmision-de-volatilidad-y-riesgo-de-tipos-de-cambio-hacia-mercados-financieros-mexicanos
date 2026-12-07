@@ -1,0 +1,7 @@
+﻿"Tau","Receptor","Unidad","W01_delta","W04_delta","W01_normalizado","W04_normalizado","Dias_estres","W04_en_maximo","Comparable"
+0.99,"IPC","% diario",0.33835,1.89479,0.28171,1.57763,57,"Sí","No"
+0.99,"TIIE a 28 días","puntos base",-1.18398,2.25,-1.18398,2.25,57,"Sí","No"
+0.99,"Bono M de 7 a 10 años","puntos base",4.23743,27.98802,0.54262,3.58395,57,"Sí","No"
+0.95,"IPC","% diario",0.23661,0.55572,0.197,0.4627,57,"No","Sí"
+0.95,"TIIE a 28 días","puntos base",0.09423,0.85,0.09423,0.85,57,"No","Sí"
+0.95,"Bono M de 7 a 10 años","puntos base",0.45102,2.78997,0.05775,0.35726,57,"No","Sí"

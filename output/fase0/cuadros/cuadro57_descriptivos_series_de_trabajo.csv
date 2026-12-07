@@ -1,0 +1,5 @@
+﻿"Serie","Unidad","N","Media","D.E.","Asimetría","Curtosis","Mínimo","Máximo","Ceros (%)"
+"log(VIX) predeterminado","log índice",6705,2.92697,0.35045,0.62755,3.47849,2.21266,4.4151,0
+"Rendimiento del IPC","% diario",6705,0.04237,1.26847,-0.00299,8.34883,-9.66332,11.11152,0.01491
+"Cambio de la TIIE","puntos base",6705,-0.40275,13.66294,6.30727,365.32447,-272,518.5,10.00746
+"Cambio de tasa del Bono M","puntos base",5630,-0.02502,8.16922,-0.39401,26.0598,-103.07914,94.58207,0

@@ -1,0 +1,7 @@
+﻿"Sistema","TCI_principal","TCI_ortogonalizado","NET_FX_principal","NET_FX_ortogonalizado","Cambia_signo"
+"Volatilidad, principal",38.82,19.84,18.75,3.38,FALSE
+"Déficit esperado, principal",44.56,24.07,18.01,5.08,FALSE
+"Volatilidad, extendida",44.36,23.14,18.51,3.85,FALSE
+"Déficit esperado, extendida",44.45,24.56,18.12,5.45,FALSE
+"Cambios, siete nodos, extendida",44.32,20.82,20.8,-1.07,TRUE
+"Cambios, seis nodos, extendida",51.39,23.93,20.72,-1.33,TRUE

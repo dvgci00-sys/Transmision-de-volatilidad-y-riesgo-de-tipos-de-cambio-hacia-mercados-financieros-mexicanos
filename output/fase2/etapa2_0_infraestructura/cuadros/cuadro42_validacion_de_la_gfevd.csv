@@ -1,0 +1,11 @@
+﻿"Prueba","Discrepancia","Tolerancia","Unidad","Cumple"
+"Recuperación del proceso con innovaciones correlacionadas",0.313069,1,"pp",TRUE
+"Reimplementación frente al paquete",0,0.06,"pp",TRUE
+"TO del paquete frente a columnas",0,0.06,"pp",TRUE
+"FROM del paquete frente a filas",0,0.06,"pp",TRUE
+"NET igual a TO menos FROM",0,0.06,"pp",TRUE
+"TCI igual al promedio de FROM",0,0.06,"pp",TRUE
+"Ruta completa del paquete frente al proceso direccional",0.534549,1,"pp",TRUE
+"FROM del transmisor puro en la ruta completa",0.009956,1,"pp",TRUE
+"Nodos con signo de NET distinto del verdadero",0,0,"nodos",TRUE
+"Observaciones por ventana con window.size y nlag",0,0,"observaciones",TRUE

@@ -1,0 +1,9 @@
+﻿"Serie","Modelo","Masa ponderada REF","Masa ponderada alternativa","Inclina hacia","Promedio ponderado","Promedio sin peso"
+"MXN_USD","P01",0.33333,0.33724,"Alternativa",0.00473,-0.00021
+"MXN_USD","P02",0.33333,0.33427,"Alternativa",0.00191,-0.00079
+"MXN_JPY","P01",0.33333,0.33403,"Alternativa",-0.00507,-0.00026
+"MXN_JPY","P02",0.33333,0.33414,"Alternativa",-0.00712,-0.00269
+"MXN_EUR","P01",0.33333,0.33597,"Alternativa",-0.00148,-0.00038
+"MXN_EUR","P02",0.33333,0.33532,"Alternativa",-0.00384,-0.00194
+"MXN_GBP","P01",0.33333,0.33114,"REF",-0.0038,-0.00125
+"MXN_GBP","P02",0.33333,0.33385,"Alternativa",-0.00313,-0.00169

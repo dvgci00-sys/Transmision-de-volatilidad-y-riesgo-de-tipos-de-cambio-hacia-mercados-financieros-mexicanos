@@ -1,0 +1,9 @@
+﻿"Variante","Direccion","Trayectorias","Mediana","Minimo","Maximo","Rechazos_UC","Rechazos_CC","Independencia_p_menor_005"
+"Pérdidas","Cruce a IPC",4,0.0519,0.049,0.0535,0,0,0
+"Pérdidas","Cruce a Bono M",4,0.0534,0.0505,0.0539,0,0,1
+"Pérdidas","Cruce a TIIE",4,0.078,0.0767,0.0795,4,4,4
+"Pérdidas","Mercado a cruce",12,0.059,0.056,0.0626,2,12,11
+"Residuos","Cruce a IPC",4,0.0507,0.0488,0.052,0,0,0
+"Residuos","Cruce a Bono M",4,0.0547,0.0535,0.0564,0,0,0
+"Residuos","Cruce a TIIE",4,0.069,0.0674,0.0721,4,4,4
+"Residuos","Mercado a cruce",12,0.0581,0.056,0.0598,0,1,1

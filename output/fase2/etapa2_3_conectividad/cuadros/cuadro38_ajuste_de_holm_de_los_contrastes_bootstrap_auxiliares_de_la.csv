@@ -1,0 +1,4 @@
+﻿"Componente","p_boot_unilateral","p_Holm","En_resolucion_minima","Uso"
+"H2.1: NET del bloque FX > 0",0.002,0.00599,TRUE,"Descriptivo"
+"H2.2: Bono M > IPC",0.68064,0.68064,FALSE,"Descriptivo"
+"H2.2: IPC > TIIE",0.002,0.00599,TRUE,"Descriptivo"

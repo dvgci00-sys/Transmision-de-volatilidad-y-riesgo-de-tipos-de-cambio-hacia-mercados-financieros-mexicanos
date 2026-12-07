@@ -1,0 +1,13 @@
+﻿"Mercado","Transformacion","Estimador","m","d","EE","p_unilateral","Significativo","Borde"
+"IPC","Absoluto","GPH",145,0.59105,0.05667,0,TRUE,TRUE
+"IPC","Absoluto","Whittle local",145,0.53718,0.04152,0,TRUE,TRUE
+"IPC","Cuadrado","GPH",145,0.71422,0.05667,0,TRUE,TRUE
+"IPC","Cuadrado","Whittle local",145,0.66746,0.04152,0,TRUE,TRUE
+"TIIE a 28 días","Absoluto","GPH",145,0.53933,0.05667,0,TRUE,TRUE
+"TIIE a 28 días","Absoluto","Whittle local",145,0.52918,0.04152,0,TRUE,TRUE
+"TIIE a 28 días","Cuadrado","GPH",145,0.34473,0.05667,0,TRUE,FALSE
+"TIIE a 28 días","Cuadrado","Whittle local",145,0.34884,0.04152,0,TRUE,FALSE
+"Bono M de 7 a 10 años","Absoluto","GPH",145,0.32695,0.05667,0,TRUE,FALSE
+"Bono M de 7 a 10 años","Absoluto","Whittle local",145,0.32056,0.04152,0,TRUE,FALSE
+"Bono M de 7 a 10 años","Cuadrado","GPH",145,0.152,0.05667,0.00366,TRUE,FALSE
+"Bono M de 7 a 10 años","Cuadrado","Whittle local",145,0.1642,0.04152,0.00004,TRUE,FALSE

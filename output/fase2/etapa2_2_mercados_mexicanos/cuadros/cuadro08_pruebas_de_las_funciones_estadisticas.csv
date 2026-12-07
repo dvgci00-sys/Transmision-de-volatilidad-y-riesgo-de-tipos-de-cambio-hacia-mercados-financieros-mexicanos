@@ -1,0 +1,12 @@
+﻿"Prueba","Discrepancia","Tolerancia","Cumple"
+"Christoffersen igual a la razón de verosimilitudes de una logística",0,0.000001,TRUE
+"Kupiec igual a su fórmula cerrada",0,0,TRUE
+"GPH recupera d = 0.3 en un ARFIMA simulado",0.018561,0.1,TRUE
+"Whittle local recupera d = 0.3 en el mismo ARFIMA",0.007374,0.1,TRUE
+"ICSS con kappa2 localiza un cambio de varianza a mitad de muestra",0,60,TRUE
+"ICSS con kappa2 no detecta cambios en ruido blanco",0,0,TRUE
+"KS no rechaza al 1 por ciento una muestra uniforme",0,0,TRUE
+"Diebold y Mariano vale cero con pérdidas idénticas",0,0,TRUE
+"Cuantil de la t sesgada igual a qdist de rugarch",0,0.000001,TRUE
+"Hill recupera alfa = 3 en una Pareto simulada",0.084021,0.5,TRUE
+"ES de la t sesgada por integración igual al de simulación (1 por ciento)",0.000083,0.03,TRUE

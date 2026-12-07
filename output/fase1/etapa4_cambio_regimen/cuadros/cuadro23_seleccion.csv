@@ -1,0 +1,6 @@
+﻿"Serie","ID","Clase","Regla"
+"MXN/USD","E09","B","Menor BIC disponible; provisional porque el óptimo no se replicó"
+"MXN/EUR","E09","A","Óptimo replicado; menor BIC interno"
+"MXN/GBP","E09","A","Óptimo replicado; menor BIC interno"
+"MXN/JPY","E09","B","Óptimo replicado; menor BIC interno"
+"MXN/CNY","E09","A","Óptimo replicado; menor BIC interno"

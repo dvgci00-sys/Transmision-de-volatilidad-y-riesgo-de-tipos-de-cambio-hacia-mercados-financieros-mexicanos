@@ -1,0 +1,15 @@
+﻿"Sistema","Medida","Nodos","Mexicanos","TIIE","Filas"
+"S1_sigma_A","Volatilidad",7,"IPC, TIIE, Bono M",TRUE,5232
+"S1_sigma_B","Volatilidad",7,"IPC, TIIE, Bono M",TRUE,5232
+"S1_EVT_A","Riesgo VE",6,"IPC, Bono M",FALSE,5232
+"S1_EVT_B","Riesgo VE",6,"IPC, Bono M",FALSE,5232
+"S1_FHS_A","Riesgo FHS",6,"IPC, Bono M",FALSE,5232
+"S1_FHS_B","Riesgo FHS",6,"IPC, Bono M",FALSE,5232
+"S1_sigma_comun_A","Volatilidad",6,"IPC, Bono M",FALSE,5232
+"S1_sigma_comun_B","Volatilidad",6,"IPC, Bono M",FALSE,5232
+"S1_Delta_A","Cambios",7,"IPC, TIIE, Bono M",TRUE,5232
+"S3_Delta_A","Cambios",7,"IPC, TIIE, Bono M",TRUE,5623
+"S3T_Delta_A","Cambios",6,"IPC, Bono M",FALSE,5624
+"S3T_sigma_A","Volatilidad",6,"IPC, Bono M",FALSE,5624
+"S3T_EVT_A","Riesgo VE",6,"IPC, Bono M",FALSE,5624
+"S3T_FHS_A","Riesgo FHS",6,"IPC, Bono M",FALSE,5624

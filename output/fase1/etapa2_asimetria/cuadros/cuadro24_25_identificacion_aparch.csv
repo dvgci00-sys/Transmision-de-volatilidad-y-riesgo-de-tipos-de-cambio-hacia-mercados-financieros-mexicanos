@@ -1,0 +1,6 @@
+﻿"Serie","Clase","delta","EE de delta","IC 95 inferior","IC 95 superior","p de delta = 2","gamma","EE relativo de gamma","IC de delta contiene 1 y 2"
+"MXN/USD","B",1.2925,1.1829,-1.026,3.6111,0.5498,0.451,1.871,TRUE
+"MXN/EUR","A",1.5387,0.253,1.0428,2.0346,0.0683,0.2199,0.332,FALSE
+"MXN/GBP","A",1.3751,0.2773,0.8315,1.9186,0.0242,0.2435,0.2915,FALSE
+"MXN/JPY","A",1.3083,0.2425,0.833,1.7835,0.0043,0.4268,0.1981,FALSE
+"MXN/CNY","A",1.1885,0.315,0.571,1.8059,0.01,0.478,0.4181,FALSE

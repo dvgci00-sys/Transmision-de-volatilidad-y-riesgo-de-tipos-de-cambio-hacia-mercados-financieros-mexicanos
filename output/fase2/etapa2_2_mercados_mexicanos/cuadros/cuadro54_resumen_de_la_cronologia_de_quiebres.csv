@@ -1,0 +1,4 @@
+﻿"Mercado","N","Desde","Hasta","Quiebres_BIC","Quiebres_LWZ","Quiebres_ICSS","Intervalos"
+"IPC",5647,2003-05-19,2026-08-14,4,2,7,TRUE
+"TIIE a 28 días",5646,2003-05-19,2026-08-14,3,1,2,TRUE
+"Bono M de 7 a 10 años",5624,2003-05-19,2026-08-14,2,0,0,TRUE

@@ -1,0 +1,13 @@
+﻿"Serie","Modelo","Convergencia muestra completa","Bloques","Bloques convergidos","Bloques con reintento"
+"MXN_USD","REF",TRUE,83,83,0
+"MXN_USD","P01",TRUE,83,83,0
+"MXN_USD","P02",TRUE,83,83,0
+"MXN_JPY","REF",TRUE,83,83,0
+"MXN_JPY","P01",TRUE,83,83,0
+"MXN_JPY","P02",TRUE,83,83,0
+"MXN_EUR","REF",TRUE,83,83,0
+"MXN_EUR","P01",TRUE,83,83,0
+"MXN_EUR","P02",TRUE,83,83,0
+"MXN_GBP","REF",TRUE,83,83,0
+"MXN_GBP","P01",TRUE,83,83,0
+"MXN_GBP","P02",TRUE,83,83,0

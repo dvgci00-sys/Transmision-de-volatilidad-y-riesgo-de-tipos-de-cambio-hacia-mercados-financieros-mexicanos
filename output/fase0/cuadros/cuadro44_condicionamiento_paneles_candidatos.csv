@@ -1,0 +1,5 @@
+﻿"Panel","k","Valor propio mínimo","Valor propio máximo","Número de condición","Raíz del número de condición"
+"USD, EUR, JPY",3,0.24301,2.43421,10.01685,3.16494
+"USD, EUR, JPY, GBP",4,0.18477,3.13336,16.95827,4.11804
+"USD, EUR, JPY, CNY",4,0.0313,3.30074,105.45316,10.26904
+"USD, EUR, JPY, GBP, CNY",5,0.03123,3.9664,127.02015,11.27032

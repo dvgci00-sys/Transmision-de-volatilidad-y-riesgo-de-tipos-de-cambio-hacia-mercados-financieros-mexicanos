@@ -1,0 +1,6 @@
+﻿"Serie","Canonico","Tamano_MCS90","Rival","N","Margen_total","Margen_diario_medio","Dias_que_exceden_el_margen","Dias_cuya_omision_invierte","Margen_en_dias_extremos","p_DM_HAC20"
+"MXN/USD","E14",1,,1655,,,,,,
+"MXN/EUR","E15",8,"E14",1655,-16.52424,-0.00998,0,0,2.01275,0.32419
+"MXN/GBP","E15",9,"E09",1655,-7.54243,-0.00456,1,1,0.72039,0.65504
+"MXN/JPY","E14",4,"E15",1655,-12.15343,-0.00734,0,0,3.42787,0.34316
+"MXN/CNY","E14",3,"E15",1655,-12.40282,-0.00749,0,0,3.82474,0.29604

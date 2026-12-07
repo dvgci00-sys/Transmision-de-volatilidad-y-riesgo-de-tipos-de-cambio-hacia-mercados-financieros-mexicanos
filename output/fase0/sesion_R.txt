@@ -1,0 +1,43 @@
+Generado: 2026-11-26 22:01:21 -06
+
+R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Mexico.utf8  LC_CTYPE=Spanish_Mexico.utf8    LC_MONETARY=Spanish_Mexico.utf8 LC_NUMERIC=C                   
+[5] LC_TIME=Spanish_Mexico.utf8    
+
+time zone: Etc/GMT+6
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_4.0.0
+
+loaded via a namespace (and not attached):
+ [1] tidyselect_1.2.1            timeDate_4052.112           Rmpfr_1.1-2                 dplyr_1.1.4                 farver_2.1.2               
+ [6] S7_0.2.0                    pracma_2.4.6                GeneralizedHyperbolic_0.8-7 digest_0.6.37               rugarch_1.5-6              
+[11] lifecycle_1.0.4             cvar_0.6.1                  Rsolnp_2.0.1                magrittr_2.0.4              compiler_4.5.2             
+[16] rlang_1.3.0                 tools_4.5.2                 vrtest_1.2                  yaml_2.3.10                 Bessel_0.7-0               
+[21] labeling_0.4.3              bit_4.6.0                   mclust_6.1.3                curl_7.0.0                  here_1.0.2                 
+[26] TTR_0.24.4                  RColorBrewer_1.1-3          KernSmooth_2.23-26          withr_3.0.2                 purrr_1.2.2                
+[31] numDeriv_2016.8-1.1         timeSeries_4052.112         fBasics_4052.98             pcaPP_2.0-5                 grid_4.5.2                 
+[36] xts_0.14.2                  future_1.75.0               globals_0.19.1              scales_1.4.0                MASS_7.3-65                
+[41] cli_3.6.5                   mvtnorm_1.4-2               ragg_1.5.0                  generics_0.1.4              rstudioapi_0.17.1          
+[46] future.apply_1.20.2         gbutils_0.5.1               readxl_1.4.5                fGarch_4052.93              parallel_4.5.2             
+[51] urca_1.3-4                  cellranger_1.1.0            vars_1.6-1                  vctrs_0.7.3                 spd_2.0-1                  
+[56] Matrix_1.7-4                sandwich_3.1-3              rmgarch_1.4-2               tseries_0.10-63             listenv_1.0.0              
+[61] systemfonts_1.3.1           nortest_1.0-4               tidyr_1.3.1                 spatial_7.3-18              quantmod_0.4.28            
+[66] glue_1.8.0                  parallelly_1.48.0           nloptr_2.2.1                FinTS_0.4-9                 SkewHyperbolic_0.4-2       
+[71] codetools_0.2-20            DistributionUtils_0.6-2     strucchange_1.5-4           gtable_0.3.6                quadprog_1.5-8             
+[76] gmp_0.7-5.1                 lmtest_0.9-40               tibble_3.3.0                pillar_1.11.1               truncnorm_1.0-9            
+[81] ff_4.5.3                    R6_2.6.1                    textshaping_1.0.4           Rdpack_2.6.4                ks_1.15.3                  
+[86] rprojroot_2.1.1             lattice_0.22-7              rbibutils_2.3               moments_0.14.1              corpcor_1.6.10             
+[91] fracdiff_1.5-4              Rcpp_1.1.2                  gridExtra_2.3               nlme_3.1-168                zoo_1.8-14                 
+[96] pkgconfig_2.0.3            

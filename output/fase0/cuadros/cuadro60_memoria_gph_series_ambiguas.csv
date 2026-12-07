@@ -1,0 +1,7 @@
+﻿"Serie","Exponente","m","d","E.E.","t","p"
+"log(VIX) predeterminado",0.5,81,0.64981,0.07813,8.317,0
+"log(VIX) predeterminado",0.6,197,0.70923,0.04803,14.76627,0
+"log(VIX) predeterminado",0.7,476,0.79334,0.03023,26.24029,0
+"Cambio de la TIIE",0.5,81,0.10898,0.07813,1.39489,0.16305
+"Cambio de la TIIE",0.6,197,0.1364,0.04803,2.83986,0.00451
+"Cambio de la TIIE",0.7,476,0.08163,0.03023,2.70005,0.00693

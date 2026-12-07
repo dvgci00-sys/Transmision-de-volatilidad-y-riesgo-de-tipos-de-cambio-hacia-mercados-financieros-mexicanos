@@ -1,0 +1,13 @@
+﻿"Par","Replicas_validas","Cobertura"
+"JPY -> IPC",150,0.82
+"USD -> IPC",150,0.83333
+"EUR -> IPC",150,0.86
+"GBP -> IPC",150,0.86
+"JPY -> Bono M",150,0.89333
+"EUR -> Bono M",150,0.91333
+"GBP -> Bono M",150,0.92
+"USD -> Bono M",150,0.93333
+"EUR -> TIIE",150,0.99333
+"GBP -> TIIE",150,0.99333
+"JPY -> TIIE",150,1
+"USD -> TIIE",150,1

@@ -1,0 +1,7 @@
+﻿"Tau","Receptor","Unidad","Beta_depreciacion","Beta_apreciacion","Dif_pendientes","Depreciacion","Apreciacion","Razon_intensidad"
+0.99,"IPC","% diario",0.33053,-0.03412,0.36464,0.68913,0.06111,0.08868
+0.99,"TIIE a 28 días","puntos base",1.11182,-2.95146,4.06328,2.24169,5.28688,2.35843
+0.99,"Bono M de 7 a 10 años","puntos base",3.75636,-2.14101,5.89738,7.78458,3.83514,0.49266
+0.95,"IPC","% diario",0.28198,0.03942,0.24256,0.33967,-0.03964,0.1167
+0.95,"TIIE a 28 días","puntos base",0.27629,-0.05406,0.33035,0.33031,0.05436,0.16458
+0.95,"Bono M de 7 a 10 años","puntos base",2.30077,-0.73743,3.0382,2.74293,0.74153,0.27034

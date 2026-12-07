@@ -1,0 +1,11 @@
+﻿"Serie","ID","Parametro","Estimacion","EE","Metodo_EE","p_bilateral"
+"MXN/USD","E14","gamma",0.57419,0.11111,"Hessiano",0
+"MXN/USD","E15","kappa",-0.10768,0.01571,"Hessiano",0
+"MXN/EUR","E14","gamma",0.21311,0.05791,"Hessiano",0.00023
+"MXN/EUR","E15","kappa",-0.05037,0.01363,"Hessiano",0.00022
+"MXN/GBP","E14","gamma",0.21303,0.05869,"Hessiano",0.00028
+"MXN/GBP","E15","kappa",-0.02817,0.0091,"Hessiano",0.00196
+"MXN/JPY","E14","gamma",0.42797,0.07802,"Hessiano",0
+"MXN/JPY","E15","kappa",-0.08058,0.01338,"Hessiano",0
+"MXN/CNY","E14","gamma",0.53844,0.13492,"Hessiano",0.00007
+"MXN/CNY","E15","kappa",-0.08961,0.01889,"Hessiano",0

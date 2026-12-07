@@ -1,0 +1,25 @@
+﻿"Serie","Modelo","Tipo","Ajustes","d mínimo","d máximo","En la cota inferior","En la cota superior","P en un extremo"
+"MXN_USD","REF","Completa",1,0.29692,0.29692,0,0,
+"MXN_USD","REF","Fuera de muestra",83,0.28247,0.31673,0,0,
+"MXN_USD","P01","Completa",1,0.30053,0.30053,0,0,0
+"MXN_USD","P01","Fuera de muestra",83,0.28736,0.32208,0,0,0
+"MXN_USD","P02","Completa",1,0.30424,0.30424,0,0,
+"MXN_USD","P02","Fuera de muestra",83,0.28998,0.32508,0,0,
+"MXN_JPY","REF","Completa",1,0.3907,0.3907,0,0,
+"MXN_JPY","REF","Fuera de muestra",83,0.37101,0.4152,0,0,
+"MXN_JPY","P01","Completa",1,0.38435,0.38435,0,0,0
+"MXN_JPY","P01","Fuera de muestra",83,0.36718,0.41469,0,0,0
+"MXN_JPY","P02","Completa",1,0.37999,0.37999,0,0,
+"MXN_JPY","P02","Fuera de muestra",83,0.36395,0.41336,0,0,
+"MXN_EUR","REF","Completa",1,0.499,0.499,0,1,
+"MXN_EUR","REF","Fuera de muestra",83,0.499,0.499,0,83,
+"MXN_EUR","P01","Completa",1,0.499,0.499,0,1,0
+"MXN_EUR","P01","Fuera de muestra",83,0.499,0.499,0,83,0
+"MXN_EUR","P02","Completa",1,0.499,0.499,0,1,
+"MXN_EUR","P02","Fuera de muestra",83,0.499,0.499,0,83,
+"MXN_GBP","REF","Completa",1,0.499,0.499,0,1,
+"MXN_GBP","REF","Fuera de muestra",83,0.499,0.499,0,83,
+"MXN_GBP","P01","Completa",1,0.499,0.499,0,1,0
+"MXN_GBP","P01","Fuera de muestra",83,0.499,0.499,0,83,0
+"MXN_GBP","P02","Completa",1,0.499,0.499,0,1,
+"MXN_GBP","P02","Fuera de muestra",83,0.499,0.499,0,83,

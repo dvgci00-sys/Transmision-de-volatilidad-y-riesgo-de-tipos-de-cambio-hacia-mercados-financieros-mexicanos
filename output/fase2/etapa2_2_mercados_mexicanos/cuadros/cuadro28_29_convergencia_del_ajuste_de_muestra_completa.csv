@@ -1,0 +1,4 @@
+﻿"Mercado","ID","Utilizable","Clase","Frontera_d","Frontera_nu","Frontera_sesgo","EE_validos","Intentos","Arranque"
+"IPC","V01",TRUE,"A",FALSE,FALSE,FALSE,TRUE,1,"cálido"
+"TIIE a 28 días","V05",TRUE,"B",TRUE,TRUE,FALSE,TRUE,1,"cálido"
+"Bono M de 7 a 10 años","V01",TRUE,"A",FALSE,FALSE,FALSE,TRUE,1,"cálido"

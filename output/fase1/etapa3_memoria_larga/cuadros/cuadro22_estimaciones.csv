@@ -1,0 +1,121 @@
+﻿"Serie","ID","Parametro","Estimacion","EE","Metodo_EE","p_bilateral"
+"MXN/USD","E08","mu",0.00401,0.0069,"Robusto (sándwich)",0.5609
+"MXN/USD","E08","omega",0.01621,0.00627,"Robusto (sándwich)",0.00975
+"MXN/USD","E08","alpha1",0.13137,0.10565,"Robusto (sándwich)",0.21373
+"MXN/USD","E08","beta1",0.37162,0.12554,"Robusto (sándwich)",0.00307
+"MXN/USD","E08","delta",0.35444,0.04162,"Robusto (sándwich)",0
+"MXN/USD","E08","skew",0.87444,0.01844,"Robusto (sándwich)",0
+"MXN/USD","E08","shape",8.68076,0.97986,"Robusto (sándwich)",0
+"MXN/USD","E14","mu",-0.00547,0.00676,"Hessiano",0.4182
+"MXN/USD","E14","omega",0.04843,0.01203,"Hessiano",0.00006
+"MXN/USD","E14","phi1",0.28744,0.07082,"Hessiano",0.00005
+"MXN/USD","E14","beta1",0.46315,0.08159,"Hessiano",0
+"MXN/USD","E14","gamma",0.57419,0.11111,"Hessiano",0
+"MXN/USD","E14","delta",1.60755,0.09743,"Hessiano",0
+"MXN/USD","E14","d",0.27419,0.04287,"Hessiano",0
+"MXN/USD","E14","df",9.0659,0.94979,"Hessiano",0
+"MXN/USD","E14","skew",0.86963,0.01781,"Hessiano",0
+"MXN/USD","E15","mu",-0.00871,0.00647,"Hessiano",0.1782
+"MXN/USD","E15","omega_sig",-1.25846,0.17477,"Hessiano",0
+"MXN/USD","E15","phi1",0.57011,0.09579,"Hessiano",0
+"MXN/USD","E15","kappa",-0.10768,0.01571,"Hessiano",0
+"MXN/USD","E15","gamma",0.17928,0.02239,"Hessiano",0
+"MXN/USD","E15","d",0.499,0.04806,"Hessiano",0
+"MXN/USD","E15","df",8.79089,0.92335,"Hessiano",0
+"MXN/USD","E15","skew",0.86508,0.0177,"Hessiano",0
+"MXN/EUR","E08","mu",-0.00508,0.00959,"Robusto (sándwich)",0.59633
+"MXN/EUR","E08","omega",0.01639,0.00714,"Robusto (sándwich)",0.02172
+"MXN/EUR","E08","alpha1",0.40132,0.05754,"Robusto (sándwich)",0
+"MXN/EUR","E08","beta1",0.66714,0.06787,"Robusto (sándwich)",0
+"MXN/EUR","E08","delta",0.36885,0.0537,"Robusto (sándwich)",0
+"MXN/EUR","E08","skew",0.92435,0.01768,"Robusto (sándwich)",0
+"MXN/EUR","E08","shape",8.4195,0.94428,"Robusto (sándwich)",0
+"MXN/EUR","E14","mu",-0.00977,0.00932,"Hessiano",0.29412
+"MXN/EUR","E14","omega",0.06774,0.02343,"Hessiano",0.00384
+"MXN/EUR","E14","phi1",0.39729,0.04994,"Hessiano",0
+"MXN/EUR","E14","beta1",0.65521,0.06015,"Hessiano",0
+"MXN/EUR","E14","gamma",0.21311,0.05791,"Hessiano",0.00023
+"MXN/EUR","E14","delta",1.85243,0.15324,"Hessiano",0
+"MXN/EUR","E14","d",0.36387,0.063,"Hessiano",0
+"MXN/EUR","E14","df",8.33472,0.8854,"Hessiano",0
+"MXN/EUR","E14","skew",0.92529,0.01792,"Hessiano",0
+"MXN/EUR","E15","mu",-0.01347,0.00922,"Hessiano",0.14402
+"MXN/EUR","E15","omega_sig",-0.56817,0.14368,"Hessiano",0.00008
+"MXN/EUR","E15","phi1",0.61075,0.15602,"Hessiano",0.00009
+"MXN/EUR","E15","kappa",-0.05037,0.01363,"Hessiano",0.00022
+"MXN/EUR","E15","gamma",0.15011,0.02846,"Hessiano",0
+"MXN/EUR","E15","d",0.499,0.07759,"Hessiano",0
+"MXN/EUR","E15","df",8.0021,0.84181,"Hessiano",0
+"MXN/EUR","E15","skew",0.92184,0.0182,"Hessiano",0
+"MXN/GBP","E08","mu",-0.00726,0.00922,"Robusto (sándwich)",0.43097
+"MXN/GBP","E08","omega",0.02411,0.01124,"Robusto (sándwich)",0.03194
+"MXN/GBP","E08","alpha1",0.3474,0.06587,"Robusto (sándwich)",0
+"MXN/GBP","E08","beta1",0.60419,0.08477,"Robusto (sándwich)",0
+"MXN/GBP","E08","delta",0.33823,0.0619,"Robusto (sándwich)",0
+"MXN/GBP","E08","skew",0.95805,0.01762,"Robusto (sándwich)",0
+"MXN/GBP","E08","shape",8.69871,1.10248,"Robusto (sándwich)",0
+"MXN/GBP","E14","mu",-0.01178,0.00919,"Hessiano",0.19958
+"MXN/GBP","E14","omega",0.10547,0.02257,"Hessiano",0
+"MXN/GBP","E14","phi1",0.31381,0.04351,"Hessiano",0
+"MXN/GBP","E14","beta1",0.64493,0.05892,"Hessiano",0
+"MXN/GBP","E14","gamma",0.21303,0.05869,"Hessiano",0.00028
+"MXN/GBP","E14","delta",1.63992,0.16136,"Hessiano",0
+"MXN/GBP","E14","d",0.41059,0.06619,"Hessiano",0
+"MXN/GBP","E14","df",8.72415,0.94137,"Hessiano",0
+"MXN/GBP","E14","skew",0.95552,0.01864,"Hessiano",0
+"MXN/GBP","E15","mu",-0.01319,0.00921,"Hessiano",0.15193
+"MXN/GBP","E15","omega_sig",-0.64136,0.14925,"Hessiano",0.00002
+"MXN/GBP","E15","phi1",0.73575,0.22032,"Hessiano",0.00084
+"MXN/GBP","E15","kappa",-0.02817,0.0091,"Hessiano",0.00196
+"MXN/GBP","E15","gamma",0.11348,0.03037,"Hessiano",0.00019
+"MXN/GBP","E15","d",0.499,0.16326,"Hessiano",0.00224
+"MXN/GBP","E15","df",8.48497,0.92965,"Hessiano",0
+"MXN/GBP","E15","skew",0.95485,0.0188,"Hessiano",0
+"MXN/JPY","E08","mu",0.00319,0.0114,"Robusto (sándwich)",0.77976
+"MXN/JPY","E08","omega",0.07425,0.06009,"Robusto (sándwich)",0.21657
+"MXN/JPY","E08","alpha1",0.05642,0.33581,"Robusto (sándwich)",0.86658
+"MXN/JPY","E08","beta1",0.25182,0.37897,"Robusto (sándwich)",0.50638
+"MXN/JPY","E08","delta",0.27936,0.06047,"Robusto (sándwich)",0
+"MXN/JPY","E08","skew",0.88833,0.01662,"Robusto (sándwich)",0
+"MXN/JPY","E08","shape",8.76687,1.02024,"Robusto (sándwich)",0
+"MXN/JPY","E14","mu",-0.00991,0.01094,"Hessiano",0.3649
+"MXN/JPY","E14","omega",0.15683,0.03089,"Hessiano",0
+"MXN/JPY","E14","phi1",0.20756,0.08647,"Hessiano",0.01638
+"MXN/JPY","E14","beta1",0.43107,0.11305,"Hessiano",0.00014
+"MXN/JPY","E14","gamma",0.42797,0.07802,"Hessiano",0
+"MXN/JPY","E14","delta",1.5327,0.14662,"Hessiano",0
+"MXN/JPY","E14","d",0.31156,0.05334,"Hessiano",0
+"MXN/JPY","E14","df",8.97216,0.99148,"Hessiano",0
+"MXN/JPY","E14","skew",0.88555,0.01746,"Hessiano",0
+"MXN/JPY","E15","mu",-0.01489,0.01068,"Hessiano",0.16327
+"MXN/JPY","E15","omega_sig",-0.24486,0.16461,"Hessiano",0.13688
+"MXN/JPY","E15","phi1",0.59576,0.10271,"Hessiano",0
+"MXN/JPY","E15","kappa",-0.08058,0.01338,"Hessiano",0
+"MXN/JPY","E15","gamma",0.17047,0.02373,"Hessiano",0
+"MXN/JPY","E15","d",0.499,0.05713,"Hessiano",0
+"MXN/JPY","E15","df",9.04464,1.02561,"Hessiano",0
+"MXN/JPY","E15","skew",0.88343,0.01751,"Hessiano",0
+"MXN/CNY","E08","mu",-0.01047,0.00887,"Robusto (sándwich)",0.23796
+"MXN/CNY","E08","omega",0.0113,0.00636,"Robusto (sándwich)",0.07571
+"MXN/CNY","E08","alpha1",0.20217,0.09591,"Robusto (sándwich)",0.03503
+"MXN/CNY","E08","beta1",0.50031,0.12925,"Robusto (sándwich)",0.00011
+"MXN/CNY","E08","delta",0.39152,0.06214,"Robusto (sándwich)",0
+"MXN/CNY","E08","skew",0.8687,0.02124,"Robusto (sándwich)",0
+"MXN/CNY","E08","shape",7.56667,0.92103,"Robusto (sándwich)",0
+"MXN/CNY","E14","mu",-0.01924,0.0088,"Hessiano",0.02881
+"MXN/CNY","E14","omega",0.05456,0.01631,"Hessiano",0.00082
+"MXN/CNY","E14","phi1",0.30869,0.06568,"Hessiano",0
+"MXN/CNY","E14","beta1",0.53154,0.0744,"Hessiano",0
+"MXN/CNY","E14","gamma",0.53844,0.13492,"Hessiano",0.00007
+"MXN/CNY","E14","delta",1.597,0.11363,"Hessiano",0
+"MXN/CNY","E14","d",0.31492,0.05207,"Hessiano",0
+"MXN/CNY","E14","df",7.89125,0.90792,"Hessiano",0
+"MXN/CNY","E14","skew",0.86007,0.02056,"Hessiano",0
+"MXN/CNY","E15","mu",-0.02016,0.00895,"Hessiano",0.0243
+"MXN/CNY","E15","omega_sig",-1.22094,0.23494,"Hessiano",0
+"MXN/CNY","E15","phi1",0.64591,0.1303,"Hessiano",0
+"MXN/CNY","E15","kappa",-0.08961,0.01889,"Hessiano",0
+"MXN/CNY","E15","gamma",0.15728,0.02515,"Hessiano",0
+"MXN/CNY","E15","d",0.499,0.07666,"Hessiano",0
+"MXN/CNY","E15","df",7.56722,0.85734,"Hessiano",0
+"MXN/CNY","E15","skew",0.85908,0.04483,"Hessiano",0
