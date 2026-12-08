@@ -14,6 +14,7 @@
 #   06  Artículo 2 Tablas, figura y cifras del artículo de conectividad (Capítulo 4)
 #   07  Artículo 3 Tablas, figuras y cifras del artículo de riesgo de cola (Capítulo 5)
 #   08  Artículo 2 Robustez adicional pedida en el dictamen de la revista
+#   09  Artículo 3 Cálculos adicionales pedidos en el dictamen de la revista
 #
 # Las Etapas 2.1 a 2.4 tardan varias horas en conjunto. Lo costoso (ajustes por
 # bloque, réplicas bootstrap, ventanas móviles) se guarda en

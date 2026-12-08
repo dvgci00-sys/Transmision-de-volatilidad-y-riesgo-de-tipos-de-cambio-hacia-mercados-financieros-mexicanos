@@ -1,0 +1,17 @@
+﻿"Variante","Bloque","Diagnostico","Mediana_replicas","Desplazamiento_relativo","Fraccion_debajo","Replicas","Pasa"
+"Pérdidas",18,0.4825,0.4403,0.0875,0.558,500,FALSE
+"Emisor y receptor filtrados",18,0.5472,0.5774,0.0553,0.444,500,FALSE
+"Solo el emisor filtrado",18,0.412,0.4295,0.0424,0.47,500,FALSE
+"Solo el receptor filtrado",18,0.5188,0.5665,0.0918,0.42,500,FALSE
+"Pérdidas",60,0.4825,0.448,0.0715,0.534,500,FALSE
+"Emisor y receptor filtrados",60,0.5472,0.5279,0.0353,0.536,500,FALSE
+"Solo el emisor filtrado",60,0.412,0.4327,0.0501,0.468,500,FALSE
+"Solo el receptor filtrado",60,0.5188,0.5271,0.016,0.488,500,TRUE
+"Pérdidas",120,0.4825,0.4544,0.0582,0.548,500,FALSE
+"Emisor y receptor filtrados",120,0.5472,0.5285,0.0342,0.536,500,FALSE
+"Solo el emisor filtrado",120,0.412,0.4178,0.014,0.484,500,TRUE
+"Solo el receptor filtrado",120,0.5188,0.5213,0.0048,0.498,500,TRUE
+"Pérdidas",250,0.4825,0.4699,0.0263,0.514,500,FALSE
+"Emisor y receptor filtrados",250,0.5472,0.5303,0.0309,0.52,500,FALSE
+"Solo el emisor filtrado",250,0.412,0.462,0.1214,0.442,500,FALSE
+"Solo el receptor filtrado",250,0.5188,0.5088,0.0193,0.51,500,TRUE
