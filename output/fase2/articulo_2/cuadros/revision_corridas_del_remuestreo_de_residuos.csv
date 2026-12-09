@@ -1,0 +1,10 @@
+﻿"Uso","Sistema","Bloque","Principal","Corrida","Replicas","Semilla"
+"Intervalos","S1_sigma_A",18,TRUE,"Intervalos_S1_sigma_A_18",500,20261209
+"Intervalos","S1_sigma_B",18,TRUE,"Intervalos_S1_sigma_B_18",500,20271209
+"Intervalos","S1_sigma_A",9,FALSE,"Intervalos_S1_sigma_A_9",500,20281209
+"Intervalos","S1_sigma_A",36,FALSE,"Intervalos_S1_sigma_A_36",500,20291209
+"Nulo","S1_sigma_A",18,TRUE,"Nulo_S1_sigma_A_18",2000,20301209
+"Nulo","S1_sigma_B",18,TRUE,"Nulo_S1_sigma_B_18",2000,20311209
+"Nulo","S1_EVT_A",18,TRUE,"Nulo_S1_EVT_A_18",2000,20321209
+"Nulo","S1_sigma_A",9,FALSE,"Nulo_S1_sigma_A_9",2000,20331209
+"Nulo","S1_sigma_A",36,FALSE,"Nulo_S1_sigma_A_36",2000,20341209

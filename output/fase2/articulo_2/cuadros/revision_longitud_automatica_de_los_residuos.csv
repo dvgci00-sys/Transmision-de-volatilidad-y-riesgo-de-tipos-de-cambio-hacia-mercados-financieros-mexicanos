@@ -1,0 +1,21 @@
+﻿"Sistema","Nodo","Longitud_PW_residuos","Longitud_PW_cuadrados"
+"S1_sigma_A","MXN/USD",0.2958,0.7944
+"S1_sigma_A","MXN/EUR",0.8658,3.8079
+"S1_sigma_A","MXN/GBP",0.3755,3.3813
+"S1_sigma_A","MXN/JPY",1.5949,0.7906
+"S1_sigma_A","IPC",0.2108,0.6519
+"S1_sigma_A","TIIE",27.0945,1.0943
+"S1_sigma_A","Bono M",0.3432,1.1473
+"S1_sigma_B","MXN/USD",0.3757,0.774
+"S1_sigma_B","MXN/EUR",0.8691,3.7801
+"S1_sigma_B","MXN/GBP",0.6984,3.4366
+"S1_sigma_B","MXN/JPY",2.1689,0.958
+"S1_sigma_B","IPC",0.4657,0.8275
+"S1_sigma_B","TIIE",27.6473,1.0399
+"S1_sigma_B","Bono M",0.6118,0.8313
+"S1_EVT_A","MXN/USD",0.2489,0.7953
+"S1_EVT_A","MXN/EUR",1.0295,8.3704
+"S1_EVT_A","MXN/GBP",0.5074,8.1531
+"S1_EVT_A","MXN/JPY",3.476,9.6167
+"S1_EVT_A","IPC",0.0093,0.7111
+"S1_EVT_A","Bono M",0.2713,1.1501

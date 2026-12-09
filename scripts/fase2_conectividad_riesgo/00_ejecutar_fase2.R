@@ -15,6 +15,8 @@
 #   07  Artículo 3 Tablas, figuras y cifras del artículo de riesgo de cola (Capítulo 5)
 #   08  Artículo 2 Robustez adicional pedida en el dictamen de la revista
 #   09  Artículo 3 Cálculos adicionales pedidos en el dictamen de la revista
+#   10  Artículo 2 Cálculos adicionales de la revisión: remuestreo de residuos,
+#              sistema sin la TIIE y episodios con un criterio objetivo
 #
 # Las Etapas 2.1 a 2.4 tardan varias horas en conjunto. Lo costoso (ajustes por
 # bloque, réplicas bootstrap, ventanas móviles) se guarda en
@@ -40,7 +42,7 @@ ENTREGA <- readRDS(ruta_entrega)
 
 inicio_fase2 <- Sys.time()
 scripts_fase2 <- list.files(here::here("scripts", "fase2_conectividad_riesgo"),
-                            pattern = "^0[1-9]_.*\\.R$", full.names = TRUE)
+                            pattern = "^(0[1-9]|[1-9][0-9])_.*\\.R$", full.names = TRUE)
 entorno_base <- c(ls(globalenv()), "entorno_base", "script_fase2")
 for (script_fase2 in sort(scripts_fase2)) {
   message("Fase 2 | ", basename(script_fase2), " | ", format(Sys.time(), "%H:%M"))

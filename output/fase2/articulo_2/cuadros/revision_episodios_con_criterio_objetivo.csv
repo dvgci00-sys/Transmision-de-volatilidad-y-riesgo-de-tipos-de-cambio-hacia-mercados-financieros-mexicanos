@@ -1,0 +1,5 @@
+﻿"Indicador","Medicion","Corte_decil_superior","Ventanas_decil_superior","Ventanas_resto","TCI_promedio_decil_superior","TCI_promedio_resto","Diferencia_pp","TCI_mediana_decil_superior","TCI_mediana_resto","Fraccion_sobre_umbral_decil_superior","Fraccion_sobre_umbral_resto","Umbral_H4","Supera_umbral","Fraccion_en_episodios_fijados","Correlacion_Spearman"
+"VIX","Fecha final de la ventana",27.99,525,4458,45.2242,43.6504,1.5738,47.7226,43.1878,0.1886,0.1429,51.6815,FALSE,0.8419,-0.0416
+"VIX","Promedio de la ventana",25.5399,499,4484,48.6404,43.2793,5.3611,48.4516,42.7015,0.2265,0.1389,51.6815,FALSE,0.7034,-0.0989
+"Volatilidad condicional del MXN/USD","Fecha final de la ventana",0.9767,519,4464,48.6341,43.256,5.3781,48.2619,43.0402,0.3661,0.1223,51.6815,FALSE,0.6647,0.3364
+"Volatilidad condicional del MXN/USD","Promedio de la ventana",0.8925,499,4484,53.1886,42.7732,10.4154,55.0214,42.4821,0.5451,0.1035,51.6815,TRUE,0.4369,0.4977

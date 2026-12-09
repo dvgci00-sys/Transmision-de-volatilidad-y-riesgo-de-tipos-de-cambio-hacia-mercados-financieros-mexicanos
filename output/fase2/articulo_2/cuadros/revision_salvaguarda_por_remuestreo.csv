@@ -1,0 +1,13 @@
+﻿"Sistema","Remuestreo","Bloque","Replicas","Validas","TCI","Mediana","Desplazamiento","Fraccion_bajo","Cumple"
+"S1_sigma_A","Bloques de las series (Etapa 2.3)",18,500,500,38.8171,49.6775,10.8605,0,FALSE
+"S1_sigma_A","Bloques de las series (Etapa 2.3)",60,500,500,38.8171,44.8221,6.005,0.028,FALSE
+"S1_sigma_A","Bloques de las series (Etapa 2.3)",120,500,500,38.8171,42.5014,3.6844,0.122,FALSE
+"S1_sigma_A","Bloques de las series (Etapa 2.3)",250,500,500,38.8171,40.6537,1.8367,0.27,FALSE
+"S1_sigma_B","Bloques de las series (Etapa 2.3)",18,500,500,38.2785,49.1865,10.9079,0,FALSE
+"S1_sigma_B","Bloques de las series (Etapa 2.3)",60,500,500,38.2785,44.0407,5.7622,0.036,FALSE
+"S1_sigma_B","Bloques de las series (Etapa 2.3)",120,500,500,38.2785,41.6969,3.4184,0.124,FALSE
+"S1_sigma_B","Bloques de las series (Etapa 2.3)",250,500,500,38.2785,39.9385,1.66,0.266,FALSE
+"S1_sigma_A","Bloques de residuos del VAR",18,500,500,38.8171,39.3748,0.5577,0.39,TRUE
+"S1_sigma_B","Bloques de residuos del VAR",18,500,500,38.2785,38.8511,0.5725,0.342,TRUE
+"S1_sigma_A","Bloques de residuos del VAR",9,500,500,38.8171,39.3685,0.5514,0.394,TRUE
+"S1_sigma_A","Bloques de residuos del VAR",36,500,500,38.8171,38.9693,0.1523,0.462,TRUE

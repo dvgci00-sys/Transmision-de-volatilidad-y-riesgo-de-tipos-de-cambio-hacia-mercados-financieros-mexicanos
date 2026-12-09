@@ -1,0 +1,5 @@
+﻿"Sistema","Remuestreo","Bloque","Metrica","Estimacion","Mediana","IC_percentil_inf","IC_percentil_sup","IC_basico_inf","IC_basico_sup","Salvaguarda","Uso","Veredicto_H1"
+"S1_sigma_A","Bloques de las series (Etapa 2.3)",250,"NET del bloque cambiario",18.7463,20.9487,9.183,33.7366,3.7559,28.3095,FALSE,"Descriptivo","Sin veredicto inferencial (no supera la salvaguarda)"
+"S1_sigma_A","Bloques de residuos del VAR",18,"NET del bloque cambiario",18.7463,21.0338,10.6231,34.3712,3.1213,26.8695,TRUE,"Inferencial","Se cumple"
+"S1_sigma_A","Bloques de residuos del VAR (sensibilidad)",9,"NET del bloque cambiario",18.7463,20.7104,10.5949,32.9019,4.5907,26.8976,TRUE,"Inferencial","Se cumple"
+"S1_sigma_A","Bloques de residuos del VAR (sensibilidad)",36,"NET del bloque cambiario",18.7463,20.8962,10.3745,35.9058,1.5867,27.118,TRUE,"Inferencial","Se cumple"

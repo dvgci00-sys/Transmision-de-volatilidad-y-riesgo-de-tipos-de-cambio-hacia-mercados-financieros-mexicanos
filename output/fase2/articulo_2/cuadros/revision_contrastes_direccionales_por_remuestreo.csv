@@ -1,0 +1,13 @@
+﻿"Componente","Remuestreo","Bloque","p_unilateral","p_Holm","Salvaguarda"
+"H1: NET del bloque cambiario > 0","Bloques de las series (Etapa 2.3)",250,0.002,0.006,FALSE
+"H2: Bono M > IPC","Bloques de las series (Etapa 2.3)",250,0.6806,0.6806,FALSE
+"H2: IPC > TIIE","Bloques de las series (Etapa 2.3)",250,0.002,0.006,FALSE
+"H1: NET del bloque cambiario > 0","Bloques de residuos del VAR",18,0.002,0.006,TRUE
+"H2: Bono M > IPC","Bloques de residuos del VAR",18,0.5888,0.5888,TRUE
+"H2: IPC > TIIE","Bloques de residuos del VAR",18,0.002,0.006,TRUE
+"H1: NET del bloque cambiario > 0","Bloques de residuos del VAR (sensibilidad)",9,0.002,0.006,TRUE
+"H2: Bono M > IPC","Bloques de residuos del VAR (sensibilidad)",9,0.6088,0.6088,TRUE
+"H2: IPC > TIIE","Bloques de residuos del VAR (sensibilidad)",9,0.002,0.006,TRUE
+"H1: NET del bloque cambiario > 0","Bloques de residuos del VAR (sensibilidad)",36,0.002,0.006,TRUE
+"H2: Bono M > IPC","Bloques de residuos del VAR (sensibilidad)",36,0.6248,0.6248,TRUE
+"H2: IPC > TIIE","Bloques de residuos del VAR (sensibilidad)",36,0.002,0.006,TRUE
