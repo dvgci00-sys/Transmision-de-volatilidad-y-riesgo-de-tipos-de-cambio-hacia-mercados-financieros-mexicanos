@@ -1,0 +1,5 @@
+﻿"Especificacion","Indicador","Corte_decil_superior","Dias_decil_superior","Dias_resto","TCI_promedio_decil_superior","TCI_promedio_resto","Diferencia_pp","Umbral_H4","Supera_umbral"
+"Principal","VIX",27.99,525,4458,45.2235,42.3778,2.8457,50.6455,FALSE
+"Principal","Volatilidad condicional del MXN/USD",0.9767,519,4464,50.9417,41.7168,9.2249,50.6455,TRUE
+"Valores por omisión del paquete","VIX",27.99,525,4458,44.5541,41.5612,2.9929,48.4112,FALSE
+"Valores por omisión del paquete","Volatilidad condicional del MXN/USD",0.9767,519,4464,48.45,41.1123,7.3378,48.4112,TRUE

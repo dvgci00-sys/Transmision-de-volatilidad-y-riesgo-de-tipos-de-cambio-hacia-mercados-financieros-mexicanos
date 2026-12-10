@@ -1,0 +1,15 @@
+﻿"Especificacion","Episodio","Inicio","Fin","Dias","TCI_promedio","TCI_maximo","Fraccion_sobre_umbral","Umbral","Supera"
+"Principal","Crisis financiera global",2008-01-01,2009-12-31,484,38.8542,59.6018,0.0785,50.6455,FALSE
+"Principal","Crisis del euro",2010-01-01,2012-12-31,725,37.8529,55.8295,0.0828,50.6455,FALSE
+"Principal","Reversión monetaria de EE. UU.",2013-01-01,2013-12-31,242,49.1388,72.7117,0.3678,50.6455,FALSE
+"Principal","Petróleo y devaluación del yuan",2014-01-01,2016-12-31,726,45.3451,71.4356,0.2645,50.6455,FALSE
+"Principal","Marzo y abril de 2020",2020-03-01,2020-04-30,41,57.5989,62.3971,1,50.6455,TRUE
+"Principal","Ciclo de alzas de 2022",2022-01-01,2022-12-31,241,36.3263,56.8736,0.0913,50.6455,FALSE
+"Principal","Elección de junio de 2024",2024-06-01,2024-06-30,19,65.2889,67.5714,0.9474,50.6455,TRUE
+"Valores por omisión del paquete","Crisis financiera global",2008-01-01,2009-12-31,484,39.3412,50.9658,0.1178,48.4112,FALSE
+"Valores por omisión del paquete","Crisis del euro",2010-01-01,2012-12-31,725,36.803,48.9745,0.0014,48.4112,FALSE
+"Valores por omisión del paquete","Reversión monetaria de EE. UU.",2013-01-01,2013-12-31,242,44.2693,60.5074,0.1322,48.4112,FALSE
+"Valores por omisión del paquete","Petróleo y devaluación del yuan",2014-01-01,2016-12-31,726,43.5694,66.5866,0.2686,48.4112,FALSE
+"Valores por omisión del paquete","Marzo y abril de 2020",2020-03-01,2020-04-30,41,56.1988,59.9787,0.878,48.4112,TRUE
+"Valores por omisión del paquete","Ciclo de alzas de 2022",2022-01-01,2022-12-31,241,38.9512,51.0302,0.1494,48.4112,FALSE
+"Valores por omisión del paquete","Elección de junio de 2024",2024-06-01,2024-06-30,19,60.4338,62.6221,0.9474,48.4112,TRUE

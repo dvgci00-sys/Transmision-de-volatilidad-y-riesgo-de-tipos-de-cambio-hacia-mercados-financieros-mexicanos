@@ -17,6 +17,7 @@
 #   09  Artículo 3 Cálculos adicionales pedidos en el dictamen de la revista
 #   10  Artículo 2 Cálculos adicionales de la revisión: remuestreo de residuos,
 #              sistema sin la TIIE y episodios con un criterio objetivo
+#   11  Artículo 2 Conectividad dinámica con un TVP-VAR, sin ventana móvil (H4)
 #
 # Las Etapas 2.1 a 2.4 tardan varias horas en conjunto. Lo costoso (ajustes por
 # bloque, réplicas bootstrap, ventanas móviles) se guarda en
